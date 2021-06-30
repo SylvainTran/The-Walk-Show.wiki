@@ -1,1 +1,0 @@
-Making sense out of the topics.
