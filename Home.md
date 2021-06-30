@@ -25,3 +25,12 @@ Critically: Could we imagine a future world where others are treated equally as 
 
 But the game has to be small. If I designate an opportunity to idealize, to experience firsthand, then it should be playful and pleasant in some good way. The idea remains to use known techniques and data structures to work bottom-up, so tomorrow I will start tinkering something related to this reflection.
 
+Initial impressions on the subject:
+- Simulation that involves role-playing the children and a massive network of other strangers
+- Balancing act/game
+- Trade-offs and sacrifices - future destiny and the idea of mutual responsibility - must this imply radical selfless love and parenting to be one and the same?
+
+Design questions to test:
+
+- Can we throw the player into a sketch board of simulated entities and convince them of some duty?
+- The player has to protect their children/keep their in-group people together, but there is tension/dynamic friction with other members of the tribe etc.
