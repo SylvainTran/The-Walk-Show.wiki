@@ -36,3 +36,12 @@ Design questions to test:
 - Can we throw the player into a sketch board of simulated entities and convince them of some duty?
 - The player has to protect their children/keep their in-group people together, but there is tension/dynamic friction with other members of the tribe etc.
 - Can the player create answers? And if so, what preconditions must the simulation/game offer?
+
+### Wed June 30th, 2021
+
+- Applying science-fiction rules as a game is an idea. Could AI replace doctors in the future? And if so, could AI replace... parents?
+Applying the idea of the "perfect" parenting, society has decided... to automatize treatment selection, but also parent selection (and therefore mate selection). As you grow up, the user interface / dashboard offers the player choices about optimized selections/questionnaires to answer (e.g., PHQ-9). The game sorts characteristics that are relevant to a new birth (you play as the machine AI itself). Fake medical dashboard game?
+
+- Actual future depression or anxiety app to "play the pain". 
+
+- Dissection on the word "selection" ; this word has a lot of backing in computer science and technology in general. X + selection (sorting or not). Selection is a potential algorithmic technique to start experimenting with. What if selection sort was an actual person? What if that was the game? How does this relate to mate/parent/child selection? Could we obfuscate ideas about natural ownership and relationship by imagining a world where machines have no qualms assigning new existing children to better people (an extreme futuristic version of adoption, but through the Philosophy of Sorting) who have consented so for their own interest and those of others? 
