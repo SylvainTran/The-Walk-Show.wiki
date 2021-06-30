@@ -23,3 +23,5 @@ Critically: Could we imagine a future world where others are treated equally as 
 
 # Game as a simulation of human idealization
 
+But the game has to be small. If I designate an opportunity to idealize, to experience firsthand, then it should be playful and pleasant in some good way. The idea remains to use known techniques and data structures to work bottom-up, so tomorrow I will start tinkering something related to this reflection.
+
