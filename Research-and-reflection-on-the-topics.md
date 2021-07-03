@@ -66,3 +66,12 @@ Does technology seek to replace God? One of the first mentioned technological in
 # Anxiety and parenting
 
 # Tech and Full Trust
+
+### Fri July 02, 2021
+
+And what if, heck, nothing changed about family kin in the future? We're Homo sapiens sapiens. 
+
+### Fri July 02, 2021 Cont'
+
+Parenting... is not only between parents and children. Big brother-younger brother relationships are very interesting too. There's complicity that only brethren have, and at the same time there is responsibility and protection. There is honour and love from the eldest, and friendly rivalry from the youngest. There is inherent sacrifice for the youngest that only older brothers know to give. I wonder if there could be a story for this: two brothers and maybe a sister in the future.
+
