@@ -1,4 +1,4 @@
-### Wed, July 7th, 2021
+# Wed, July 7th, 2021
 
 ## The Orientation Session
 
@@ -28,11 +28,11 @@ _More raw details in the OneNote folder. (Omitted for clarity and space)_
 
 ## Implementation Development
 
-# Tool Analysis
+### Tool Analysis
 
 - Unity was chosen to implement the project based on logistical reasons, namely the projected use of 3D and the speed to prototype UI-based screens. It is also the tool that I am the most familiar with so far. 
 
-# Changes
+### Changes
 
 `- Commit 5e1a3fd: I added a scene which displays basic UI elements for the baby character creation menu. This is called a GeneEditingMenu for now, as the speculative technology is supposed to be about gene editing and parenting choices in the future. Well, we have a nice title, a few checkboxes for the baby's sex, and two sliders for desired adult height and skin color. I also wanted to give a bit of personality to the menu so I added a placeholder name for the fake software: DreamBabySoftware (version 1.3.1). Doing all of this character creation stuff inspired from MMOs and 3D modelling reminded me to add a little baby preview screen to the right, which would help the player to make these life-altering choices obviously.`
 
@@ -42,3 +42,10 @@ Thoughts:
 
 -[Programming] It looks like I'm going to have to bind the UI elements with a configuration file that will contain the settings for the player's newborn baby. This update should be dynamic ideally as there is a preview box to show what the baby currently looks like on the right of the menu (blank image for now). The preview box should show a 3D model that will load the configuration file each time any of the UI elements are interacted with. Attaching events on the UI elements and an event listener in another class should do the trick. For simplicity, there will be different 3D model objects pre-loaded and selected discretely, and for colour-related changes, the change will operate on the materials of that 3D object directly. If this feature is kept, then we will look at whether a continuous character change is desirable next (in a future commit).
 
+# Thu, July 8th, 2021
+
+### Changes
+
+`Commit 8ebc0e7: Binded the togglers for the baby's sex and the sliders for the baby's skin color to placeholder baby 3D model. Changing the sex of the baby through a single click feels like power already. It's only printing it via the console log, but it's binded. Same goes for the baby's adult height and skin color. The skin color sliders in particular are interesting - the continuum of float values that the baby can have seems to do a good job at objectifying (reducing) the baby to a material. I think there may be potential in the act of changing a baby skin's color via sliders, but the whole edit doesn't feel satisfying yet. However, providing continuous values for the skin seems a better deal than selecting individually different color boxes as one usually does in many games, as there is more freedom. I didn't think making the same deal for the baby's sex was a good idea though, that would add to much complexity but it would be entirely possible (e.g., anima/animus). The block placeholder that shows the baby is obviously underwhelming to look at, and I'm wondering if it would be a nice surprise for the player to only see the baby's final look after all the choices are made versus at each step like this.`
+
+I'm not sure I want to be as controversial as to allow a continuous change of the baby's sex via a slider instead of checkboxes as currently. I decided to keep it simple as is for now, but the sliders for skin colours seems fine. All of the prejudice of race of humanity seems absurd and sad when reduced to an array of RGB values, 256 integers times three. Would the player be enabled to feel the unanimity of human skin colour when interacting with these sliders? I don't think so, but it would be interesting to attach a statistic cue next to the sliders in the line of: "Lighter coloured skin babies tend to earn 15% more in adulthood.", or when seeing a pure black baby "Chances of being perceived as a law offender increased by 10%". Anyways, this isn't really what I'm interested in, but it's there. What I'm more interested in is comparing the player's choice with other players' choices: "Your baby is 16% darker than the average of players." What does that say about your choice? 
