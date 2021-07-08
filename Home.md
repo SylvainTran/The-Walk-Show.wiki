@@ -7,4 +7,4 @@ The links below are supplementary links to design process materials that were us
 
 ### OneDrive to Media (reference pictures, videos, etc.)
 
-www.shorturl.at/vBL18
+- www.shorturl.at/vBL18
