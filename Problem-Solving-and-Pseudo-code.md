@@ -2,14 +2,13 @@ The programming paradigms, solutions and implementation choices that we use may 
 
 ### Iteration 1
 
-Problem: Binding UI data to a 3D model's state.
-Breakdown: 
-Requirement Analysis:
-Previously-solved? 
-References:
+- Problem: Binding UI data to a 3D model's state.
+- Breakdown: 
+- Requirement Analysis:
+- Previously-solved? 
+- References:
+- Adapted Algorithm:
+- Runtime Analysis:
+- Space Analysis:
 
-Adapted Algorithm:
-Runtime Analysis:
-Space Analysis:
-
-Deadline: July 17th, 2021
+_Deadline: July 17th, 2021_
