@@ -1,4 +1,5 @@
-The programming paradigms, solutions and implementation choices that we use may drive design decisions and vice-versa. This is to say that software specifications are possible through the features of the language and the paradigms it supports, . Since what we know to implement is driven by the programming solutions that are possible, it would be nice to track them and see if they impacted any high-level design choices. It is also useful for self-reference and may be useful to other people with similar technical problems.
+This section is a self-interested experiment to explore how problem solving is carried through the design process and how it impacts it and vice-versa. We learn that the programming paradigms, solutions and implementation choices that we use may drive design decisions and vice-versa. To paraphrase from another class: the existence of increasingly complex requirements is possible because various paradigms provide
+mechanisms to support their implementation. Since what we think to specify is possible by these paradigmatic mechanisms, it would be nice to track these mechanisms and see how they have impacted any specifications that are mapped from high-level design choices. This process may also useful for self-reference and to other people who may run into similar technical problems.
 
 ### Iteration 1
 
@@ -7,7 +8,7 @@ The programming paradigms, solutions and implementation choices that we use may 
 - Requirement Analysis:
 - Previously-solved? 
 - References:
-- Adapted Algorithm:
+- Adapted Algorithm Pseudo-Code:
 - Runtime Analysis:
 - Space Analysis:
 
