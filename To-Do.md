@@ -1,4 +1,4 @@
-To do:
+To-Do:
 
 # Pre-development work:
 
@@ -11,6 +11,8 @@ To do:
 # Development work:
 
 - Rapid iteration 1
+[Core]: GeneEditing scene UI elements are bound to the dynamic (runtime) instantiation of the player's newborn baby. This could be as simple as swapping which 3D model part is loaded for each member of the body. The rig is the same regardless of any changes. Same logic for baby skin colour changes (materials). The player should be able to preview the baby after any changes.
+
 - Playtest feedback 1
 - Rapid iteration 2
 - Playtest feedback 2
