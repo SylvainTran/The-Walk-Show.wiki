@@ -65,3 +65,7 @@ Thoughts:
 - [Design] I need to see if adding more categories helps creating the impression of managing/invading a future person's life. I anticipate that I'll need some gimmicks to create the images that I'm after, which is "am-I-crossing-the-line?" and "not-optimal-but-I-should-just-trust-life". Edit1: If I could make the player feel like, "this is a bit too much..." and then make it even worse, "that is a huge exaggeration of what you can do" to "I feel uncomfortable as hell, this shouldn't be possible in the game", then the character creation menu will have succeeded. The feeling that by the time that you're done with the baby creation, you "know" the person that the baby is going to be already is necessary. Then if I added a birthing scene, the player's thought should be like, "what did I do".
 
 - [Programming] Let's just add a few more pages of customization using the same script for PageController. I might have to refactor it to make it easier to extend.
+
+
+# Sat, July 10th, 2021
+
