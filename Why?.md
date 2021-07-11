@@ -4,3 +4,11 @@ This is a funded research project (grant V00717). The idea was to explore specul
 - The interest was to speculate just how far GT would go, and how the ins-and-outs of parenting might be influenced by it.
 - In terms of game design, many games feature some sort of character creation menu, especially RPGs and MMORPGs.
 - The interest was to replicate the character creation menu mechanic and subvert it as a tool for reflection on GT.
+
+
+
+The current solution (iteration 1):
+- The conceptual problem with GT is that people would want to edit everything to perfection (designer baby)
+- The solution to this (bidirectionally framed between player and parent) is to remove the player's control
+- Another solution would be to remove the player's satisfaction with their edits on the baby
+- Either way, messing with the player becomes "messing with the idea of parenting": addressing need for control in parenting is addressing need for control in the game, and the notion of a "correct solution or correct baby"
