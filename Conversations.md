@@ -11,3 +11,12 @@ While playing with the narrator sounds, the idea of a "fighting editor" came: wh
 
 The idea is then, as soon as you finish editing, the narrator throws you back to square one and reviews your choices, randomly criticizing them based on garbage reasons, and the player thinks that he must find the correct solution/combination to satisfy the narrator but there is never a correct solution. Eventually, the player would realize this and may be prone to think "I can't create anything/I have no control or agency". The key point is that they realize that they have no CONTROl at that point: each combination is met with a problem of some sort, an unintended meaning or side consequence.
 
+For example, a sequence of the story could be:
+_The player chooses a green, tall male baby and hits finalize_
+_The narrator comments, "that baby is too tall, making it hard to hide from predators"
+_The player goes back and makes the baby shorter and hits finalize_
+_The narrator comments, "That baby is too short, it might get eaten by predators"
+_The player goes back and makes the baby average and hits finalize_
+_The narrator comments, either on the same dimension but with different verbs / different problem or another comments on dimension completely_
+
+The game either blocks the player from a correct designer baby and keeps the player in the character edit forever (the game lasts 5 minutes at most), or it allows choices to lead to results but to different endings possibly all disastrous, sending the player back to the lab with the same mandate each time. The game for the second route would simply to find all the possible endings, but all are negative.
