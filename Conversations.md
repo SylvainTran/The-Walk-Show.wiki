@@ -14,9 +14,9 @@ The idea is then, as soon as you finish editing, the narrator throws you back to
 For example, a sequence of the story could be:
 
 - _The player chooses a green, tall male baby and hits finalize_
-- _The narrator comments, "that baby is too tall, making it hard to hide from predators"
+- _The narrator comments, "that baby is too tall, making it hard to hide from predators"_
 - _The player goes back and makes the baby shorter and hits finalize_
-- _The narrator comments, "That baby is too short, it might get eaten by predators"
+- _The narrator comments, "That baby is too short, it might get eaten by predators"_
 - _The player goes back and makes the baby average and hits finalize_
 - _The narrator comments, either on the same dimension but with different verbs / different problem or another comments on dimension completely_
 
