@@ -7,4 +7,4 @@
 - https://en.wikipedia.org/wiki/Jerome_Kagan [Consulted on Sat, July 10th, 2021]
 
 ### AI & personalized medicine
-- https://www.aifredhealth.com/index.html#technology-section
+- https://www.aifredhealth.com/index.html#technology-section [Consulted on Wed, June 30th, 2021]
