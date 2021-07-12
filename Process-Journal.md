@@ -75,6 +75,8 @@ Thoughts:
 
 I wondered about how to make the current sliders and toggles grab the players' attention more, so I added sound effects and experimentally, a little voice over describing each choice. I noted most of my thoughts in the conversations page. The general inclination is to find ways to deepen how the current choices feel like instead of adding a million customization choices. Moreover, there seems to be a few generative conceptual clicks from the idea of sound and narration - namely a pointless struggle against the narrator, and an extra narrative/cinematic layer on top of the futuristic software.
 
+I forgot to mention that for the narrators, I used Microsoft's Azure neural network based text to speech AI (Clara and the other guy). These two neural network voices sound completely on a different league than the previous generations. Bottom line, they sound almost human which is desirable here, and probably an interesting experiment by itself (Turing test for human voices?)
+
 # Mon, July 12th, 2021
 
 The plan is to continue working on iteration 1. I'm done with some of what I wanted to do with iteration 1 but not to the extent necessary. Then I need to have someone playtest it?
