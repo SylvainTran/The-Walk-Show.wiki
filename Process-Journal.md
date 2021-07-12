@@ -69,6 +69,7 @@ Thoughts:
 
 # Sat, July 10th, 2021
 
+[conversations...](https://github.com/SylvainTran/V00717/wiki/Conversations)
 
 # Sun, July 11th, 2021
 
