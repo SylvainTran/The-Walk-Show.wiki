@@ -87,5 +87,6 @@ The plan is to continue working on iteration 1. I'm done with some of what I wan
 
 - [Design] I decided to refer to an article that reported higher user productivity with scrolling questionnaires than page-based questionnaires, so now the biological data tab is a single page within a scrolled view. I've added discrete head/torso choices (and maybe a randomization option on the vectors of vertices of the meshes later to create unique variations?).
 
+- [Question] Should I add a goal to the experience to make it game-like? In addressing the theme of death, such a goal could be to counter a certain disease/problem on the colonized planet etc. or a unique situation belonging to a certain generation. However, this is probably an idea that is unnecessary if I'm going with the narrator-meta-enemy-AI of version 1.
 
 
