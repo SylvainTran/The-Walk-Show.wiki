@@ -80,3 +80,12 @@ I forgot to mention that for the narrators, I used Microsoft's Azure neural netw
 # Mon, July 12th, 2021
 
 The plan is to continue working on iteration 1. I'm done with some of what I wanted to do with iteration 1 but not to the extent necessary. Then I need to have someone playtest it?
+
+# Tue, July 13th, 2021
+
+- [Programming] I refactored the code into a MVP architecture to make it easier to change the code later. The general pattern is event-driven, decoupling most classes and using listeners instead. So far it has been mostly bottom-up iterations, with compositions but not much abstraction or generalization yet. The first example is using the MVC to update the marker for baby adult height, as well as the head and torso meshes.
+
+- [Design] I decided to refer to an article that reported higher user productivity with scrolling questionnaires than page-based questionnaires, so now the biological data tab is a single page within a scrolled view. I've added discrete head/torso choices (and maybe a randomization option on the vectors of vertices of the meshes later to create unique variations?).
+
+
+
