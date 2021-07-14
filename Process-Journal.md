@@ -96,12 +96,12 @@ The plan is to continue working on iteration 1. I'm done with some of what I wan
 
 _The software has different menu screens (perhaps the player will be able to walk around the spaceship too, to interact with colonist pods):_
 
-1 - The colonist creation screen (what we did in iteration 1)
-2 - The colonist dreamworld (mental link to each colonist's consciousness/mindscape as they remain in cryogene tubes until the colony planet is reached) where the player can meet in 3D the colonist and train/assign work to them as they grow to become adults/of age. Here psychology will be paramount to the healthy growth of the colonists
-3 - The database of the current colonist (to check their stats, age, learnings, diseases/conditions)
-4 - The colonist trait R&D tree (to skill colonists up after they grow in the dreamworld)
-5 - The gene cultivation farm (gene editing over the years of progression require materials)
-6 - Destination galaxy map (starboard)
+- 1 The colonist creation screen (what we did in iteration 1)
+- 2 The colonist dreamworld (mental link to each colonist's consciousness/mindscape as they remain in cryogene tubes until the colony planet is reached) where the player can meet in 3D the colonist and train/assign work to them as they grow to become adults/of age. Here psychology will be paramount to the healthy growth of the colonists (and perhaps religion)
+- 3 The database of the current colonist (to check their stats, age, learnings, diseases/conditions)
+- 4 The colonist trait R&D tree (to skill colonists up after they grow in the dreamworld)
+- 5 The gene cultivation farm (gene editing over the years of progression require materials)
+- 6 Destination galaxy map (starboard)
 
 Important colony stats come into mind related to gene editing:
 
