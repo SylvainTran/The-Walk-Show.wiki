@@ -90,3 +90,24 @@ The plan is to continue working on iteration 1. I'm done with some of what I wan
 - [Question] Should I add a goal to the experience to make it game-like? In addressing the theme of death, such a goal could be to counter a certain disease/problem on the colonized planet etc. or a unique situation belonging to a certain generation. However, this is probably an idea that is unnecessary if I'm going with the narrator-meta-enemy-AI of version 1.
 
 
+# Wed, July 14th, 2021
+
+- [Design] The idea of adding meaning to the edits/progressing occurred this morning - I simulated the version 1 and it won't cut it like this. The general idea is to add an overarching frame behind the player's actions. First, to add persistence for colonists in the game : saving the colonists into a database or a JSON file will unlock new interactions over time. The general connection with the theme of death is the goal of reaching a distant planet colony with as many survived humans - these are reared from the "human baby farm" that the player, as the benevolent AI onboard the starship, will care until the destination is reached. This borrows ideas from Caravan RPGs, the survival/farming and the management genre. The game essentially stays a software in the future (the ship's colonist management software).
+
+_The software has different menu screens (perhaps the player will be able to walk around the spaceship too, to interact with colonist pods):_
+
+1 - The colonist creation screen (what we did in iteration 1)
+2 - The colonist dreamworld (mental link to each colonist's consciousness/mindscape as they remain in cryogene tubes until the colony planet is reached) where the player can meet in 3D the colonist and train/assign work to them as they grow to become adults/of age. Here psychology will be paramount to the healthy growth of the colonists
+3 - The database of the current colonist (to check their stats, age, learnings, diseases/conditions)
+4 - The colonist trait R&D tree (to skill colonists up after they grow in the dreamworld)
+5 - The gene cultivation farm (gene editing over the years of progression require materials)
+6 - Destination galaxy map (starboard)
+
+Important colony stats come into mind related to gene editing:
+
+- Age
+- Expected lifespan
+- Expected QALYs (expected quality of life years)/Disease free
+
+Education now becomes an ongoing stat in this version since the dreamworld will see the colonists evolve over the years...
+
