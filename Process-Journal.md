@@ -122,11 +122,13 @@ In reviewing _moon_, one of the first "flip it around" games, I think about a fe
 
 # Current ideas
 
-_The player scrolls down the expected, normal looking edit page and finds a tiny door_
+_The player scrolls down the expected, normal looking edit page and finds a tiny door._
 _He gets sucked in it! Turns out there's a living world inside the canvas. The UI of the character editing menu was hiding another world._
 _The player walks around. They find a lot of tiny sumos character wrestling each other!_
-_There are corpses of rejected outcomes everywhere. It is truly hard to attain high IQ, one of them says_
+_There are corpses of rejected outcomes everywhere. It is truly hard to attain high IQ, one of them says. I'm a cucumber!_
 _Another slider is blocked by a bush stuck in the middle. You can't move it. Same goes for the fridge on the middle of the sideroad!_
 _Very, very hard paths. Then the player needs to fight. They wake up in an apartment toilet in Manhattan. There is a super hero wearing 
 a costume that breaks through the window and points the finger at them._
 _Then you end up back at the Pods. There, the pods are tilted towards the player. They're smiling widely. The pods are sleeping humans._
+
+This is reflexive - it talks to the player actively. It forces him to enter another plane, literally. It makes him/her realize that they _are_ in another plane, after all. How dare they forget? It is desiring to interact, more than passively listening, as in version 1 where I only listed sliders and checkboxes to play with. It must enter the dream world.
