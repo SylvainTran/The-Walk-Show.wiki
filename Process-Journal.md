@@ -119,3 +119,14 @@ I'm adding a ton of psychological variables in the character edit. It feels awfu
 The idea about "breaking the designed rules" is like Pippins' game where the king in the chess game leaves at the start of the game. It makes the player think about the absurdity of the game and wonder about their existence in the game, and ultimately, it exposes the whole system. The idea is about countering expectation with surprise and "opposing" or flipping predicted rules. What if that happened? Wouldn't it be ridiculous/weird if it did? Assuming it does happen, what does it mean? This is a bit like a proof by contradiction - assuming the hypothesis, we show that it the assumptions would lead to a contradiction is a valid way to prove things. In this case, making your own choice is not enough - what if you couldn't make your own choice? 
 
 In reviewing _moon_, one of the first "flip it around" games, I think about a few possibilities. Why must the player choose his own character? Why must he be allowed to customize the character and bend it to its will? Does the player truly have that right? (You would say, of course, he's the player, but what does that say about the game? The game is permissive. It allows, but not without responsibility). What if there was a shadow character made after the edit? The shadow character is like the opposed version of your baby's edit, its nemesis. Or what if we showed a bank of unloved, unedited template characters? Those would become the characters in the story - the people that the player didn't choose or "prefer". 
+
+# Current ideas
+
+_The player scrolls down the expected, normal looking edit page and finds a tiny door_
+_He gets sucked in it! Turns out there's a living world inside the canvas. The UI of the character editing menu was hiding another world._
+_The player walks around. They find a lot of tiny sumos character wrestling each other!_
+_There are corpses of rejected outcomes everywhere. It is truly hard to attain high IQ, one of them says_
+_Another slider is blocked by a bush stuck in the middle. You can't move it. Same goes for the fridge on the middle of the sideroad!_
+_Very, very hard paths. Then the player needs to fight. They wake up in an apartment toilet in Manhattan. There is a super hero wearing 
+a costume that breaks through the window and points the finger at them._
+_Then you end up back at the Pods. There, the pods are tilted towards the player. They're smiling widely. The pods are sleeping humans._
