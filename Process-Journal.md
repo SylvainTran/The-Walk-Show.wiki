@@ -136,3 +136,8 @@ This is reflexive - it talks to the player actively. It forces him to enter anot
 So the tiny door inside the character edit UI menu is the new conceptual click. It generates a cluster of general ideas: embedding pocket worlds or scenes inside the UI, making the screen a journal of some sort. The journal of a creator - or player. One must choose to be either, not both. That is sufficient. Lots of design and art, opportunities for stories and strange characters to meet. The characters point at the player to take responsibility - he is the hero or is he?
 
 Experimentally we can also see if it's interesting to add citizens to that pocket world - making characters is adding new NPCs to encounter! The story/encounters are defined by yourself. What does this entail? What data structures and algorithms will be involved in this journey?
+
+
+### Fri, Jul 16th 2021
+
+I'm working on the transition between version 1 and 2. While I'm doing that, dropping in the 3D environment made me think about the idea of visualizing artistically the "behind the scenes" of creating a character and dropping it in a virtual world. Creator/creature. The game would display a split half screen for each - or some form of relationship between the two sides. 
