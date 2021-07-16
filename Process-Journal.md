@@ -124,20 +124,19 @@ In reviewing _moon_, one of the first "flip it around" games, I think about a fe
 
 _The player scrolls down the expected, normal looking edit page and finds a tiny door._
 _He gets sucked in it! Turns out there's a living world inside the canvas. The UI of the character editing menu was hiding another world._
-_The player walks around. They find a lot of tiny sumos character wrestling each other!_
-_There are corpses of rejected outcomes everywhere. It is truly hard to attain high IQ, one of them says. I'm a cucumber!_
+_The player walks around. They find a lot of tiny sumos characters wrestling with each other!_
+_There are corpses of rejected outcomes everywhere. It is truly hard to attain a high IQ, one of them says. I'm a cucumber!_
 _Another slider is blocked by a bush stuck in the middle. You can't move it. Same goes for the fridge on the middle of the sideroad!_
 _Very, very hard paths. Then the player needs to fight. They wake up in an apartment toilet in Manhattan. There is a super hero wearing 
-a costume that breaks through the window and points the finger at them._
+a costume that breaks through the window and he points the finger at them._
 _Then you end up back at the Pods. There, the pods are tilted towards the player. They're smiling widely. The pods are sleeping humans._
 
 This is reflexive - it talks to the player actively. It forces him to enter another plane, literally. It makes him/her realize that they _are_ in another plane, after all. How dare they forget? It is desiring to interact, more than passively listening, as in version 1 where I only listed sliders and checkboxes to play with. It must enter the dream world.
 
-So the tiny door inside the character edit UI menu is the new conceptual click. It generates a cluster of general ideas: embedding pocket worlds or scenes inside the UI, making the screen a journal of some sort. The journal of a creator - or player. One must choose to be either, not both. That is sufficient. Lots of design and art, opportunities for stories and strange characters to meet. The characters point at the player to take responsibility - he is the hero or is he?
+So the tiny door inside the character edit UI menu is the new conceptual click. It generates a cluster of general ideas: embedding pocket worlds or scenes inside the UI, making the screen a journal of some sort. The journal of a creator - or player. One must choose to be either, not both. That is sufficient. Lots of design and art, opportunities for stories and strange characters to meet. The characters urge the player to take responsibility.
 
 Experimentally we can also see if it's interesting to add citizens to that pocket world - making characters is adding new NPCs to encounter! The story/encounters are defined by yourself. What does this entail? What data structures and algorithms will be involved in this journey?
 
-
 ### Fri, Jul 16th 2021
 
-I'm working on the transition between version 1 and 2. While I'm doing that, dropping in the 3D environment made me think about the idea of visualizing artistically the "behind the scenes" of creating a character and dropping it in a virtual world. Creator/creature. The game would display a split half screen for each - or some form of relationship between the two sides. 
+I'm working on the transition between version 1 and 2. While I'm doing that, dropping in the 3D environment made me think about the idea of visualizing artistically the "behind the scenes" of creating a character and dropping it in a virtual world. Creator/creature. The game would display a split half screen for each - or some form of relationship between the two sides. Garden pocket worlds.
