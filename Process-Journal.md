@@ -140,3 +140,11 @@ Experimentally we can also see if it's interesting to add citizens to that pocke
 ### Fri, Jul 16th 2021
 
 I'm working on the transition between version 1 and 2. While I'm doing that, dropping in the 3D environment made me think about the idea of visualizing artistically the "behind the scenes" of creating a character and dropping it in a virtual world. Creator/creature. The game would display a split half screen for each - or some form of relationship between the two sides. Garden pocket worlds.
+
+
+### Sun, July 18th 2021
+
+In talking about death, the dynamic relationship between creature and creator comes to focus.
+The conceptualization of death as the expiration of the biological limits of the creature invokes the tragedy of the creator, whom by causative origin would have something to say/do. In-game, this means that there could be another lens to view the design: the Creator's lens. The nature of the player as the originator / creator of virtual NPCs (colonist, babies, etc.), expands the narrative framework as one that is relational between the player itself and what it created. However, most games have the player both being the Creator and the Creature. That is, the player is fully aware that they are creating future playable entities. Another set of games will have the player create AI controlled bots, such as in Quake or Unreal Tournament. So playing with this future role playing may be interesting. In desiring to speak about God or to create a kind-of virtual religious experience, one could manipulate the relationship between Creator / Creature in its gameplay components to evoke a metaphor or expand the image of God vs Man's components.
+
+Another possibility for the current iteration is to create a sequence of pages in order to tell the story of Creation. Instead of having all the pages in one, the pages could be split across the story making it a goal to get to the fuller end of the creation menu, component or slider by slider. Along the way would be visualizations of that creation process?
