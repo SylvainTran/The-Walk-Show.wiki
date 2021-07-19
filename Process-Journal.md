@@ -146,7 +146,7 @@ I'm working on the transition between version 1 and 2. While I'm doing that, dro
 
 - [Art] I added the models for the space station and colonist pods. 
 
-- [Design] I added the interaction of the player with the creation menu in the world. Side note: Sliding the camera's vertical FOV values can create an hyperspace effect; along with the star skybox, it's an interesting combination.
+- [Design] I added the interaction of the player with the creation menu in the world. Side note: Sliding the camera's vertical FOV values can create a hyperspace effect; along with the star skybox, it's an interesting combination.
 
 - [Programming] I refactored a few things. 
 
@@ -156,3 +156,11 @@ The conceptualization of death as the expiration of the biological limits of the
 Another possibility for the current iteration is to create a sequence of pages in order to tell the story of Creation. Instead of having all the pages in one, the pages could be split across the story making it a goal to get to the fuller end of the creation menu, component or slider by slider. Along the way would be visualizations of that creation process?
 
 - [Edit] There is specifically another kind of death, the spiritual death. 
+
+### Mon, July 19th 2021
+
+Today I'm trying to tie up the last commit to make it more coherent. Namely, I've still no clear idea what to make of the persistent babies made during the creation menu.
+
+- The babies are persistent.
+- Something about creator/creature in relation to death and birth is appealing to me.
+- 
