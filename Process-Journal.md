@@ -69,11 +69,33 @@ Thoughts:
 
 # Sat, July 10th, 2021
 
-[conversations...](https://github.com/SylvainTran/V00717/wiki/Conversations)
+Thoughts: 
+
+Adding more customization options seems to be the wrong approach. Is it possible to change the qualia of each customization option? Going depth-first instead of breadth-first? I wonder if adding weird sound effects and a narrator voice over would do the trick. Other than that, I could go weirder and ask the player things like "are you sure it's a human baby?" 
+
+I guess it's about criticizing the choices of the industry a bit here right? I mean, do I care about the size of a character's ear lobe? Their waist size? What about the thickness of their nose? Is it justifiable to add 5 pages of physical customization? Why not 1,600 instead?
+
+I've added sound effects, and narrators reading the wikipedia description of each sex.
+While playing with the narrator sounds, the idea of a "fighting editor" came: what if the game had a meta-narrator that served a different purpose than the player's during the baby's edit? Breaking the 4th wall, etc. The obvious reference is Stanley's Parable. The problem to solve is to make the edit slow (most games have you go through dozens or hundreds of sliders/checkboxes) and deliberate to make reflection on the nature of the interaction more likely. It would be interesting if the game did not leave the character editor, counter expectations (most players would expect moving on and using the edited baby for another part of the game). You're wrestling with the edit - stuck there against the narrator, and you need to figure out why he's never satisfied? The narrator questions your interactions in other words?
+
+The idea is then, as soon as you finish editing, the narrator throws you back to square one and reviews your choices, randomly criticizing them based on garbage reasons, and the player thinks that he must find the correct solution/combination to satisfy the narrator but there is never a correct solution. Eventually, the player would realize this and may be prone to think "I can't create anything/I have no control or agency". The key point is that they realize that they have no CONTROl at that point: each combination is met with a problem of some sort, an unintended meaning or side consequence.
+
+For example, a sequence of the story could be:
+
+- _The player chooses a green, tall male baby and hits finalize_
+- _The narrator comments, "that baby is too tall, making it hard to hide from predators"_
+- _The player goes back and makes the baby shorter and hits finalize_
+- _The narrator comments, "That baby is too short, it might get eaten by predators"_
+- _The player goes back and makes the baby average and hits finalize_
+- _The narrator comments, either on the same dimension but with different verbs / different problem or another comments on dimension completely_
+
+The game either blocks the player from a correct designer baby and keeps the player in the character edit forever (the game lasts 5 minutes at most), or it allows choices to lead to results but to different endings possibly all disastrous, sending the player back to the lab with the same mandate each time. The game for the second route would simply to find all the possible endings, but all are negative.
 
 # Sun, July 11th, 2021
 
-I wondered about how to make the current sliders and toggles grab the players' attention more, so I added sound effects and experimentally, a little voice over describing each choice. I noted most of my thoughts in the conversations page. The general inclination is to find ways to deepen how the current choices feel like instead of adding a million customization choices. Moreover, there seems to be a few generative conceptual clicks from the idea of sound and narration - namely a pointless struggle against the narrator, and an extra narrative/cinematic layer on top of the futuristic software.
+Thoughts:
+
+I wondered about how to make the current sliders and toggles grab the players' attention more, so I added sound effects and experimentally, a little voice over describing each choice. The general inclination is to find ways to deepen how the current choices feel like instead of adding a million customization choices. Moreover, there seems to be a few generative conceptual clicks from the idea of sound and narration - namely a pointless struggle against the narrator, and an extra narrative/cinematic layer on top of the futuristic software.
 
 I forgot to mention that for the narrators, I used Microsoft's Azure neural network based text to speech AI (Clara and the other guy). These two neural network voices sound completely on a different league than the previous generations. Bottom line, they sound almost human which is desirable here, and probably an interesting experiment by itself (Turing test for human voices?)
 
@@ -83,6 +105,8 @@ The plan is to continue working on iteration 1. I'm done with some of what I wan
 
 # Tue, July 13th, 2021
 
+### Changes
+
 - [Programming] I refactored the code into a MVP architecture to make it easier to change the code later. The general pattern is event-driven, decoupling most classes and using listeners instead. So far it has been mostly bottom-up iterations, with compositions but not much abstraction or generalization yet. The first example is using the MVC to update the marker for baby adult height, as well as the head and torso meshes.
 
 - [Design] I decided to refer to an article that reported higher user productivity with scrolling questionnaires than page-based questionnaires, so now the biological data tab is a single page within a scrolled view. I've added discrete head/torso choices (and maybe a randomization option on the vectors of vertices of the meshes later to create unique variations?).
@@ -91,6 +115,8 @@ The plan is to continue working on iteration 1. I'm done with some of what I wan
 
 
 # Wed, July 14th, 2021
+
+Thoughts:
 
 - [Design] The idea of adding meaning to the edits/progressing occurred this morning - I simulated the version 1 and it won't cut it like this. The general idea is to add an overarching frame behind the player's actions. First, to add persistence for colonists in the game : saving the colonists into a database or a JSON file will unlock new interactions over time. The general connection with the theme of death is the goal of reaching a distant planet colony with as many survived humans - these are reared from the "human baby farm" that the player, as the benevolent AI onboard the starship, will care until the destination is reached. This borrows ideas from Caravan RPGs, the survival/farming and the management genre. The game essentially stays a software in the future (the ship's colonist management software).
 
@@ -114,13 +140,15 @@ Education now becomes an ongoing stat in this version since the dreamworld will 
 
 # Thu July 15th, 2021
 
+### Changes
+
 I'm adding a ton of psychological variables in the character edit. It feels awful. Just to add to it, I added cardinal sins and the dark triad to the list. Definitely feels wrong already! The only interesting "thing" here is to realize that there may be too much to the list. I wonder how to make it more soulful? I think about cinema and audience a little bit. Maybe this is where I insert the Narrator. The narrator would contradict the player's choices here - put the baby's agreeableness to high and the narrator jams it down to low and laughs at you? Removes the confirm page or finalize button until you do what they want? So the narrator personifies that desire for control, while removing control from the player - the sense of elusiveness. Maybe other things could happen during the edits? The page grows darker... Random FX on sliders, a random plant pot appears and the player must pick it up. Basically opposing/interrupting/contradicting the player would serve a purpose to this stage. While "working" at it, the player constantly gets interrupted. This stuff is version 1, where the player doesn't really go far from the edit page/some hallucinations. However, it's still missing the "good stuff" from gene therapy, mainly disease prevention and other positive things. That doesn't matter too much if version 1 is about the reflection behind character creation in games (but where does death come into play) and version 2 is about the technology behind GT and what it entails supposedly.
 
 The idea about "breaking the designed rules" is like Pippins' game where the king in the chess game leaves at the start of the game. It makes the player think about the absurdity of the game and wonder about their existence in the game, and ultimately, it exposes the whole system. The idea is about countering expectation with surprise and "opposing" or flipping predicted rules. What if that happened? Wouldn't it be ridiculous/weird if it did? Assuming it does happen, what does it mean? This is a bit like a proof by contradiction - assuming the hypothesis, we show that the implication would lead to a contradiction. In this case, making your own choice is not enough - what if you couldn't make your own choice? What if you never made up your mind? Would you just sit there forever at the character edit screen, never to venture beyond the window into the game, to become that fantasy hero who saves the princess? All because you couldn't make your mind about what face or hair colour to choose.
 
 In reviewing _moon_, one of the first "flip it around" games, I think about a few possibilities. Why must the player choose his own character? Why must he be allowed to customize the character and bend it to its will? Does the player truly have that right? (You would say, of course, he's the player, but what does that say about the game? The game is permissive. It allows, but not without responsibility). What if there was a shadow character made after the edit? The shadow character is like the opposed version of your baby's edit, its nemesis. Or what if we showed a bank of unloved, unedited template characters? Those would become the characters in the story - the people that the player didn't choose or "prefer". 
 
-# Current ideas
+Thoughts:
 
 _The player scrolls down the expected, normal looking edit page and finds a tiny door._
 _He gets sucked in it! Turns out there's a living world inside the canvas. The UI of the character editing menu was hiding another world._
@@ -137,17 +165,21 @@ So the tiny door inside the character edit UI menu is the new conceptual click. 
 
 Experimentally we can also see if it's interesting to add citizens to that pocket world - making characters is adding new NPCs to encounter! The story/encounters are defined by yourself. What does this entail? What data structures and algorithms will be involved in this journey?
 
-### Fri, Jul 16th 2021
+# Fri, Jul 16th 2021
 
 I'm working on the transition between version 1 and 2. While I'm doing that, dropping in the 3D environment made me think about the idea of visualizing artistically the "behind the scenes" of creating a character and dropping it in a virtual world. Creator/creature. The game would display a split half screen for each - or some form of relationship between the two sides. Garden pocket worlds.
 
 ### Sun, July 18th 2021
+
+### Changes
 
 - [Art] I added the models for the space station and colonist pods. 
 
 - [Design] I added the interaction of the player with the creation menu in the world. Side note: Sliding the camera's vertical FOV values can create a hyperspace effect; along with the star skybox, it's an interesting combination.
 
 - [Programming] I refactored a few things. 
+
+Thoughts: 
 
 - [Reflections] In talking about death, the dynamic relationship between creature and creator comes to focus.
 The conceptualization of death as the expiration of the biological limits of the creature invokes the tragedy of the creator, whom by causative origin would have something to say/do. In-game, this means that there could be another lens to view the design: the Creator's lens. The nature of the player as the originator / creator of virtual NPCs (colonist, babies, etc.), expands the narrative framework as one that is relational between the player itself and what it created. However, most games have the player both being the Creator and the Creature. That is, the player is fully aware that they are creating future playable entities. Another set of games will have the player create AI controlled bots, such as in Quake or Unreal Tournament. So playing with this future role playing may be interesting. In desiring to speak about God or to create a kind-of virtual religious experience, one could manipulate the relationship between Creator / Creature in its gameplay components to evoke a metaphor or expand the image of God vs Man's components.
@@ -156,7 +188,9 @@ Another possibility for the current iteration is to create a sequence of pages i
 
 - [Edit] There is specifically another kind of death, the spiritual death. 
 
-### Mon, July 19th 2021
+# Mon, July 19th 2021
+
+Thoughts:
 
 Today I'm trying to tie up the last commit to make it more coherent. Namely, I've still no clear idea what to make of the persistent babies made during the creation menu.
 
@@ -165,7 +199,9 @@ Today I'm trying to tie up the last commit to make it more coherent. Namely, I'v
 
 Assignment: BACKTRACK and get back to first intentions; make a tree of decisions so far with associated commits
 
-### Tue, July 20th, 2021
+# Tue, July 20th, 2021
+
+Thoughts (backward commits analysis):
 
 The last 'On Track' commit was on Tue, July 13th, 2021. I somehow started making different branches of design decisions after the following commit:
 
