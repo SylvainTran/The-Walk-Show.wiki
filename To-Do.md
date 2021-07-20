@@ -1,14 +1,15 @@
 To-Do:
 
 # Pre-development work:
-~~- Analyze resource/requirement costs and technical feasibility~~
-~~- Add a link to the OneNote folders.~~
+- ~~Analyze resource/requirement costs and technical feasibility~~
+- ~~Add a link to the OneNote folders.~~
 - Finish pre-development work : brainstorming sketches/low-fi visualization // THIS HAS TO BE DONE MORE SERIOUSLY AS IT MAY HELP MORE THAN I THOUGHT
-~~- Finish pre-development work : high level thoughts~~ // This is kind of ongoing
+- ~~Finish pre-development work : high level thoughts~~ // This is kind of ongoing
 
 # Development work:
 
-- Rapid iteration 1
+### Rapid iteration 1. 
+
 High level idea: The character edit menu is replicated and subverted to talk about the meaning and speculative dangers/benefits of GT around death and parenting.
 
 - [Core]: ~~GeneEditing scene UI elements are bound to the dynamic (runtime) instantiation of the player's newborn baby.~~ 
@@ -20,7 +21,7 @@ High level idea: The character edit menu is replicated and subverted to talk abo
 
 - Playtest feedback 1: Pending
 
-- Rapid iteration 2
+### Rapid iteration 2
 
 Address playtest feedback 1 problems. High level idea of version #2: Extra cinematic/narrative layer wrapped around futuristic software. Deepen or flesh out theme through different character roles/immersive or Presence factor. Involve player with choices/interaction with software. Meta/break 4th wall.
 
@@ -30,7 +31,7 @@ Address playtest feedback 1 problems. High level idea of version #2: Extra cinem
 
 - Playtest feedback 2: Pending
 
-- Rapid iteration 3
+### Rapid iteration 3
 
 Address any pending implementation or issues of iteration 1. Finish its high level idea mandate.
 
