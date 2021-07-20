@@ -179,3 +179,34 @@ Commit a0d5ca4 had the save system started and the tool tip system added. The ne
 Commit 77d4f0e: `Added base psychological traits editing choices; Added FPS starter; Added greybox placeholder space station 3D environment; Moved the character creation UI in there; Put starfield skybox. I added base psychological traits for editing belonging to trait theory the big five. Basically a really supported view of lifespan and personality development. Not sure how it's going to play out - pretty complex to deal with, but I'm curious to see how it might be used in game design? So far I haven't played a game with explicit editable psychological variables, except DnD traits. Aside, I've added the WIP 3D space station and colonist pods that I'm modelling in Blender, along with a starfield skybox to make it like it's in space. I also imported the starter FPS from Unity to be able to move around. The design issue is whether the Presence and immersive factor of this extra layer is worth it. I appreciate the sci-fi-ness of seeing the character creation UI float in air like a holograph though. The next issue will be to make it raycastable/interactable like this.`
 
 ...Was also trying to address the perceived lack of the character edit through adding more variables to the editing choices (contrary to what I had observed would be a bad idea in the conversations page) and the start of the 3D layer from my ideas of version 2. Basically, I got a design block there and I have been stuck on it the past few days.
+
+The next is the last commit: 
+
+Commit 6c907b7: `Added world-space interaction with creation menu (overlay vs. world); Added player states; Added player reset location scriptable object. This commit brings together the newborn edit menu of version 1 and the placeholder 3D virtual world of version 2. Speculation is that it generates new conceptual clicks from making the player play as a double-entity : Creator and Creature. This would enable interesting play around metaphysical aspects of gameplay, to be generalized for any creation-endeavor that happens in-game, and ultimately create an artistic metaphor for Man vs. God components outside the game, which is the intended desire.`
+
+I mentioned a new conceptual click, something about the Creator and Creature angle. It seems a bit silly now; why do we have to forget stuff so easily? [MDM] Could the designer be a cursed amnesic? I vaguely remember the excitement I had about the idea. Something about potential exciting gameplay involving multiple views... The main interest was in the metaphysical aspect of the gameplay that the interaction with the menu in the 3D world could evoke or enable. Ultimately, the desire was to connect it with my biased interests in the Man vs. God theme, which is probably why I was enthused and forced myself in that direction.
+
+I'm particularly interested in what happened on July 14th, 2021 in the process journal.
+
+`# Wed, July 14th, 2021
+
+- [Design] The idea of adding meaning to the edits/progressing occurred this morning - I simulated the version 1 and it won't cut it like this. The general idea is to add an overarching frame behind the player's actions. First, to add persistence for colonists in the game : saving the colonists into a database or a JSON file will unlock new interactions over time. The general connection with the theme of death is the goal of reaching a distant planet colony with as many survived humans - these are reared from the "human baby farm" that the player, as the benevolent AI onboard the starship, will care until the destination is reached. This borrows ideas from Caravan RPGs, the survival/farming and the management genre. The game essentially stays a software in the future (the ship's colonist management software).
+
+_The software has different menu screens (perhaps the player will be able to walk around the spaceship too, to interact with colonist pods):_
+
+- 1 The colonist creation screen (what we did in iteration 1)
+- 2 The colonist dreamworld (mental link to each colonist's consciousness/mindscape as they remain in cryogene tubes until the colony planet is reached) where the player can meet in 3D the colonist and train/assign work to them as they grow to become adults/of age. Here psychology will be paramount to the healthy growth of the colonists (and perhaps religion)
+- 3 The database of the current colonist (to check their stats, age, learnings, diseases/conditions)
+- 4 The colonist trait R&D tree (to skill colonists up after they grow in the dreamworld)
+- 5 The gene cultivation farm (gene editing over the years of progression require materials)
+- 6 Destination galaxy map (starboard)
+
+Important colony stats come into mind related to gene editing:
+
+- Age
+- Expected lifespan
+- Expected QALYs (expected quality of life years)/Disease free
+
+Education now becomes an ongoing stat in this version since the dreamworld will see the colonists evolve over the years...`
+
+Here I sporadically outlaid the plans for a radical departure from version 1, which I then called version 2 (and kept calling it version 2 after that, so it was somehow cognitively fixed by that point and solidly distinguished from version 1). I believe one of my personal problems methodologically is that of a lack of concentration in my design history. If I lag too much in the implementation of a feature arising from a design decision, and if I feel that I need to update my design somehow in the journal, then it is likely that I will start adding details or problems/decisions that aren't necessarily grounded in the "real state" of the project. I need to somehow keep focus on the most important thing and to avoid this, I would benefit from mentioning a priority, no-brains-required todo list at the end of each session for the next session to pick up on immediately. That and to explicitly remind myself of the biggest stake and direction I had chosen and enthused during the last session. 
