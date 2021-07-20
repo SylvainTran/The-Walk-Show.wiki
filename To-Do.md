@@ -17,7 +17,7 @@ High level idea: The character edit menu is replicated and subverted to talk abo
 - ~~Same logic for baby skin colour changes (materials).~~ 
 - ~~The player should be able to preview the baby after any changes.~~
 - ~~Extension: Sound effects on each customization and narration to investigate the impact of each customization?~~
-- ~~Extension: Narrator AI system? (Version or solution #1): ~pseudo-code~, implementation // This has not been investigated thoroughly yet
+- Extension: Narrator AI system? (Version or solution #1): ~pseudo-code~, implementation // This has not been investigated thoroughly yet
 
 - Playtest feedback 1: Pending
 
