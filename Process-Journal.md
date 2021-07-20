@@ -141,7 +141,6 @@ Experimentally we can also see if it's interesting to add citizens to that pocke
 
 I'm working on the transition between version 1 and 2. While I'm doing that, dropping in the 3D environment made me think about the idea of visualizing artistically the "behind the scenes" of creating a character and dropping it in a virtual world. Creator/creature. The game would display a split half screen for each - or some form of relationship between the two sides. Garden pocket worlds.
 
-
 ### Sun, July 18th 2021
 
 - [Art] I added the models for the space station and colonist pods. 
@@ -165,3 +164,18 @@ Today I'm trying to tie up the last commit to make it more coherent. Namely, I'v
 - Something about creator/creature in relation to death and birth is appealing to me.
 
 Assignment: BACKTRACK and get back to first intentions; make a tree of decisions so far with associated commits
+
+### Tue, July 20th, 2021
+
+The last 'On Track' commit was on Tue, July 13th, 2021. I somehow started making different branches of design decisions after the following commit:
+
+Commit a0d5ca4: `Added scriptable object for 3D assets; Adde base async JSON save syst…
+…em; Added base tooltip system; Added base identification tab for the newborn, and initial psychological parameters; Added stats for the colonist; Changed the design of the view (monochrome). This commit is a transition between version 1 and version 2 of the game, while adding a few small game systems mentioned in the title. The main one being the save system, which allows for data persistence. The shift comes from realizing that version 1 seems a bit contrived? I felt the need to add a narrative framework around the game to make it more of a "complete" game experience. This is entirely subjective, but also related to my interests in creating a more accessible, marketable game of its own. I'll have to watch out for the scope and feature creep, but for now, it seems the fake software will have a few more pages outside of the newborn edit, and work around the theme of death and parenting in a more holistic way. At least that's the intention.`
+
+This commit was when I started blending the first version, which is only the character edit, and the second version which includes an extra 3D layer around the software. Why did I feel like adding that layer? I think I was concerned about the dissatisfaction of the character edit. Just before that, I had added sounds and narrator to certain toggles in an attempt to address those perceived issues. I hadn't play tested yet, though.
+
+Commit a0d5ca4 had the save system started and the tool tip system added. The next commit:
+
+Commit 77d4f0e: `Added base psychological traits editing choices; Added FPS starter; Added greybox placeholder space station 3D environment; Moved the character creation UI in there; Put starfield skybox. I added base psychological traits for editing belonging to trait theory the big five. Basically a really supported view of lifespan and personality development. Not sure how it's going to play out - pretty complex to deal with, but I'm curious to see how it might be used in game design? So far I haven't played a game with explicit editable psychological variables, except DnD traits. Aside, I've added the WIP 3D space station and colonist pods that I'm modelling in Blender, along with a starfield skybox to make it like it's in space. I also imported the starter FPS from Unity to be able to move around. The design issue is whether the Presence and immersive factor of this extra layer is worth it. I appreciate the sci-fi-ness of seeing the character creation UI float in air like a holograph though. The next issue will be to make it raycastable/interactable like this.`
+
+...Was also trying to address the perceived lack of the character edit through adding more variables to the editing choices (contrary to what I had observed would be a bad idea in the conversations page) and the start of the 3D layer from my ideas of version 2. Basically, I got a design block there and I have been stuck on it the past few days.
