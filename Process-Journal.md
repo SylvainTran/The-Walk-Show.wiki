@@ -252,4 +252,4 @@ In conclusion, I'm not done with the life editing menu just yet. Once I'm done w
 ### Changes
 
 - [Programming]
-- [Design] It's not metaphor friendly, the UI for the character edit. Not in an obvious way, at least? Hard to make an organic connection with something sensual and mechanically satisfying. Furthermore, I need to distinguish the needs/options between GT for current people, and GT for newborns.
+- [Design] It's not metaphor friendly, the UI for the character edit. Not in an obvious way, at least? Hard to make an organic connection with something sensual and mechanically satisfying. Furthermore, I need to distinguish the needs/options between GT for current people, and GT for newborns. Idea: it may require deeper insight on the context of the tool. If such a tool was ubiquitous, it would have economical repercussions immediately, if GT was privatized. The connection with monetary gain for each change could be important. To show how an individual's lifespan might change with each change might be a way to show a different meaning, that of privilege or the absurdity of paying for edits?
