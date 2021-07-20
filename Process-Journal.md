@@ -188,25 +188,25 @@ I mentioned a new conceptual click, something about the Creator and Creature ang
 
 I'm particularly interested in what happened on July 14th, 2021 in the process journal.
 
-`# Wed, July 14th, 2021
+`# Wed, July 14th, 2021`
 
-- [Design] The idea of adding meaning to the edits/progressing occurred this morning - I simulated the version 1 and it won't cut it like this. The general idea is to add an overarching frame behind the player's actions. First, to add persistence for colonists in the game : saving the colonists into a database or a JSON file will unlock new interactions over time. The general connection with the theme of death is the goal of reaching a distant planet colony with as many survived humans - these are reared from the "human baby farm" that the player, as the benevolent AI onboard the starship, will care until the destination is reached. This borrows ideas from Caravan RPGs, the survival/farming and the management genre. The game essentially stays a software in the future (the ship's colonist management software).
+`- [Design] The idea of adding meaning to the edits/progressing occurred this morning - I simulated the version 1 and it won't cut it like this. The general idea is to add an overarching frame behind the player's actions. First, to add persistence for colonists in the game : saving the colonists into a database or a JSON file will unlock new interactions over time. The general connection with the theme of death is the goal of reaching a distant planet colony with as many survived humans - these are reared from the "human baby farm" that the player, as the benevolent AI onboard the starship, will care until the destination is reached. This borrows ideas from Caravan RPGs, the survival/farming and the management genre. The game essentially stays a software in the future (the ship's colonist management software).`
 
-_The software has different menu screens (perhaps the player will be able to walk around the spaceship too, to interact with colonist pods):_
+`_The software has different menu screens (perhaps the player will be able to walk around the spaceship too, to interact with colonist pods):_`
 
-- 1 The colonist creation screen (what we did in iteration 1)
-- 2 The colonist dreamworld (mental link to each colonist's consciousness/mindscape as they remain in cryogene tubes until the colony planet is reached) where the player can meet in 3D the colonist and train/assign work to them as they grow to become adults/of age. Here psychology will be paramount to the healthy growth of the colonists (and perhaps religion)
-- 3 The database of the current colonist (to check their stats, age, learnings, diseases/conditions)
-- 4 The colonist trait R&D tree (to skill colonists up after they grow in the dreamworld)
-- 5 The gene cultivation farm (gene editing over the years of progression require materials)
-- 6 Destination galaxy map (starboard)
+`- 1 The colonist creation screen (what we did in iteration 1)`
+`- 2 The colonist dreamworld (mental link to each colonist's consciousness/mindscape as they remain in cryogene tubes until the colony planet is reached) where the player can meet in 3D the colonist and train/assign work to them as they grow to become adults/of age. Here psychology will be paramount to the healthy growth of the colonists (and perhaps religion)`
+`- 3 The database of the current colonist (to check their stats, age, learnings, diseases/conditions)`
+`- 4 The colonist trait R&D tree (to skill colonists up after they grow in the dreamworld)`
+`- 5 The gene cultivation farm (gene editing over the years of progression require materials)`
+`- 6 Destination galaxy map (starboard)`
 
-Important colony stats come into mind related to gene editing:
+`Important colony stats come into mind related to gene editing:`
 
-- Age
-- Expected lifespan
-- Expected QALYs (expected quality of life years)/Disease free
+`- Age`
+`- Expected lifespan`
+`- Expected QALYs (expected quality of life years)/Disease free`
 
-Education now becomes an ongoing stat in this version since the dreamworld will see the colonists evolve over the years...`
+`Education now becomes an ongoing stat in this version since the dreamworld will see the colonists evolve over the years...`
 
-Here I sporadically outlaid the plans for a radical departure from version 1, which I then called version 2 (and kept calling it version 2 after that, so it was somehow cognitively fixed by that point and solidly distinguished from version 1). I believe one of my personal problems methodologically is that of a lack of concentration in my design history. If I lag too much in the implementation of a feature arising from a design decision, and if I feel that I need to update my design somehow in the journal, then it is likely that I will start adding details or problems/decisions that aren't necessarily grounded in the "real state" of the project. I need to somehow keep focus on the most important thing and to avoid this, I would benefit from mentioning a priority, no-brains-required todo list at the end of each session for the next session to pick up on immediately. That and to explicitly remind myself of the biggest stake and direction I had chosen and enthused during the last session. 
+Here I sporadically outlaid the plans for a radical departure from version 1, which I then called version 2 (and kept calling it version 2 after that, so it was somehow cognitively fixed by that point and solidly distinguished from version 1). I believe one of my personal problems methodologically is that of a lack of concentration in my design history. If I lag too much in the implementation of a feature arising from a design decision, and if I feel that I need to update my design somehow in the journal, then it is likely that I will start adding details or problems/decisions that aren't necessarily grounded in the "real state" of the project. I need to somehow keep focus on the most important thing and to avoid this, I would benefit from mentioning a priority, no-brains-required todo list at the end of each session for the next session to pick up on immediately. That and to explicitly remind myself of the biggest stake and direction I had chosen and enthused during the last session. Most importantly, I think, I should just delay making any new design decisions UNTIL I completed all the implementation of the previous design major decision. 
