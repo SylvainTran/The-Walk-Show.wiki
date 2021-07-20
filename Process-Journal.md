@@ -259,4 +259,6 @@ In conclusion, I'm not done with the life editing menu just yet. Once I'm done w
 
 - [Observation] In many games, character editing is a cash shop thing (real life money feature). Here the customizations would cost virtual money - but it would be interesting if the costs were attached to a real website's shop...
 
+- [Thought] So the parallel website would show you what you could buy, what others bought, and perhaps the whole thing would create a meta-game effect? How could a website influence the gameplay and create a feeling that you are editing yourself in the future? 
+
 - [Design] ~~An idea to make the interaction feel more organic/impactful is to connect any changes in the character edit to an animation on a model (the actual patient coming in, or the baby in the newborn pod). Shaking the screen, with some painful screams?~~ Nobody would use a self-service gene editing tool if it was that painful!
