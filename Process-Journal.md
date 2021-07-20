@@ -262,3 +262,5 @@ In conclusion, I'm not done with the life editing menu just yet. Once I'm done w
 - [Thought] So the parallel website would show you what you could buy, what others bought, and perhaps the whole thing would create a meta-game effect? How could a website influence the gameplay and create a feeling that you are editing yourself in the future? 
 
 - [Design] ~~An idea to make the interaction feel more organic/impactful is to connect any changes in the character edit to an animation on a model (the actual patient coming in, or the baby in the newborn pod). Shaking the screen, with some painful screams?~~ Nobody would use a self-service gene editing tool if it was that painful!
+
+On a side note, if the idea with the character edit doesn't work, then I'll just consider it as a failed experiment and move on! That is, focus on other aspects of the game.
