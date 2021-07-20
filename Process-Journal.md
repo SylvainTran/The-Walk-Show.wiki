@@ -163,4 +163,5 @@ Today I'm trying to tie up the last commit to make it more coherent. Namely, I'v
 
 - The babies are persistent.
 - Something about creator/creature in relation to death and birth is appealing to me.
-- 
+
+Assignment: BACKTRACK and get back to first intentions; make a tree of decisions so far with associated commits
