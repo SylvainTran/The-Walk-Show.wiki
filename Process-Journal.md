@@ -263,4 +263,8 @@ In conclusion, I'm not done with the life editing menu just yet. Once I'm done w
 
 - [Design] ~~An idea to make the interaction feel more organic/impactful is to connect any changes in the character edit to an animation on a model (the actual patient coming in, or the baby in the newborn pod). Shaking the screen, with some painful screams?~~ Nobody would use a self-service gene editing tool if it was that painful!
 
-On a side note, if the idea with the character edit doesn't work, then I'll just consider it as a failed experiment and move on! That is, focus on other aspects of the game.
+~~- Death Whisper App / Embedded: If something happens to someone in the network, it alerts the others and they remember that~~
+
+- [Grim] On a side note, if the idea with the character edit doesn't work, then I'll just consider it as a failed experiment and move on! That is, focus on other aspects of the game.
+
+- [Thought] Played a bit of XCOM 2. GT is discussed in there as well, although it's more of a narrative theme and upgrade mechanic. The lots of custom soldiers getting promotions and then dying on you make you think about death a lot. Also replay-ability. I hadn't thought about the fact that character editing probably incentivizes replay-ability and emergent narrative (the characters make up their own stories, aren't defined by a set story).
