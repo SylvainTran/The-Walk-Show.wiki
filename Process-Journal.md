@@ -277,3 +277,5 @@ Discussing the idea of playing any software in a different environmental context
 The idea of a database management software in relation to the colonists that were created came to mind.
 
 Sorting, filtering, searching... These things could be playful, and made to connect to some kind of meaning? Order by most likely to survive? Some fake AI worker comes in and grabs the 10 most life-able babies from your database each Tuesday? 
+
+I quite like the idea of using sorting/searching as these are known techniques in CS, and they can be used potentially to create meaning in this context: the act of sorting becomes scary if you know that the list will be used to gather up/collect/group the most likely to survive etc.
