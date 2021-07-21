@@ -268,3 +268,12 @@ In conclusion, I'm not done with the life editing menu just yet. Once I'm done w
 - [Grim] On a side note, if the idea with the character edit doesn't work, then I'll just consider it as a failed experiment and move on! That is, focus on other aspects of the game.
 
 - [Thought] Played a bit of XCOM 2. GT is discussed in there as well, although it's more of a narrative theme and upgrade mechanic. The lots of custom soldiers getting promotions and then dying on you make you think about death a lot. Also replay-ability. I hadn't thought about the fact that character editing probably incentivizes replay-ability and emergent narrative (the characters make up their own stories, aren't defined by a set story).
+
+
+### Wed July 21th, 2021
+
+Discussing the idea of playing any software in a different environmental context (providing the player different information/cues/feelings) is interesting to me. The idea of bringing up the same tool/software but as you walk around, in different rooms... Maybe the software reacts to your location? But backtracking to the idea of software UI being holographic/AR/spatial enabled, that would justify adding a layer of walking around. The software follows you, not station/static anymore. Connection with remote/presence/locomotion.
+
+The idea of a database management software in relation to the colonists that were created came to mind.
+
+Sorting, filtering, searching... These things could be playful, and made to connect to some kind of meaning? Order by most likely to survive? Some fake AI worker comes in and grabs the 10 most life-able babies from your database each Tuesday? 
