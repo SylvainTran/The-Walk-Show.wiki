@@ -291,3 +291,7 @@ I kind of lean towards a mix of making it cheap and making it complicated for th
 _Dreamworld_
 
 The growing babies plead/beg you to let them live and see the end of their journey. But they don't know that you only plan to use them and kill them off for materials for the next new babies! Or they just get to live a happy life after. But, under the constant fear of death, they beg you to let them live!
+
+_Mini-game?_
+
+A software that kills people by using their IP address... Defend yourself from attackers... Death Note Software... (Okay, probably not. But a completely different direction would be a _killing software_ weapon. 
