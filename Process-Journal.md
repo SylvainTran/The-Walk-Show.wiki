@@ -294,4 +294,8 @@ The growing babies plead/beg you to let them live and see the end of their journ
 
 _Mini-game?_
 
-A software that kills people by using their IP address... Defend yourself from attackers... Death Note Software... (Okay, probably not. But a completely different direction would be a _killing software_ weapon. 
+A software that kills people by using their IP address... Defend yourself from attackers... Death Note Software... (Okay, probably not. But a completely different direction would be a _killing software_ weapon.
+
+_Alteration_
+
+An embedded death-tracing software... Elite soldiers in the future wear it. It simulates deaths, and optimizes by choosing the least likely path to death. Detects fatal injury-causing objects from the environment. Focus on the word _path_. A path for the baby: life or death. What are its paths... The database decides...
