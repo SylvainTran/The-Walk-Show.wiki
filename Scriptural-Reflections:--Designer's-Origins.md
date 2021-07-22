@@ -5,21 +5,21 @@ Why do I really want to use life to speak about death? I wondered myself. It's r
 
 But it's inspiration too, and I could speculate a software that _attempts_ to do it. The following passages of scripture are excellent guides on the subject to me:
 
-`Revelation 21:4`
-`‘He will wipe every tear from their eyes. There will be no more **death**’ or mourning or crying or pain, for the old order of things has passed away.”`
+`Revelation 21:4
+‘He will wipe every tear from their eyes. There will be no more **death**’ or mourning or crying or pain, for the old order of things has passed away.”`
 
-`1 Thessalonians 4:13-14`
+`1 Thessalonians 4:13-14
 
-`Brothers and sisters, we do not want you to be uninformed about those who sleep in death, so that you do not grieve like the rest of mankind, who have no hope. For we believe that Jesus died and rose again, and so we believe that God will bring with Jesus those who have fallen asleep in him.`
+Brothers and sisters, we do not want you to be uninformed about those who sleep in death, so that you do not grieve like the rest of mankind, who have no hope. For we believe that Jesus died and rose again, and so we believe that God will bring with Jesus those who have fallen asleep in him.`
 
-`John 14:1-2`
-`“Do not let your hearts be troubled. You believe in God; believe also in me. My Father’s house has many rooms; if that were not so, would I have told you that I am going there to prepare a place for you?`
+`John 14:1-2
+“Do not let your hearts be troubled. You believe in God; believe also in me. My Father’s house has many rooms; if that were not so, would I have told you that I am going there to prepare a place for you?`
  
-`John 16:22`
-`“Therefore you too have grief now; but I will see you again, and your heart will rejoice, and no one will take your joy away from you.`
+`John 16:22
+“Therefore you too have grief now; but I will see you again, and your heart will rejoice, and no one will take your joy away from you.`
 
-`1 Corinthians 15:55`
-`“O death, where is your victory? O death, where is your sting?”`
+`1 Corinthians 15:55
+“O death, where is your victory? O death, where is your sting?”`
 
 Again with the idea of rooms.
 
