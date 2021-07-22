@@ -299,3 +299,11 @@ A software that kills people by using their IP address... Defend yourself from a
 _Alteration_
 
 An embedded death-tracing software... Elite soldiers in the future wear it. It simulates deaths, and optimizes by choosing the least likely path to death. Detects fatal injury-causing objects from the environment. Focus on the word _path_. A path for the baby: life or death. What are its paths... The database decides...
+
+_Beauty of Life and Death_
+
+Life oft dotes on its bitter sister 
+
+Whose walk are fragile high heels 
+
+Made only of glass that glimmer 
