@@ -279,3 +279,11 @@ The idea of a database management software in relation to the colonists that wer
 Sorting, filtering, searching... These things could be playful, and made to connect to some kind of meaning? Order by most likely to survive? Some fake AI worker comes in and grabs the 10 most life-able babies from your database each Tuesday? 
 
 I quite like the idea of using sorting/searching as these are known techniques in CS, and they can be used potentially to create meaning in this context: the act of sorting becomes scary if you know that the list will be used to gather up/collect/group the most likely to survive/fitness ranking etc.
+
+## Meeting 2
+
+We talked about people's games - I enjoyed hearing about others' projects and to get some feedback on mine. Pippin said that a cheap way to make it more expressive would be to generate stories of what happens to the colonists.
+
+Madeleine mentioned Spore, which has a very extensive character creation. Lots of discrete choices, and the idea of God and evolution stuff.
+
+I kind of lean towards a mix of making it cheap and making it complicated for the fun of it - you would tend for the babies (they don't instantly become adults, right?) and the materials to feed them are exchangeable / re-assignable by you. You could "track" their progress and decide where to re-allocate the materials depending on projections (fitness scores?) - starving off or killing off some unlucky babies on the way. Then it would be all about death - make it an economic death?
