@@ -302,8 +302,8 @@ An embedded death-tracing software... Elite soldiers in the future wear it. It s
 
 _Beauty of Life and Death_
 
-Life oft dotes on its bitter sister 
+Death dotes her sister 
+Who walks on fragile high heels 
+Made only of glass that glimmer
 
-Whose walk are fragile high heels 
-
-Made only of glass that glimmer 
+The interface of the software that creates the colonists could have a sister interface -- that of death, permitting to kill things... including the colonists...
