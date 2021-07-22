@@ -6,10 +6,9 @@ Why do I really want to use life to speak about death? I wondered myself. It's r
 But it's inspiration too, and I could speculate a software that _attempts_ to do it. The following passages of scripture are excellent guides on the subject to me:
 
 `Revelation 21:4
-‘He will wipe every tear from their eyes. There will be no more **death**’ or mourning or crying or pain, for the old order of things has passed away.”`
+‘He will wipe every tear from their eyes. There will be no more death or mourning or crying or pain, for the old order of things has passed away.”`
 
 `1 Thessalonians 4:13-14
-
 Brothers and sisters, we do not want you to be uninformed about those who sleep in death, so that you do not grieve like the rest of mankind, who have no hope. For we believe that Jesus died and rose again, and so we believe that God will bring with Jesus those who have fallen asleep in him.`
 
 `John 14:1-2
