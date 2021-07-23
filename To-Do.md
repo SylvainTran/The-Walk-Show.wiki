@@ -37,7 +37,7 @@ Address any pending implementation or issues of iteration 1. Finish its high lev
 
 - Experiment/think through the order and sequence of sliders, toggles, content of each UI element and how this impacts the overall meaning
 - Experiment with different sounds and voices
-- Finish the save system's implications: Puts baby in a pod, can walk to it and interact with it (print info for now)
+- Finish the save system's implications: Puts baby in a pod, can walk to it and interact with it (print info for now - can list the active colonists in a page of the dashboard OS)
 - Carry through with what it means to "finalize" a colonist/baby in the gameplay
 
 - Playtest feedback 3
