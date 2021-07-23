@@ -307,3 +307,29 @@ _Beauty of Life and Death_
 - `Made only of glass that glimmer`
 
 The interface of the software that creates the colonists could have a sister interface -- that of death, permitting to kill things... including the colonists... CHARACTER DELETION IN GAMES! IT'S MURDER!
+
+### Thu, July 22th 2021
+
+- [Programming] Today I put up the input interaction system for opening and closing the dashboard OS and made sure it didn't conflict with the in-world UI triggers (there's only one for now). I had to learn how to use Unity's new input binding system but it was surprisingly easier than expected. For now I'm still using an event-driven pattern and trying to avoid mutating too many states to simplify debugging, and scaling across different game components.
+
+- [Design] I'm at the point where I need to design the core gameplay other than the character edit. Keeping in mind Pippin's advice for being cheap (I wasn't crowdfunded 50k for this game), I'm going to try brainstorming a few cheap ideas. The ones I have in mind currently:
+  - A drag and drop enabled hearthstone UI board when the player opens the dashboard OS: allows ordering the current colonists in terms of... this is the part I'm unsure of. Managing a fake database was the idea of this part of the software--if there are only four colonists at all times, then it will be a kind of one-to-one managing of a small team of colonists. The opposite end is a much bigger, generated database of colonists, but that would take away the point of editing characters one-by-one, unless it's supposed to grow indefinitely. Micro.
+  - A much larger list of colonists to trie, but with the choice of now editing a lot of them for various results through the character editor? Though the point is death, the angle could be massive genocide or sacrifice? Macro.
+-[Design] For scope, cheapness and for more personal interaction opportunities, I prefer the micro for now. It seems the macro would turn the experience into an actual database simulator management game, which gives me a cold feeling. Prototyping the micro version needs a few requirements and details established... The point is to give the aura of "death" in this part of the experience.
+I want to give the player the impression that each colonist's life is fragile, and that they are skirting on the edges of life, or flirting with death constantly. The feeling of walking on eggshells? Predatory death? First, the colonists grow like plants.
+
+Let's say there are four colonists. For each colonist, there is a set of parameters that are vital for its survival (either a target weakness, or fatal condition). A fitness score is calculated... after the character's base stats are setup already (we are editing the result). This makes each character a combination of procedural and user-generated. The player can only increase as long as they have enough resources on the ship, and the ship has its own health/fuel to maintain.
+
+A few sketchy ideas:
+- Option #1: [Fitness statistics and procedural growth]
+- Battle: fitness depends battle performance <- player can spend resources to edit genes for battle skills/talents that can be helpful statistically? Likened to sport and randomness performance in a match?
+- Health: fitness depends on health <- player can spend resources to edit genes for diseases/healthiness in a preventive or corrective way?
+- Option #2: [Graph] Da, Jo, Bin, and Koo. Upon the player creating them, they are put together in a common graph. Each wants to survive - to survive is to reach the end of the colonist's character creation path, sending them off successfully on the colony planet (happy cheap ending here). The user-defined parameters each define a value that needs to be matched or exceeded, like the filling of a progress bar. But to reach each value, a resource material is consumed from the player's colonist hatching ship. Too much consumption too quickly, and the ship runs out of fuel, and it's game over. Thus the colonists have to generate a resource to fuel the ship, which they do by reaching each desired value in the graph. However, there are four colonists at all times. If one colonist attempts to fill a node's target value too intensively, then the others won't have enough to meet their own target values... [Thoughts] Doesn't sound fun yet.
+
+Survival is at the hand of the player ultimately? 
+
+### Fri, July 23th 2021
+
+- [MDM] If I plan something, it will likely not turn out the correct way or as intended. I have then wasted design resources on speculative design - but I want to materialize the designs concretely. The most direct way to do this would be to design incrementally in a hacker/tactical and planner/strategical way both. I start generating limited options from the last iteration only (that is they have to branch from previous choices). At each pass, I estimate the likelihood of continuing down that path by testing minimal changes to the design and program. That is, I start by implementing the core experience first. What are the minimal things for it? Then I implement it, and then I ask myself if I reached the objectives of the experience. If so, I stop and backtrack to polish previous steps, if not I continue to revise existing branches. I ask myself what are the next branches?
+
+- [Programming] Needs to figure out if the colonists are added to the scene at the end of the character edit, or always loaded upon querying the database/printing all the colonists in the dashboard OS. Since we have a finite and small max number of colonists which is 4, we can just store these in an array. First, we check if the player has enough resources to create any character. If they do, check if the max n of colonists is not reached yet.
