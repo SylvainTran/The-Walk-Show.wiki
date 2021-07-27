@@ -3,6 +3,7 @@ mechanisms to support their implementation. Since what we think to specify is po
 
 ### Iteration 1
 
+- Setting things On And Off
 - World canvas vs overlay 
 - Mesh changes
 - Event-driven paradigm
@@ -14,3 +15,6 @@ mechanisms to support their implementation. Since what we think to specify is po
 - Cinemachine integration
 
 ### Iteration 3
+- JSON file loading
+- Event-driven patterns in Unity
+- The New Input System
