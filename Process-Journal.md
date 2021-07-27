@@ -343,3 +343,6 @@ Survival is at the hand of the player ultimately?
 
 - [MDM] Perhaps one of the flaws of my approach so far has been in over relying on written thought experiments. Almost always, the concept _just sounds good_ on paper, like fiction, but then feels completely different on a gameplay level. That's as expected, but there is a different result in trying to make meaning using language for meaning, and in trying to use language to communicate design intentions. But why can't I tell that as I'm imagining a concept? I want to think more about this, but I need to get back to my prototype.
 
+### Stupid idea
+I already have a file called "colonists.json". But I don't have a file called "deadcolonists.json".
+deadcolonists.json: Used to load a gallery of dead colonists in the dashboard OS. Perhaps also how they were killed by the player or by events?
