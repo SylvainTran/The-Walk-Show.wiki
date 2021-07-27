@@ -346,3 +346,13 @@ Survival is at the hand of the player ultimately?
 ### Stupid idea
 I already have a file called "colonists.json". But I don't have a file called "deadcolonists.json".
 deadcolonists.json: Used to load a gallery of dead colonists in the dashboard OS. Perhaps also how they were killed by the player or by events?
+
+### Tue, Jul 27th 2021
+
+The following isn't a new idea thread but the culmination of my brainstorming and realistic assessment:
+- The colonists can be chatted with through the dashboard OS interface, in the Mist Room or database.
+- There is a cooperative, mixed procedural algorithimic personality and lifespan parameters - health/fitness - combined with the simplicity of the user's defined parameters through the character edit
+- The content of the chats are themed on life/death, the colonists' fear of death and cues that they might die / at risk to die soon
+- The User can potentially save colonists from death from reading chat logs with the said illness/death cues, at the expanse of Materials
+- Dead colonists will be remembered by colonists in the same group / generation (max of four at all times for now) - mentioned in chats sometimes, might influence their outcomes too
+- Dead colonists will be salvageable for Materials for keeping other colonists alive longer, and this also influences the chat discussions about life and death and cannibalism/consumption
