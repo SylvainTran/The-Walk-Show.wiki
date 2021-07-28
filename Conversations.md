@@ -32,6 +32,6 @@ Me: Yeah good point, so I thought that one way would be to make sure the player 
 
 A: Oh yeah that could work
 
-Me: So like a blend of modified character creator/delete, RO, chess, with an atmospheric sci-fi themed narrative, in a spaceship en route towards a colony planet. Goal is to reach the colony/survive by crafting characters and sacrifice them tactically (salvage materials) to continue the trip. I have about a month left  to experiment lol.  thanks a lot so far been pretty helpful !
+_I rambled about an out of scope version of the game, involving my latest ideas_
 
 A: wow that sounds wild lol
