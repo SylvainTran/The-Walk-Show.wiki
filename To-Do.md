@@ -54,7 +54,15 @@ Address any pending implementation or issues of iteration 1. Finish its high lev
 
 4. When a colonist receives an event, the player can see the resolution in the dashboard. 
 
-5. When a colonist dies, its experiences are written down to the spaceship database, and others colonists can learn from them. The bodies can be transferred to increase ship health or other colonists health, sometimes mutating their stats and giving perks including related to their own death outcomes 
+5. When a colonist dies, its experiences are written down to the spaceship's 'knowledge' page, and others colonists can learn from them. The bodies can be transferred to increase ship health or other colonists health, sometimes mutating their stats and giving perks including related to their own death outcomes 
+
+6. The ship has a health - reaching 0 means game over. Can have over-health. 
+
+7. Repair/Problem events unattended to reduce the ship's health over time, depending on their severity. Fixing a repair event means assigning a colonist to it, which can trigger colonist health / death events (repairs are perilous, and dangerous organisms may attack the colonist whether inside (health) or outside (physical danger)). Simple event-based combat based on the colonist's and the event initiator's stats.
+
+8. The goal is to reach the destination mentioned in the narrative. Distance to target diminishes overtime and is slowed down or even stopped completely depending on impending repair/problem events. Game is won when distance = 0. Events may increase in difficulty progressively the shorter the distance is.
+
+9. Donating/transferring a dead colonist's knowledge and/or health (including to death) gives genetic perks to the receiving colonist
 
 ## Artistic: 
 
@@ -62,6 +70,8 @@ At least one main expression artistic thing must be implemented fully:
 
 1. The dead colonists form up a gallery in the Death Room 
 
-2. Can be viewed up close and stats inspected, with event/learnings transmitted to other colonists 
+2. Can be viewed up close and stats inspected, with the event/knowledge transmitted to other colonists 
 
-3. An obituary and maybe a poem is generated for each dead colonist 
+3. [Procedural] An obituary and maybe a poem is generated for each dead colonist 
+
+4.[Procedural] Colonists can be chatted to - they will bring up past dead colonists and their "heroic repair/problem" resolution deeds, and "knowledge imparted or materials given to the spaceship". [Procedural] Colonists mainly speak about death and life, their own and others.
