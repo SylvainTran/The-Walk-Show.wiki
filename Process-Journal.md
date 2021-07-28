@@ -371,3 +371,8 @@ Potentially, seeing / gathering death wishes from colonists who are terminally i
 
 Seeing Pippin's link was also pretty interesting. I think that's where I kind of felt tempted to focus more on narrative expressivity.
 Thinking about it again, I think when Pippin mentioend the idea of the "cheap ending", it kinda responds well to the idea of not necessarily needing/wanting to do stuff with the character after creating them (submitting is enough). Of course, the journey with custom characters is awesome but it's out of scope mainly, hence the whole mini-scope on the character creation thing.
+
+
+### Wed, July 28th 2021
+
+The To-do page contains the new iteration's goals. It's hard to program something without having clear ideas, so I tried to make it clear. I might go a bit over 60 hours but since I'm practicing more advanced programming and development I see it as training and portfolio development now. The idea about death is now around this spaceship maintenance idea - life and death are balanced like the repairs needed on a spaceship in a destination towards a better future.
