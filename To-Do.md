@@ -41,3 +41,27 @@ Address any pending implementation or issues of iteration 1. Finish its high lev
 - Carry through with what it means to "finalize" a colonist/baby in the gameplay
 
 - Playtest feedback 3
+
+### Rapid iteration 4
+
+## Gameplay: 
+
+1. Create a new colonist - Submittable – Saved to JSON and Loadable 
+
+2. Colonist lives and receives events that can improve its health or diminish it 
+
+3. Colonists often die, until player develops a) tech to delay it, b) sacrifice other colonists to "merge" with a single one 
+
+4. When a colonist receives an event, the player can see the resolution in the dashboard. 
+
+5. When a colonist dies, its experiences are written down to the spaceship database, and others colonists can learn from them. The bodies can be transferred to increase ship health or other colonists health, sometimes mutating their stats and giving perks including related to their own death outcomes 
+
+## Artistic: 
+
+At least one main expression artistic thing must be implemented fully: 
+
+1. The dead colonists form up a gallery in the Death Room 
+
+2. Can be viewed up close and stats inspected, with event/learnings transmitted to other colonists 
+
+3. An obituary and maybe a poem is generated for each dead colonist 
