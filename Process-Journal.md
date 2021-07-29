@@ -380,3 +380,15 @@ The To-do page contains the new iteration's goals. It's hard to program somethin
 The current solution to my earlier design problems concerning the character creator's lack of expressivity is to add "artistic surrogate" components to the game. Colonists that die trigger a generated obituary/poetry to pay them tribute for their contribution to the spaceship's and other colonists' welfare. There will be death-themed dialogue and 3D sculptures. The onion design will be to make everything feel like it's death themed, while creating new colonists, and managing dead colonists to help those alive will be the core experience. Colonists are dramatic and confused and panicked due to this strange world. Like a space soap opera. The name of the game is now tentatively:
 
 The Surrogates
+
+
+### Thu, July 29th 2021
+
+- [Design] Revamped the fake OS. It now has a clearer game design function in terms of being a fake _spaceship OS that deals with death through the game actions it provides to the player_. For example, the goal is clear: to reach the end of the _Highway_, which is explained in-game further, by providing a distance in miles left to destination. The ship health and repair events make sense given it's a ship maintenance OS, and at the same time they're game design functions too: the health is what the player focuses on keeping above 0%, and repair events are the player's focus or what they do.
+
+-[Design - Name change] The "database" is now the _Med Bay_. If this is something I like, it may change into the _Vocabulary Bay_ later (weird thought experiment version analogy)
+- The "Mist Room" is now the _Mind Room_, where speculatively the software allows talking into the minds of a simulated dead or alive colonist for ... content.
+- _Genomic Tech Tree_ was added. This is where the player makes meaningful choices about upgrades to the ship and colonist genes that can be played with. Sense of playful progression representation
+- _Ship Repairs_ This is what the player mainly deals with to keep the ship alive. This is represents the problem space for the player. The player assigns colonists to work on things to repair as they break down; colonists may get injured or into space collisions with cosmic demons there, and hopefully catch fatal diseases or even die (so that the brief is met)
+- _Event Log_. That's where we cheaply (Pippin's idea) see what happens to the colonist as they work on the ship repairs or while they are on offline duty!
+- _Ask Gortana a question_ Experimental chatbot feature. Not quite sure honestly. The AI angle is hot as hell but I want a solid core gameplay first.
