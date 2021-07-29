@@ -1,14 +1,14 @@
 To-Do:
 
-# Pre-development work:
+# Pre-development work
 - ~~Analyze resource/requirement costs and technical feasibility~~
 - ~~Add a link to the OneNote folders.~~
-- Finish pre-development work : brainstorming sketches/low-fi visualization // THIS HAS TO BE DONE MORE SERIOUSLY AS IT MAY HELP MORE THAN I THOUGHT
+- ~~Finish on-going pre-development work : brainstorming sketches/low-fi visualization~~
 - ~~Finish pre-development work : high level thoughts~~ // This is kind of ongoing
 
-# Development work:
+# Development work
 
-### Rapid iteration 1. 
+### Rapid iteration 1 
 
 High level idea: The character edit menu is replicated and subverted to talk about the meaning and speculative dangers/benefits of GT around death and parenting.
 
@@ -45,7 +45,7 @@ Address any pending implementation or issues of iteration 1. Finish its high lev
 
 ### Rapid iteration 4
 
-## Gameplay: 
+## Gameplay Development 
 
 1. ~~Create a new colonist - Submittable – Saved to JSON and Loadable~~
 2. Colonist lives and receives events that can improve its health or diminish it 
@@ -57,7 +57,7 @@ Address any pending implementation or issues of iteration 1. Finish its high lev
 8. The goal is to reach the destination mentioned in the narrative. Distance to target diminishes overtime and is slowed down or even stopped completely depending on impending repair/problem events. Game is won when distance = 0. Events may increase in difficulty progressively the shorter the distance is.
 9. Donating/transferring a dead colonist's knowledge and/or health (including to death) gives genetic perks to the receiving colonist
 
-## Artistic: 
+## Artistic Development 
 
 At least one main expression artistic thing must be implemented fully: 
 
