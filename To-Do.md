@@ -47,7 +47,7 @@ Address any pending implementation or issues of iteration 1. Finish its high lev
 
 ## Gameplay: 
 
-~~1. Create a new colonist - Submittable – Saved to JSON and Loadable~~
+1. ~~Create a new colonist - Submittable – Saved to JSON and Loadable~~
 2. Colonist lives and receives events that can improve its health or diminish it 
 3. Colonists often die, until player develops a) tech to delay it, b) sacrifice other colonists to "merge" with a single one 
 4. When a colonist receives an event, the player can see the resolution in the dashboard. 
