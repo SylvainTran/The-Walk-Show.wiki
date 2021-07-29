@@ -1,20 +1,23 @@
 ### Living 3Cs
 _This document is a living creature that evolves over time. Items marked [Core] are high priority in terms of brief relevance and artistic expression potential. Items marked [Stretch] are only envisioned if polish time is good enough and the idea has survived by then._
 
-### Movement: 
+### Movement
+ 
 - Left/Right/Forward/Backward 
 - [Stretch] To get to different ship rooms   
 - To view the stars, colonists 
 - [Stretch] Menus react differently in rooms 
 - [Core] Pages chance with buttons, [Stretch] Shortcut bindings later
 
-### Camera: 
+### Camera
+ 
 - First person view, no arms/hands 
 - Can rotate view by 365 degrees using the mouse 
-- Camera centered at the origin, of view, mouse cursor is locked at the center of the screen 
+- Camera centred at the origin, of view, mouse cursor is locked at the centre of the screen 
 - [While in a menu] 2D view of menu overlay, player is not rendered temporarily [Core]
 
-### Character Actions:  
+### Character Actions
+  
 - Interact Button: 
 - To interact with death-related objects (dead gallery, sculptures, poetry)  
 - Input Binding: "Enter" 
@@ -23,15 +26,15 @@ _This document is a living creature that evolves over time. Items marked [Core] 
 
 - To create new colonists  
 - Can see costs/benefits ratio? [Core]
-- Sex, age, height, color, face, torso, voice? Immune system strength (COSTs here) [Core]
+- Sex, age, height, color, face, torso, voice? Immune system strength (COSTS here) [Core]
 - [Narrative quirks, potential relationship system later. [Stretch] Favorite thing, hated thing 
 - Temperament and OCEAN psychological traits, stress tolerance levels, baseline moral levels [Core]
-- Skills (Physical, mental, social) (COSTs here) 
+- Skills (Physical, mental, social) (COSTS here) 
 - [Stretch] Can choose to start with max 3. perks from past dead colonists/existing ones (COSTs here) [Core]
 - To edit current colonists' genes (interact while in range with the world space creation menu, genomic room) [Core]
 - [Sister interface idea - if genomic tech tree perks chosen] To kill colonists or decrease their resource consumption?
 
-### Dashboard OS
+### Dashboard OS [Core]
 
 - Input Binding: "Tab"
 - Exit Binding: "Esc"
@@ -80,7 +83,7 @@ _This document is a living creature that evolves over time. Items marked [Core] 
 - View of old events - archived here 
 - Psychological reports – periodic randomly generated psych reports 
 - Report generation is influenced/weighted by psych traits in character creation 
-- Death / suicidal ideation / behavior reports 
+- Death / suicidal ideation / behaviour reports 
 - Stability rating assigned by psychologist colonist or AI [Stretch]  
 - Recommendation to address stressors, moral; advice of success is influenced by personality, moral and stress levels
 
@@ -109,7 +112,6 @@ _This section defines a few of the events mentioned beforehand._
 ## Ship Repair Events [Core]
 
 - [Types: Minor Injury, Demon Alien Battle, Strange Illness, Repair Attempt Success, Repair Attempt Failure, Suicide Ideation, Suicide Attempt] 
-
 - When colonist progression on repair < 100 && >= 75  
 - When colonist progression on repair <= 75 && >= 50  
 - When colonist progression on repair <= 50 && >= 25 [Type: Fatal Injury, Greater Demon Alien Battle, Fatal Disease, Demonic Alien Possession, Berserk/Frenzy Illness, Biological Corruption] 
