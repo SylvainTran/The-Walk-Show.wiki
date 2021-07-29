@@ -37,8 +37,9 @@ Address any pending implementation or issues of iteration 1. Finish its high lev
 
 - Experiment/think through the order and sequence of sliders, toggles, content of each UI element and how this impacts the overall meaning
 - Experiment with different sounds and voices
-- Finish the save system's implications: Puts baby in a pod, can walk to it and interact with it (print info for now - can list the active colonists in a page of the dashboard OS)
-- Carry through with what it means to "finalize" a colonist/baby in the gameplay
+- Finish the save system's implications: Puts baby in a pod, can walk to it and interact with it ~~(print info for now - can list the active colonists in a page of the dashboard OS)~~
+- ~~Carry through with what it means to "finalize" a colonist/baby in the gameplay~~
+- Conversation/consult with other experienced gamers
 
 - Playtest feedback 3
 
@@ -46,22 +47,14 @@ Address any pending implementation or issues of iteration 1. Finish its high lev
 
 ## Gameplay: 
 
-1. Create a new colonist - Submittable – Saved to JSON and Loadable 
-
+~~1. Create a new colonist - Submittable – Saved to JSON and Loadable~~
 2. Colonist lives and receives events that can improve its health or diminish it 
-
 3. Colonists often die, until player develops a) tech to delay it, b) sacrifice other colonists to "merge" with a single one 
-
 4. When a colonist receives an event, the player can see the resolution in the dashboard. 
-
 5. When a colonist dies, its experiences are written down to the spaceship's 'knowledge' page, and others colonists can learn from them. The bodies can be transferred to increase ship health or other colonists health, sometimes mutating their stats and giving perks including related to their own death outcomes 
-
 6. The ship has a health - reaching 0 means game over. Can have over-health. 
-
 7. Repair/Problem events unattended to reduce the ship's health over time, depending on their severity. Fixing a repair event means assigning a colonist to it, which can trigger colonist health / death events (repairs are perilous, and dangerous organisms may attack the colonist whether inside (health) or outside (physical danger)). Simple event-based combat based on the colonist's and the event initiator's stats.
-
 8. The goal is to reach the destination mentioned in the narrative. Distance to target diminishes overtime and is slowed down or even stopped completely depending on impending repair/problem events. Game is won when distance = 0. Events may increase in difficulty progressively the shorter the distance is.
-
 9. Donating/transferring a dead colonist's knowledge and/or health (including to death) gives genetic perks to the receiving colonist
 
 ## Artistic: 
@@ -69,9 +62,6 @@ Address any pending implementation or issues of iteration 1. Finish its high lev
 At least one main expression artistic thing must be implemented fully: 
 
 1. The dead colonists form up a gallery in the Death Room 
-
 2. Can be viewed up close and stats inspected, with the event/knowledge transmitted to other colonists 
-
 3. [Procedural] An obituary and maybe a poem is generated for each dead colonist 
-
 4.[Procedural] Colonists can be chatted to - they will bring up past dead colonists and their "heroic repair/problem" resolution deeds, and "knowledge imparted or materials given to the spaceship". [Procedural] Colonists mainly speak about death and life, their own and others.
