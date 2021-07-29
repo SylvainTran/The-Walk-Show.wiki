@@ -10,7 +10,7 @@ _This document is a living creature that evolves over time._
 
 ### Camera: 
 - First person view, no arms/hands 
-- Can rotate view 2PI rad by using the mouse 
+- Can rotate view by 365 degrees using the mouse 
 - Camera centered at the origin, of view, mouse cursor is locked at the center of the screen 
 - [While in a menu] 2D view of menu overlay, player is not rendered temporarily 
 
@@ -24,26 +24,33 @@ _This document is a living creature that evolves over time._
 - To create new colonists  
 - Can see costs/benefits ratio? 
 - Sex, age, height, color, face, torso, voice? Immune system strength (COSTs here) 
-- Favorite thing, hated thing 
+- [Narrative quirk, stretch potential relationship system later] Favorite thing, hated thing 
 - Temperament and OCEAN psychological traits, stress tolerance levels, baseline moral levels 
 - Skills (Physical, mental, social) (COSTs here) 
-- Can choose to start with max 3. perks from past dead colonists/existing ones (COSTs here) 
+- [Stretch] Can choose to start with max 3. perks from past dead colonists/existing ones (COSTs here) 
 - To edit current colonists' genes (interact while in range with the world space creation menu, genomic room) 
-- [Sister interface] To kill colonists or decrease their resource consumption? 
+- [Sister interface idea - if genomic tech tree perks chosen] To kill colonists or decrease their resource consumption? 
 
-## Dashboard OS: 
-- Medical Bay 
+### Dashboard OS
+
+- Input Binding: "Tab"
+- Exit Binding: "Esc"
+
+##  Medical Bay 
+
 - View of colonist Name, HP, conditions: immune system strength, stress levels, moral level 
 - View of colonist portrait icon [Stretch: Face reveals pain/hurt/psych state] 
 - View of colonist dead or alive status 
 
 ## Mortuary 
+
 - View of dead colonists Name, age, death cause, occupation, overall contributions 
 - View of dead colonists' overall contributions 
 - View list of what colonist's dead body could further contribute to other colonists or ship health 
-- View of procedurally generated obituary depending on above elements, and one line poetry, favorite thing 
+- View of procedurally generated obituary depending on above elements, and one line poetry, favourite thing 
 
 ## Ship repairs 
+
 - View of impending ship repair events 
 - Can assign alive colonists to each event 
 - Can view progression of repair (%) 
@@ -163,5 +170,8 @@ _This document is a living creature that evolves over time._
 
 ## Repair Event 
 
+- Types: Mental, Physical
+- Difficulty: Low, Normal, High (% of each depends on ship destination progress
+- Successful: Base chance + Random chance + Weighting with colonist's skills in Mental, Physical + Moral levels
 - Successful: Base + Scaling with difficulty reward in ship resources, potential perks 
 - Failure: -5 morale, +5% stress levels
