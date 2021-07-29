@@ -393,3 +393,11 @@ The Surrogates
 - _Event Log_. That's where we cheaply (Pippin's idea) see what happens to the colonist as they work on the ship repairs or while they are on offline duty! 
 - Reports - that's where old event logs get archived. Also where potentially the hugely liked "Fake psychological reports" may end up. Hugely like the idea of psychological reports from previous time served at Correctional Services Canada, and Mass Effect 2 had such a system that was really satisfying to me
 - _Ask Gortana a question_ Experimental chatbot feature. Not quite sure honestly. The AI angle is hot as hell but I want a solid core gameplay first.
+
+### Artistic Surrogates
+
+This is a core part of the experience: having bits of expressivity that makes the brief happy (and myself. And Pippin probably.)
+- Fake colonist obituary with small poem "headlines" about their contributions and dreams
+- Death sculptures
+- Sad violin and piano music
+- Interesting death themed chats with alive - and dead - colonists in the Mind Room. Meaningful if the colonists are still alive and about to die functionally (low health), and weird if they're already dead
