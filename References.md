@@ -5,7 +5,7 @@
 - https://en.wikipedia.org/wiki/Weird_fiction
 - https://en.wikipedia.org/wiki/Slipstream_genre
 
-### The Numenous (Noumenon) [Consulted on Thu, July 29th, 2021]
+### The Numenous (Noumenon), feelings of the Holy, Majestas, Mysterium, Tremendum, Fascinans [Consulted on Thu, July 29th, 2021]
 - https://en.wikipedia.org/wiki/Numinous
 - https://en.wikipedia.org/wiki/Noumenon
 - https://www.academia.edu/37279308/Numinous_and_Religious_Experience_in_the_Psychology_of_Carl_Jung
