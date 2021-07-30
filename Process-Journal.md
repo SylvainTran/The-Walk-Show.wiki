@@ -401,3 +401,7 @@ This is a core part of the experience: having bits of expressivity that makes th
 - Death sculptures
 - Sad violin and piano music
 - Interesting death themed chats with alive - and dead - colonists in the Mind Room. Meaningful if the colonists are still alive and about to die functionally (low health), and weird if they're already dead
+
+### Fri, July 30th 2021
+
+- [Programming] I implemented the clock event system. Because I want to get to testing what happens to dead colonists, I added events that are more or less lethal. Fatal Injury, Battle Event (not an actual battle system, but leads to dying more), and Disease Event. Abou the battle one, the game doesn't deal with the battle directly, just the aftermath (and before) consequences. It's just meant to say that game battles is a way to die (quickly) - might appeal the meta on games in general this way. I'm using it as a way to get to the interesting part, which is the procedural counselling or therapy that will be possible for such colonists - via the Mind Room (chat). The chat will be themed after death in general and death in video games.
