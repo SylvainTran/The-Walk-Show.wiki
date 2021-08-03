@@ -1,5 +1,9 @@
+### Obituaries
+- https://www.obituare.com/
+
 ### Video Game Influences
 - Nier Automata
+- XCOM 2
 
 ### Weird Fiction, Slipstream [Consulted on Thu, July 29th, 2021]
 - https://en.wikipedia.org/wiki/Weird_fiction
