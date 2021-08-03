@@ -48,9 +48,9 @@ Address any pending implementation or issues of iteration 1. Finish its high lev
 ## Gameplay Development 
 
 1. ~~Create a new colonist - Submittable – Saved to JSON and Loadable~~
-2. Colonist lives and receives events that can improve its health or diminish it 
+2. ~~Colonist lives and receives events~~ that can improve its health ~~or diminish it~~
 3. Colonists often die, until player develops a) tech to delay it, b) sacrifice other colonists to "merge" with a single one 
-4. When a colonist receives an event, the player can see the resolution in the dashboard. 
+4. ~~When a colonist receives an event, the player can see the resolution in the dashboard.~~
 5. When a colonist dies, its experiences are written down to the spaceship's 'knowledge' page, and others colonists can learn from them. The bodies can be transferred to increase ship health or other colonists health, sometimes mutating their stats and giving perks including related to their own death outcomes 
 6. The ship has a health - reaching 0 means game over. Can have over-health. 
 7. Repair/Problem events unattended to reduce the ship's health over time, depending on their severity. Fixing a repair event means assigning a colonist to it, which can trigger colonist health / death events (repairs are perilous, and dangerous organisms may attack the colonist whether inside (health) or outside (physical danger)). Simple event-based combat based on the colonist's and the event initiator's stats.
