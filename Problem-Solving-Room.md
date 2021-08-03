@@ -18,3 +18,7 @@ mechanisms to support their implementation. Since what we think to specify is po
 - JSON file loading
 - Event-driven patterns in Unity
 - The New Input System
+
+### Iteration 4
+- Scriptable objects, inversion of control/decoupling
+- Passing messages to objects
