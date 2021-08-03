@@ -17,3 +17,6 @@ After iteration 1 and 2:
 - It's missing a connection with patients who are interested in using GT for current health problems, not just newborn
 - That means illness and death
 - Would GT be a tool in the future to prevent aging and "remove biological death" completely? This speculation has always seemed absurd to me, and problematic since there would be too many people and not enough resources for everyone probably, and people would probably find ways to kill each other that GT wouldn't be able to prevent completely. Naturally though it would extend the lifespan, at least. This might mean something to economics of that time, etc. Need to investigate.
+
+After iteration 3-4:
+ON DESIGNER BABIES: BUT FLAWS HAVE THEIR PLACE (ON A SPACESHIP WHERE ALL LIFEFORMS ARE CRITICAL TO THE MISSION). WE NEED EVERYONE/BIG PICTURE/FAMILY!
