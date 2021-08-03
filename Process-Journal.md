@@ -405,3 +405,12 @@ This is a core part of the experience: having bits of expressivity that makes th
 ### Fri, July 30th 2021
 
 - [Programming] I implemented the clock event system. Because I want to get to testing what happens to dead colonists, I added events that are more or less lethal. Fatal Injury, Battle Event (not an actual battle system, but leads to dying more), and Disease Event. Abou the battle one, the game doesn't deal with the battle directly, just the aftermath (and before) consequences. It's just meant to say that game battles is a way to die (quickly) - might appeal the meta on games in general this way. I'm using it as a way to get to the interesting part, which is the procedural counselling or therapy that will be possible for such colonists - via the Mind Room (chat). The chat will be themed after death in general and death in video games.
+
+
+### Tue, August 3th 2021
+
+The last changes are pretty pivotal and they create momentum/snowball/generate conceptual clicks. The software _remembering_ data seems critical now to address the problem of what to do with the characters created. Focusing on how to _use the data on the dead_ seems to be promising. All functions aside, the specific gameplay forms and core experiences have yet to be centrally defined, beyond the general idea of surviving on a spaceship. In essence, the gameplay is like a strategy, tactical caravan rpg with crafting and survival elements. The theme is deep space exploration/survival of mankind. On the side, the expressiveness is not satisfiable yet but I need to take care of finer details/trees instead of forest to get there. However, lots of laying out were necessary, which probably means I might have overscoped a bit again. However, it's not too bad as I now have "software" that remembers the living and the dead, and it's not really out of scope to read files and display their data. What to do next is what. I laid out paths in the living 3Cs for that matter. It seems easier to focus when I'm not thinking about the journal though - just technical stuff sometimes clears it out.
+
+### Making it out of the woods
+
+Really need to get to obituary generation, mind chatting with the living about the dead using the software (now a telepathic spaceship motherboard OS hellbent on self-preservation of life forms/organisms onboard) and psychological reports. How to make these functions' forms interactive, playful and expressive? That's core.
