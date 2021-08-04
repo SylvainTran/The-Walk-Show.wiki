@@ -33,11 +33,17 @@ _This document is a living creature that evolves over time. Items marked [Core] 
 - [Stretch] Can choose to start with max 3. perks from past dead colonists/existing ones (COSTs here) [Core]
 - To edit current colonists' genes (interact while in range with the world space creation menu, genomic room) [Core]
 - [Sister interface idea - if genomic tech tree perks chosen] To kill colonists or decrease their resource consumption?
+- Merge with existing Major?
 
 ### Dashboard OS [Core]
 
 - Input Binding: "Tab"
 - Exit Binding: "Esc"
+
+### Creation / Merge
+
+- Create a new Major
+- Merge Majors into a new Major
 
 ###  Medical Bay [Core]
 
