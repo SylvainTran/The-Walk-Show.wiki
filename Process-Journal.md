@@ -414,3 +414,17 @@ The last changes are pretty pivotal and they create momentum/snowball/generate c
 ### Making it out of the woods
 
 Really need to get to obituary generation, mind chatting with the living about the dead using the software (now a telepathic spaceship motherboard OS hellbent on self-preservation of life forms/organisms onboard) and psychological reports. How to make these functions' forms interactive, playful and expressive? That's core.
+
+### Possible Developer's Block Breakthrough!
+
+I was washing the dishes and I started imaging an audience laughing at what the player picked for their character edits. From Shakespeare's A Midsummer Night, some mischievous fairy. From there the idea of re-imagining the seriousness and coldness of the spaceship into a speculative entertainment device used for space tourism, a Theater Circus Space Tourism Software. The player must entertain four hosts, these hosts stay at rooms aboard the spaceship and "need to be entertained". So the player sends minions to the occupy themselves and repair the spaceship and most of them die in gruesome way, against the laughter of the Shakespearean Space Tourists. The device... is to make the player self-conscious during the game?
+
+- Parody of life/death themes in video games focused on entertainment?
+- Things die so easily.
+- Gestures of entertainment, to serve whimsical, bored guests from a Shakespeare tale
+- In space
+- They comment and accuse: depending on the moment of inception of their personality, they must be pleased
+- They look - They point the finger - They laugh hysterically
+- (they are whimiscal and bored)
+- They are _important_ guests - They desire to refresh their remniscience of life and death by looking at things die
+- Space Hotel Rooms. _Dance, Dance, animations_
