@@ -22,3 +22,7 @@ After iteration 3-4:
 ON DESIGNER BABIES: BUT FLAWS HAVE THEIR PLACE (ON A SPACESHIP WHERE ALL LIFEFORMS ARE CRITICAL TO THE MISSION). WE NEED EVERYONE/BIG PICTURE/FAMILY!
 
 During iteration 3, I realized that the process of death and life was like a circle/cycle. The idea of focusing on GT/editing was gradually replaced by the idea of using a spaceship / motherboard OS software as a metaphor for the "pass/toss the ball" cycle of life and death. Gameplay elements were renewed in importance as opposed to expressing the idea in a naked way.
+
+Iteration 4:
+
+Life Circle -> Cycle -> Circus. Hence the Speculative Space Tourism Circus idea was born.
