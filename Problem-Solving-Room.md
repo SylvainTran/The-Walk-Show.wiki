@@ -11,6 +11,7 @@ mechanisms to support their implementation. Since what we think to specify is po
 - Decision to use MVC and its impacts
 
 ### Iteration 2
+- Premature optimization, early generalization/abstraction problems
 - Blender integration issues
 - Cinemachine integration
 - Enums
