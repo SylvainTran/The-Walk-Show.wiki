@@ -411,11 +411,11 @@ This is a core part of the experience: having bits of expressivity that makes th
 
 The last changes are pretty pivotal and they create momentum/snowball/generate conceptual clicks. The software _remembering_ data seems critical now to address the problem of what to do with the characters created. Focusing on how to _use the data on the dead_ seems to be promising. All functions aside, the specific gameplay forms and core experiences have yet to be centrally defined, beyond the general idea of surviving on a spaceship. In essence, the gameplay is like a strategy, tactical caravan rpg with crafting and survival elements. The theme is deep space exploration/survival of mankind. On the side, the expressiveness is not satisfiable yet but I need to take care of finer details/trees instead of forest to get there. However, lots of laying out were necessary, which probably means I might have overscoped a bit again. However, it's not too bad as I now have "software" that remembers the living and the dead, and it's not really out of scope to read files and display their data. What to do next is what. I laid out paths in the living 3Cs for that matter. It seems easier to focus when I'm not thinking about the journal though - just technical stuff sometimes clears it out.
 
-### Making it out of the woods
+## Making it out of the woods
 
 Really need to get to obituary generation, mind chatting with the living about the dead using the software (now a telepathic spaceship motherboard OS hellbent on self-preservation of life forms/organisms onboard) and psychological reports. How to make these functions' forms interactive, playful and expressive? That's core.
 
-### Possible Developer's Block Breakthrough!
+## Possible Developer's Block Breakthrough!
 
 I was washing the dishes and I started imaging an audience laughing at what the player picked for their character edits. From Shakespeare's A Midsummer Night, some mischievous fairy. From there the idea of re-imagining the seriousness and coldness of the spaceship into a speculative entertainment device used for space tourism, a Theater Circus Space Tourism Software. The player must entertain four hosts, these hosts stay at rooms aboard the spaceship and "need to be entertained". So the player sends minions to the occupy themselves and repair the spaceship and most of them die in gruesome way, against the laughter of the Shakespearean Space Tourists. The device... is to make the player self-conscious during the game?
 
@@ -430,3 +430,11 @@ I was washing the dishes and I started imaging an audience laughing at what the 
 - Space Hotel Rooms. _Dance, Dance, animations_
 
 The core experience: The player feels like they are a _Theater Dance Tourism Spaceship Hotel Circus Software_ Slave to serve the Four Guests of Venus/Othello/Deep Origins/The Cinema of Life.
+
+### Whatever I End Up Doing: Three Core Design Problems
+
+Here are my design problems that require practical and testable solutions:
+1) Disconnect between Character Edit and Dashboard OS
+- The former feels too slow and involved? Thematically disconnected too?
+2) The core player experience is still fuzzy
+3) Not completely sure how to connect alive vs. dead colonists
