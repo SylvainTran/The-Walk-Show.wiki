@@ -428,3 +428,5 @@ I was washing the dishes and I started imaging an audience laughing at what the 
 - (they are whimiscal and bored)
 - They are _important_ guests - They desire to refresh their remniscience of life and death by looking at things die
 - Space Hotel Rooms. _Dance, Dance, animations_
+
+The core experience: The player feels like they are a _Theater Dance Tourism Spaceship Hotel Circus Software_ Slave to serve the Four Guests of Venus/Othello/Deep Origins/The Cinema of Life.
