@@ -1,5 +1,11 @@
+### Procedural Text Generation
+- https://tedium.co/2019/11/14/procedural-text-history/ [Consulted on Wed, Aug 4, 2021]
+
 ### Obituaries
 - https://www.obituare.com/
+
+### Merge Games
+- https://www.gamesparkles.com/articles/merge_games_why_are_they_so_addictive
 
 ### Video Game Influences
 - Nier Automata
