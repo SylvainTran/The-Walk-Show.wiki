@@ -438,3 +438,5 @@ Here are my design problems that require practical and testable solutions:
 - The former feels too slow and involved? Thematically disconnected too?
 2) The core player experience is still fuzzy
 3) Not completely sure how to connect alive vs. dead colonists
+
+Addressing these should also reframe the scope a bit. I need to formulate a plan with these in mind tomorrow (this week).
