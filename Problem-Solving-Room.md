@@ -13,12 +13,18 @@ mechanisms to support their implementation. Since what we think to specify is po
 ### Iteration 2
 - Blender integration issues
 - Cinemachine integration
+- Enums
 
 ### Iteration 3
-- JSON file loading
+- JSON file loading: Serializing wrapper classes for array or list collection types, and inner classes
+- Properties and serializing privates
 - Event-driven patterns in Unity
 - The New Input System
+- GetComponent caching (specific inherited components vs. using GameObject)
 
 ### Iteration 4
+- UI runtime instantiation problems (parenting and object vs. world coordinates, rectTransform anchors, pivots, local vs. global transformations in hierarchical modelling)
+- Static (pre-edited in hierarchy) caching (using the editor)
 - Scriptable objects, inversion of control/decoupling
-- Passing messages to objects
+- Passing messages to objects vs. events
+- Extending event args, attaching delegates to UI elements using event ids
