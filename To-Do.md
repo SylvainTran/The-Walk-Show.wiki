@@ -65,3 +65,4 @@ At least one main expression artistic thing must be implemented fully:
 2. Can be viewed up close and stats inspected, with the event/knowledge transmitted to other colonists 
 3. ~~[Procedural] An obituary and maybe a poem is generated for each dead colonist~~ Not the poem yet, but shouldn't be too hard if not completely honest about the tiny huge details about it
 4.[Procedural] Colonists can be chatted to - they will bring up past dead colonists and their "heroic repair/problem" resolution deeds, and "knowledge imparted or materials given to the spaceship". [Procedural] Colonists mainly speak about death and life, their own and others.
+5.[Procedural] Periodic psych reports and some kind of stress therapy for alive ones in the mind chat feature.
