@@ -58,11 +58,18 @@ Address any pending implementation or issues of iteration 1. Finish its high lev
 9. Donating/transferring a dead colonist's knowledge and/or health (including to death) gives genetic perks to the receiving colonist
 
 ## Artistic Development 
+Visual gimmicks and animations that make all the difference:
+1. 2D band roller showing the colonists (events, death, repair jobs, etc.) upon creation
+2. Or spaceship map
+3. Notification pop-ups on death, sounds, camera shake on asteroids/death, colored event log texts 
+4. ~~Cool typeface~~
+5. Re-design the creation menu OR/AND add a different creation button on the dashboard to create minions that die more frequently (Major vs Minor chars version)
 
 At least one main expression artistic thing must be implemented fully: 
 
 1. The dead colonists form up a gallery in the Death Room 
 2. Can be viewed up close and stats inspected, with the event/knowledge transmitted to other colonists 
 3. ~~[Procedural] An obituary and maybe a poem is generated for each dead colonist~~ Not the poem yet, but shouldn't be too hard if not completely honest about the tiny huge details about it
-4.[Procedural] Colonists can be chatted to - they will bring up past dead colonists and their "heroic repair/problem" resolution deeds, and "knowledge imparted or materials given to the spaceship". [Procedural] Colonists mainly speak about death and life, their own and others.
-5.[Procedural] Periodic psych reports and some kind of stress therapy for alive ones in the mind chat feature.
+4. [Procedural] Colonists can be chatted to - they will bring up past dead colonists and their "heroic repair/problem" resolution deeds, and 
+"knowledge imparted or materials given to the spaceship". [Procedural] Colonists mainly speak about death and life, their own and others.
+5. [Procedural] Periodic psych reports and some kind of stress therapy for alive ones in the mind chat feature.
