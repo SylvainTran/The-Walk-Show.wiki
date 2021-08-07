@@ -440,3 +440,14 @@ Here are my design problems that require practical and testable solutions:
 3) Not completely sure how to connect alive vs. dead colonists
 
 Addressing these should also reframe the scope a bit. I need to formulate a plan with these in mind tomorrow (this week).
+
+### Sat Aug 7th, 2021
+
+Commit: `Added obituary generator cut up technique; Added med bay's mortuary on portrait click handler; Added Exon Regular typeface to most texts components; Added auto-save on application quit to update registry and dead colonists; Save now includes eventMarkersMap and lastEvent babyModel fields; Added serializable dictionary to hold the events map; Added character achievement system; Added creation menu input field validation; Fixed various UI layout anchoring problems; Fixed wrongs done on dealing with UI menu triggers. This update adds a lot of fixes and adds the first major artistic thing (obituary generator), and the typeface. Various fixes to UI layouts in the game. Pretty important commit.`
+
+The content of the text generated plausibly from what events the colonists went through, seems to start telling a story and it gives a small feeling of aliveness. It's not exactly random as it's counting the frequency of events and taking an array that represents the theme of that events, but it does feel coherent and satisfying. The typeface also help make the thing come more alive. Small gimmicks like that are to be the main currency, it seems.
+
+It also feels pretty great to finally have understood the anchors of the UI so that the thing displays properly. The event system being able to be persistent is also going to open a lot more ideas of previous iterations.
+
+- [MDMA] It seems old ideas are chipped and built again on top of newer ideas, and older ideas that seemed bad take a different "concrete" turn when it's time to implement them, where I am in the technical implementation. The ideas need to be hammered down - they feel general, vague and undirected, like a loose nail on a board, until a real connection is made between the words and the visualization and interaction with the implementation itself down the road. When the nail is hammered inside the block, other nails next to it seem to appear like lost siblings - sometimes rusty and neglected nails also seem to be more tempting to hammer down.
+
