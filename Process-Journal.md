@@ -464,3 +464,18 @@ Fixating on life vs. death though, I contemplate the simple ideas: click to crea
 ### The sentiment wall
 
 The idea of a graveyard - not grapeyard - is already implemented in the Medical Bay's mortuary. Merging and mixing up conversations said by the live and dead is most concrete and simple. The mind chat canvas has a few vertical layouts in it - I made one of them about the sentiments voiced by the living and dead as they go. The living express procedurally generated lines of English about their desires of deeds (events), or fears of dying according to remaining HP. The dead are pulled from their list and express regrets or wise counsel to the living. Lines of the living and dead are intertwined in the same Facebook-like UI wall, with names and timestamps next to them. Watching those should be interesting, if there is also typing animation and font to match - and a proper UI kind of sci-fi futuristic hacker look to it.
+
+
+### Sunday Aug 8th, 2021
+
+Design-wise, I am facing the following problems in the short run: Not a lot of time to generate a lot of narrative contents, but text is essential with this idea.
+
+I can brainstorm like crazy, but I as I looked for a solution, I came upon an interesting neural network inference API (no ML knowledge required, only uses a JSON endpoint) that allows AI generated content production. It's totally free and no attributions are required, and after a few tests, I saw that it does an amazing job at generating brief texts about death and regrets of life! So I'm going to edit/design around these procedurally generated death briefs and use them in game. Now the meaning is altogether different: AI teaches the player or creates a surrealistic interesting opportunity to reflect about death and life regrets when the words are straight out of the mouth of a machine (that copied humans by scraping millions of web pages). So now the project is about experimentally researching how to use AI content generated media.
+
+The second AI thing is a fake AI news presenter video - same thing here. I could experiment with adding that fake AI presenter to guide the player in game tutorials and frame the narrative context.
+
+Yet another thing is the use of deep fake AI portraits. I'm still obsessed with portraits, but didn't know AI could animate old photos! This could potentially be used in-game too.
+
+To extend the project, if I could connect the end point of the inference API to the game, the player could in essence have ad hoc AI generated  dialogues with the dead or alive NPC! Like a chatbot. Should keep the experimental agenda happy.
+
+Anyhow, those ideas are very much in-scope and offer a cheap and also experimental solution to my design problems and time constraints (less than a month). I'm very curious to see how this will go now. It feels that the ideas so far led to using these AI things, strangely. Really like the premises.
