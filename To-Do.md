@@ -74,3 +74,11 @@ At least one main expression artistic thing must be implemented fully:
 "knowledge imparted or materials given to the spaceship". [Procedural] Colonists mainly speak about death and life, their own and others.
 5. [Procedural] Periodic psych reports and some kind of stress therapy for alive ones in the mind chat feature.
 6. [CORE AND SPRINT] Alive vs. dead sentiment Facebook wall idea. 
+
+AI DESIGN CONTENT
+
+1. I'm going to use inferkit.com to _generate starting chat narrative with dead and alive colonists_. This changes the meaning of death a lot. It reframes the idea into that of death as understood by machines - how machines will ultimately design a software to interact with death; perhaps by experimenting with life and levers. This gives the idea of just playing around with a lot of levers during creation.
+
+2. _AI portraits_ from pics for colonists? Gallery? Weird random parts?
+
+3. Deep fake news and connection with DEATH. Use fake AI presenter to deliver _in-game tutorials and narrative_. Shakespeare AI in Space.
