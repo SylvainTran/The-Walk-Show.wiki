@@ -470,7 +470,7 @@ The idea of a graveyard - not grapeyard - is already implemented in the Medical 
 
 Design-wise, I am facing the following problems in the short run: Not a lot of time to generate a lot of narrative contents, but text is essential with this idea.
 
-I can brainstorm like crazy, but I as I looked for a solution, I came upon an interesting neural network inference API (no ML knowledge required, only uses a JSON endpoint) that allows AI generated content production. It's totally free and no attributions are required, and after a few tests, I saw that it does an amazing job at generating brief texts about death and regrets of life! So I'm going to edit/design around these procedurally generated death briefs and use them in game. Now the meaning is altogether different: AI teaches the player or creates a surrealistic interesting opportunity to reflect about death and life regrets when the words are straight out of the mouth of a machine (that copied humans by scraping millions of web pages). So now the project is about experimentally researching how to use AI content generated media.
+I can brainstorm like crazy, but I as I looked for a solution, I came upon an interesting neural network inference API (no ML knowledge required, only uses a JSON endpoint) that allows AI generated content production. It's totally free and no attributions are required, and after a few tests, I saw that it does an amazing job at generating brief texts about death and regrets of life! So I'm going to edit/design around these procedurally generated death briefs and use them in game. Now the meaning is altogether different: AI teaches the player or creates a surrealistic interesting opportunity to reflect about death and life regrets when the words are straight out of the mouth of a machine (that copied humans by scraping millions of web pages). So now the project is about experimentally researching how to use AI content generated media to design new experiences.
 
 The second AI thing is a fake AI news presenter video - same thing here. I could experiment with adding that fake AI presenter to guide the player in game tutorials and frame the narrative context.
 
@@ -479,3 +479,16 @@ Yet another thing is the use of deep fake AI portraits. I'm still obsessed with 
 To extend the project, if I could connect the end point of the inference API to the game, the player could in essence have ad hoc AI generated  dialogues with the dead or alive NPC! Like a chatbot. Should keep the experimental agenda happy.
 
 Anyhow, those ideas are very much in-scope and offer a cheap and also experimental solution to my design problems and time constraints (less than a month). I'm very curious to see how this will go now. It feels that the ideas so far led to using these AI things, strangely. Really like the premises.
+
+
+### Mon Aug 9th, 2021
+
+So the tool I've been using, InferKit, is based on GPT-3 (OpenAI API). The use of that and VINCI to generate AI presenter tutorial clips prompted a redesign of the theme of the game. 
+The new version of this game connects news outlets and an AI world trying to understand the meaning of death by creating new robots and almost killing them off. 
+
+Some changes:
+- The theme is a weird "Creator Reality Show With an Audience", where Life and Death are the show's main objects of interest
+- Colonists become "Materials"
+- Med bay becomes "On Air"
+
+I've added camera "lanes" (from MOBAs) to track the creation of new Materials. It's supposed to be a visual design gimmick to show simple animations for events and deaths, and also to give a "reality show" vibe to the experience since that is what it is about now.
