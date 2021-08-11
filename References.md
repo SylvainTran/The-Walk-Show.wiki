@@ -12,6 +12,7 @@
 
 ### Video Game Influences
 
+- Night Trap Series
 - Early games that have you choose a name
 - Various MMORPGS with character creations (too many to list)
 - Nier Automata
