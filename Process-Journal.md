@@ -492,3 +492,11 @@ Some changes:
 - Med bay becomes "On Air"
 
 I've added camera "lanes" (from MOBAs) to track the creation of new Materials. It's supposed to be a visual design gimmick to show simple animations for events and deaths, and also to give a "reality show" vibe to the experience since that is what it is about now.
+
+### Wed Aug 11th, 2021
+
+Alright, it's the final form. It's set now. I know because I feel satisfied about the concept every time I open up the project. However, it took me a month and a week to crystallize the final concept of a life and death "hunger games/CREATE A CHARACTER / KILL A CHARACTER LIVE cinema/tv show". There are two "main selling points": the weird "death captured live on camera" tv show concept, and the AI stuff: All the narrative content is either fully AI generated (through a prompt, now using MODEL: GPT-J-6B neural network to generate inferred text, because it's open source and free compared to InferKit) or cooperatively edited with my own ideas. I believe this is weird and satisfying at the same time, and experimental enough (I think?).
+
+I have various bugs to deal with, but I removed a lot of the bad scoping that I had around walking in 3D-- now the 3D comes to the player through viewing and watching, two relevant technological phenomenons today with Youtube and surveillance based geo-political interests. Therefore, the speculative software is now relevant for those reasons, and connects death as a form of future entertainment on media. This is already seen in weird crimes that people (esp. young ones) already watch through videos (Luka Magnotta decapitating someone live, it was considered a "bragging feat" to have watched it completely). This media angle is both relevant and sinister/disturbed, so it's perfect for the project, and at the same time we get to test out fancy AI content design stuff, which is also scary and relevant.
+
+The first commit today details the changes associated with this entry.
