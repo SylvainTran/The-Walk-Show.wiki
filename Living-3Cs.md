@@ -39,6 +39,7 @@ _This document evolves over time. Items marked [Core] are high priority in terms
 - Receive notifications of random fan subscribers (as events)
 - Random donation notifications too (screen overlay effects?)
 - Livestream comments (related to what happened in event log, and creation menu -- plausible fakes) directly below the events log for contrast
+- Stream chat comments appear fast like in Twitch, also depends on events (e.g., deaths generate more hype)
 - "Gooooo" encouragements periodically on events
 
 ### Creation Menu [Core]
@@ -67,6 +68,7 @@ _Hidden, randomized factors (for AI):_
 
 [Stretch]:
 - When colonists die, a garbage collector comes to mop it up visually
+- Viewers react strongly (Goooo effect): lots of reactions, or almost none extremes
 - Nearby participants can have a chance to scavenge an item held by the dead (that's the connection between dead and alive: they just loot each other. Death as materialistic utility?)
 - A graveyard marker appears where a death occurred
 - The mesh appears as a life-sized sculpture in the arena, scaled depending on achievements?
