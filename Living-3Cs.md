@@ -97,12 +97,13 @@ _Hidden, randomized factors (for AI):_
 
 # Extras:
 
-## Genomic Tech Tree
+## Genomic Tech Tree - On Hold
 
-- View of possible upgrades to ship and colonist gene edits 
+- View of possible upgrades to the arena, items (starting equips for characters?), random item drop chances variety/likelihood?
 - Tree of choices: On livestream mechanics mainly
-- Death tree: Style of gameplay around sacrificing colonists 
-- Life tree: Style of gameplay around healing colonists 
+- Death tree: Style of gameplay around sacrificing participants 
+- Life tree: Style of gameplay around healing participants
+- Tech to "re-summon/resurrect" dead colonists as new players? Lineage? Dead bodies put together like abominations in Warcraft? Boosters to existing participants? Salvageable stuff/items from the dead?
 
 ## Reports - On Hold
 
