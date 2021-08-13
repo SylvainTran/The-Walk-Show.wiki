@@ -16,6 +16,8 @@ _This document evolves over time. Items marked [Core] are high priority in terms
 
 ### Camera
  
+- Three camera feeds in the "On Air" page, labelled 1,2,3
+- Feeds cut when a character that was tracked in that lane dies, and placed is greyed out until a new is created
 - Could switch camera perspectives in different rooms (e.g., screen surveillance/monitoring)
 - [Stretch]: Arcball on camera screens: Can rotate view by uing the mouse
 - Camera centred at the origin, of view, mouse cursor is locked at the centre of the screen 
@@ -26,6 +28,14 @@ _This document evolves over time. Items marked [Core] are high priority in terms
   
 - Interact Button. Input Binding: Left Mouse click 
 - To interact with menu-related objects (raw images, images, camera feeds, vertical scrollviews, nav buttons)
+
+### Creator's Bridge
+
+- Youtube and Twitch UI mimicry
+- Should give the experience that one is a live streamer
+- Receive notifications of random fan subscribers (as events)
+- Random donation notifications too (screen overlay effects?)
+- Livestream comments (related to what happened in event log, and creation menu -- plausible fakes) directly below the events log for contrast
 
 ### Creation Menu [Core]
 
@@ -54,7 +64,8 @@ _Hidden, randomized factors (for AI):_
 - A graveyard marker appears where a death occurred 
 - Stretch: Heat map visualization of where deaths occur (definitely won't have time this summer, but could be part of the software)
 
-## Overview map of the games' show arena (see who's there)
+## Overview map of the games' show arena (see who's there) [Stretch]. If not time, provide 2D graphics in the MENU
+
 - The cafeteria
 - The hangar
 - The coliseum
