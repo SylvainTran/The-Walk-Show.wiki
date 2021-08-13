@@ -539,4 +539,4 @@ A side note on how impromptu searches often increase luck in finding a conceptua
 
 The main vehicle of art in this project are by far the camera feeds embedded in the UI, now. How to use cameras artistically? That I should ask Pippin about. I recall his game where he cut off the camera angle to watch Marina's face, and then a close-up on the player's tears. Also an older idea bout 3D sculptures of death now comes around with simply putting the mesh of a dead participant in the arena in an "oversized display of sculpture art". So like the camera feeds may pick that up and watch the dead's meshes in-game, through the camera feeds. Other participants still alive may pay homage when passing close by?
 
-
+### Putting a webcam feed of the player himself in a corner like a real twitch live stream?
