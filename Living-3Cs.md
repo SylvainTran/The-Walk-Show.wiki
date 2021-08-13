@@ -31,8 +31,11 @@ _This document evolves over time. Items marked [Core] are high priority in terms
 
 ### Creator's Bridge
 
-- Youtube and Twitch UI mimicry
-- Should give the experience that one is a live streamer
+- Youtube and Twitch UI mimicry: can fill out fields: personal bio, donation message
+- Can receive donators with displayed amounts, scale with "user-initiated death events"
+- Donators can make specific requests regarding live participants (public executions, saving graces, items to drop, etc.)
+- Should give the experience that one is a live streamer:
+- Optional webcam feed lower left or right corner
 - Receive notifications of random fan subscribers (as events)
 - Random donation notifications too (screen overlay effects?)
 - Livestream comments (related to what happened in event log, and creation menu -- plausible fakes) directly below the events log for contrast
@@ -56,6 +59,7 @@ _Hidden, randomized factors (for AI):_
 - Camera zooms on body
 - Some time later, garbage collector comes to mop the body away
 - Player can drag an item from the dashboard over to a camera feed, and it will drop near the participant in the feed
+- Player can cue live participants about where to go? About between-participants pacts? Cue them about a dead body's loot lying around?
 
 ## Death Alliance [Core]
 
