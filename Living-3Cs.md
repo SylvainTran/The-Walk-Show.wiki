@@ -90,6 +90,10 @@ _Hidden, randomized factors (for AI):_
 - View of colonist portrait icon [Stretch: Face reveals pain/hurt/psych state] 
 - View of colonist dead or alive status 
 
+_Gameplay for the bots:_
+
+Basically some survival scheme. The bots that the player creates enter an arena and need to survive for a set time? No, that's industrial version. Basically they just spawn and walk around watching art objects (previously dead participants) and interact with each other periodically in the arena space.
+
 ### On Air - Mortuary [Core]
 
 - View of dead colonists Name, age, death cause, occupation, overall contributions 
