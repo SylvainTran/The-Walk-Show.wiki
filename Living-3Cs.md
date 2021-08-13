@@ -132,3 +132,7 @@ _Hidden, randomized factors (for AI):_
 - Random interval, depends on personality, health/death progress, relationship? 
 - Can get calls from alive colonists 
 - Can talk about life and death 
+
+## Distant future
+
+- Version where an AI completely plays the stream's death and life making decisions
