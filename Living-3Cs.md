@@ -25,6 +25,8 @@ _This document evolves over time. Items marked [Core] are high priority in terms
 - To create new colonists:
 _The simplified version only has you choose sex, color, head and body meshes/sprites (can be 2D pixelated too), name/nickname, and perhaps main talents/skills. The menu is integrated with the rest of the dashboard OS as a dedicated page. The rest is randomized and hidden in the back:
 - Sex, age, height, color, face, torso, [Stretch]: voice? [Core]
+- Starting item/equipment
+
 - _Hidden, randomized factors (for AI): _
 - Temperament and OCEAN psychological traits, stress tolerance levels, baseline moral levels [Core]
 - Skills (Physical, mental, social) 
@@ -51,11 +53,19 @@ _The simplified version only has you choose sex, color, head and body meshes/spr
 - View of active colonists' states / event ticks 
 - Scale tick rate with the event object's difficulty 
 
-### Injuries, illnesses, possessions, corruptions, cosmic battles, suicide ideation/attempts can occur while working [Core]
+### Injuries, illnesses, possessions, corruptions, battles, suicide ideation/attempts can occur while working [Core]
 
 - Health and life events are examples of random events 
 - All events cannot remove more than 10% of health, unless big injury then scale with object's difficulty 
- 
+- Some events occur between players
+
+## Camera interactions and events [Core]
+
+- When a character expires, dies on spot - seen on camera
+- Camera zooms on body
+- Some time later, garbage collector comes to mop the body away
+- Player can drag an item from the dashboard over to a camera feed, and it will drop near the participant in the feed
+
 ## Genomic Tech Tree [Core]
 
 - View of possible upgrades to ship and colonist gene edits 
@@ -106,12 +116,6 @@ _This section defines a few of the events mentioned beforehand._
 - New entry at the Mortuary 
 - Obituary generated, 1 line poem, recap of contributions 
 - Potential new perks to genomic tree 
-
-## Camera events [Core]
-
-- When a character expires, dies on spot - seen on camera
-- Camera zooms on body
-- Some time later, garbage collector comes to mop the body away
 
 ## Suicide Ideation [Core] 
 
