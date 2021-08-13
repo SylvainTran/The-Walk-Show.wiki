@@ -44,7 +44,9 @@ _This document evolves over time. Items marked [Core] are high priority in terms
 ### Creation Menu [Core]
 
 - To create new colonists:
-_The simplified version only has you choose sex, color, head and body meshes/sprites (can be 2D pixelated too), name/nickname, and perhaps main talents/skills. The menu is integrated with the rest of the dashboard OS as a dedicated page. The rest is randomized and hidden in the back:
+
+_The simplified version only has you choose sex, color, head and body meshes/sprites (can be 2D pixelated too), name/nickname, and perhaps main talents/skills. The menu is integrated with the rest of the dashboard OS as a dedicated page. The rest is randomized and hidden in the back:_
+
 - Sex, age, height, color, face, torso, [Stretch]: voice? [Core]
 - Starting item/equipment (just the one)
 - Random starting area?
@@ -66,7 +68,8 @@ _Hidden, randomized factors (for AI):_
 [Stretch]:
 - When colonists die, a garbage collector comes to mop it up visually
 - Nearby participants can have a chance to scavenge an item held by the dead (that's the connection between dead and alive: they just loot each other. Death as materialistic utility?)
-- A graveyard marker appears where a death occurred 
+- A graveyard marker appears where a death occurred
+- The mesh appears as a life-sized sculpture in the arena, scaled depending on achievements?
 - Stretch: Heat map visualization of where deaths occur (definitely won't have time this summer, but could be part of the software)
 
 ## Overview map of the games' show arena (see who's there) [Stretch]. If not time, provide 2D graphics in the MENU
