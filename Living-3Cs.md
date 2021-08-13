@@ -33,11 +33,13 @@ _This document evolves over time. Items marked [Core] are high priority in terms
 
 - Youtube and Twitch UI mimicry: can fill out fields: personal bio, donation message
 - Can receive donators with displayed amounts, scale with "user-initiated death events"
+- Donation proceeds allow the player to give/buy better items to live participants. Somewhat not the focus though
 - Donators can make specific requests regarding live participants (public executions, saving graces, items to drop, etc.)
 - Should give the experience that one is a live streamer:
 - Optional webcam feed lower left or right corner
 - Receive notifications of random fan subscribers (as events)
 - Random donation notifications too (screen overlay effects?)
+- Rules? [Stretch]: Some rules can effect the stream's gameplay? Supernatural interventions?
 - Livestream comments (related to what happened in event log, and creation menu -- plausible fakes) directly below the events log for contrast
 - Stream chat comments appear fast like in Twitch, also depends on events (e.g., deaths generate more hype)
 - "Gooooo" encouragements periodically on events
