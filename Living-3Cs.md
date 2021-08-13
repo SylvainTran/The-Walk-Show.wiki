@@ -25,9 +25,10 @@ _This document evolves over time. Items marked [Core] are high priority in terms
 - To create new colonists:
 _The simplified version only has you choose sex, color, head and body meshes/sprites (can be 2D pixelated too), name/nickname, and perhaps main talents/skills. The menu is integrated with the rest of the dashboard OS as a dedicated page. The rest is randomized and hidden in the back:
 - Sex, age, height, color, face, torso, [Stretch]: voice? [Core]
-- Starting item/equipment
+- Starting item/equipment (just the one)
+- Random starting area?
 
-- _Hidden, randomized factors (for AI): _
+_Hidden, randomized factors (for AI):_
 - Temperament and OCEAN psychological traits, stress tolerance levels, baseline moral levels [Core]
 - Skills (Physical, mental, social) 
 
@@ -65,6 +66,13 @@ _The simplified version only has you choose sex, color, head and body meshes/spr
 - Camera zooms on body
 - Some time later, garbage collector comes to mop the body away
 - Player can drag an item from the dashboard over to a camera feed, and it will drop near the participant in the feed
+
+## Overview map of the games' show arena
+- The cafeteria
+- The hangar
+- The coliseum
+- The tunnels
+- The sanctuary
 
 ## Genomic Tech Tree [Core]
 
