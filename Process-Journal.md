@@ -534,3 +534,9 @@ It's also true that watching things move is immensely gratifying by itself, and 
 ### Random materials research increases luck? Decidedness in relation with deadline anticipation?
 
 A side note on how impromptu searches often increase luck in finding a conceptual click. How long in general does this take time to occur too, and at what timing in a project if situated against a deadline horizon? How does the deadline provide or modularizes the opportunity to search for "luck materials"?
+
+### Using the dead to scavenging items, as colossal monuments (tributes, just an oversized sculpture of their model with in-game obituary), and using Camera as Art
+
+The main vehicle of art in this project are by far the camera feeds embedded in the UI, now. How to use cameras artistically? That I should ask Pippin about. I recall his game where he cut off the camera angle to watch Marina's face, and then a close-up on the player's tears. Also an older idea bout 3D sculptures of death now comes around with simply putting the mesh of a dead participant in the arena in an "oversized display of sculpture art". So like the camera feeds may pick that up and watch the dead's meshes in-game, through the camera feeds. Other participants still alive may pay homage when passing close by?
+
+
