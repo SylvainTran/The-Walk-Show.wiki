@@ -14,7 +14,7 @@ _This document evolves over time. Items marked [Core] are high priority in terms
 - Input Binding: "Tab"
 - Exit Binding: "Esc"
 
-### Camera
+### Camera (as main art subject)
  
 - Three camera feeds in the "On Air" page, labelled 1,2,3
 - Feeds cut when a character that was tracked in that lane dies, and placed is greyed out until a new is created
@@ -36,6 +36,7 @@ _This document evolves over time. Items marked [Core] are high priority in terms
 - Receive notifications of random fan subscribers (as events)
 - Random donation notifications too (screen overlay effects?)
 - Livestream comments (related to what happened in event log, and creation menu -- plausible fakes) directly below the events log for contrast
+- "Gooooo" encouragements periodically on events
 
 ### Creation Menu [Core]
 
