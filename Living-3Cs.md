@@ -19,7 +19,8 @@ _This document evolves over time. Items marked [Core] are high priority in terms
 - Could switch camera perspectives in different rooms (e.g., screen surveillance/monitoring)
 - [Stretch]: Arcball on camera screens: Can rotate view by uing the mouse
 - Camera centred at the origin, of view, mouse cursor is locked at the centre of the screen 
-- [Stretch]: Shortcut bindings (e.g., 1, 2, 3) to switch camera lanes' perspectives/views?
+- [Stretch]: Shortcut bindings (e.g., 1,2,3) to switch camera lanes' perspectives/views?
+- Camera lanes 1,2,3 follow their target
 
 ### Character Actions
   
