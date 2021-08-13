@@ -30,3 +30,5 @@ Life Circle -> Cycle -> Circus. Hence the Speculative Space Tourism Circus idea 
 Iteration 5:
 
 Final act. The idea of streaming/watching creators creating and dying things on the screen (and 'killing'?). Why? Relevance with Twitch, Youtube, streaming in general (torrent files? peer-to-peer ideas?). Death as streaming entertainment. Death as opportune and fateful dataset for AIs trying to understand life and death (they lack a soul). Death as "normal media". That's what death is speculatively with this software: the tool is now a tool to increase opportunities to spectate more death. The player sees players see players watching and dying, and himself as a player is the watcher (Shrodinger's cat box?).
+
+Mechanically: Camera as art (main subject vehicle / lens of the game).
