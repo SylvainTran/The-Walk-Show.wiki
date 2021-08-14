@@ -544,3 +544,11 @@ The main vehicle of art in this project are by far the camera feeds embedded in 
 ### Twitch UI elements mimicry
 
 I started adding some stream-specific UI elements basing myself on Twitch's UI. The Viewer LEADERBOARD strikes me as particularly imbecile and interesting - it's been since a state of things that viewing other people is gamified competitively in public? Damn. How could this be put futuristically though? Need time to imagine which I don't have, but could be a different game. Also relation between player and spectator - top donators could ask the player to execute some participants in public for their entertainment and refusing would be a risk to lose their donation statuses?
+
+### Sat, Aug 14th 2021, 1:46 PM
+
+### Keywords obtained: streaming, watching, reacting
+
+Hmmm... I need to ask Pippin about UI metaphors related to the keyword 'streaming'. As in a waterfall and also a data stream, and a livestream.
+
+After changing the language inside my pages to that of "stream related", I'm thinking about adding "wavy stream motion" animations and sound effects to UI (the UI subtly moves like a stream?), a background waterstream and cricket sounds, and maybe for the arena, traps like siphons and sand pits.I'm also hearing a siren (a water siren, not a "siren" as in a cop's siren) singing on death events. A siren's voice singing a lullaby, to be consistent with the rest of the generated content, some AI generated lyrics and singing voice? I'm keen about hearing some tune anyways.
