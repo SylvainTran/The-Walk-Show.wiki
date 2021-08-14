@@ -552,3 +552,7 @@ I started adding some stream-specific UI elements basing myself on Twitch's UI. 
 Hmmm... I need to ask Pippin about UI metaphors related to the keyword 'streaming'. As in a waterfall and also a data stream, and a livestream.
 
 After changing the language inside my pages to that of "stream related", I'm thinking about adding "wavy stream motion" animations and sound effects to UI (the UI subtly moves like a stream?), a background waterstream and cricket sounds, and maybe for the arena, traps like siphons and sand pits.I'm also hearing a siren (a water siren, not a "siren" as in a cop's siren) singing on death events. A siren's voice singing a lullaby, to be consistent with the rest of the generated content, some AI generated lyrics and singing voice? I'm keen about hearing some tune anyways.
+
+### Generating song lyrics and music
+
+The player observes the life forms dying and dancing with EDM music in the background. Eva-D for "Eva-death" and her alter-ego AI, Eva-L are the only composers for now. Unlock more songs by playing the game...
