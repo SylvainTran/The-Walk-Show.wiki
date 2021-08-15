@@ -569,32 +569,34 @@ It's hard to tell whether it's OK without a few elements in - animations, FX, an
 The idea of adding a target gameplay set of rules - like enabling a victory condition to be 3 deaths and 1 survivor each successful season - would actually be fun. It kind of anchors the source ideas around something the player can rely on in the gameplay's mechanics or "anchors". I sketched up a few things. NOTE: The point is not really the thing - it's the relation between subscribers' feedback/reactions and the player's choices awkwardly framing around that web. I guess the targets are what I'm conceptually trying to work on, by working on what the player can do (TODO include pic here). THE CORE QUESTION was for me, why would the player want to cause deaths in the game? We had a problem - why would they want to create things that are born to die? I could put up a gallery of the dead or make a "birth form to death form" game, but I was hungry or obsessed by the cameras and survivor reality show idea as targets. Looking at it this way: Why would they create characters that die almost instantly? This led to the expensive idea of making the player care/be attached to the characters. They observe but survival is passive. Why live at all? Why even bother? Because you can get subscribers, of course. You can be popular, and you can be in control. This connects using the source system of framing DEATH AS DATA/INFORMATION, and also using that source to generate PLAYFUL TARGETS, hence the following systems:
 
 ### Grids
-The game world is divided into four quadrants (cartesian). Each quadrant is themed after a season, and each quadrant is further subdivided into four quadrants, numbered like levels in Super Castlevania 4 or Mario: 
 
-1-1, 1-2, 1-3, 1-4;
-2-1, 2-2, 2-3, 2-4; 
-3-1, 3-2, 3-3, 3-4;
-4-1, 4-2, 4-3, 4-4 
+The game world is divided into four quadrants (cartesian). Each quadrant is themed after a season (FALL, WINTER, SPRING, SUMMER becomes MEADOW / PLAINS, TUNDRA, FOREST, DESERT / BEACHES), and each quadrant is further subdivided into four quadrants, numbered like levels in Super Castlevania 4 or Mario: 
 
-This can be represented as a 4x4 matrix in a two-dimensional square array. 
-For a total of sixteen grids. 
+- 1-1, 1-2, 1-3, 1-4;
+- 2-1, 2-2, 2-3, 2-4; 
+- 3-1, 3-2, 3-3, 3-4;
+- 4-1, 4-2, 4-3, 4-4 
+
+CAMERA as art is the goal - the camera should capture watchful moments, and camera angles show enough for each quadrant, but you can switch to the characters' FPS too.
+
+This map can be represented as a 4x4 matrix in a two-dimensional square array, for a total of sixteen grids. 
 
 ### Seasons
 
 The seasons are subdivided into four stages. Each created character does this, by the player's choice:
 
-1- Choose to move to quadrant 1 to 4 -> Can't die here
-2- Scavenge for food in the quadrant's subzones (establish a mini-base) -> Can die here
-3- Events/Freeplay/Sandbox -> Can die here
-4- End of season recap/Intermission -> Can't die here
+- Choose to move to quadrant 1 to 4 -> Can't die here
+- Scavenge for food in the quadrant's subzones (establish a mini-base) -> Can die here
+- Events/Freeplay/Sandbox -> Can die here
+- End of season recap/Intermission -> Can't die here
 
-### Channel's suscribers vote for favorite survivor
+### Channel's subscribers vote for favorite survivor
 
 At the intermission phase, the subscribers/patrons/donators vote for any of the three characters that the player created at the start of the season to be the elected survivor. They also therefore vote preference for the other three to die. Not sure if randomly or based on some criteria.
 
 The player earns more points for trying to make that character survive during the next season, but can also potentially generate hype if they die. But they don't have to obey, obviously - but if they don't, it may cost them that particular patron, and that reduces the channel's health along with their donation money. The first season doesn't count. So the player has a target goal - try to make choices based on making the character survive.
 
-HOW DOES the player curry favor or make sure a particular character has a better chance to survive? By providing gifts from the sky. ITEMS. You click on a raw camera feed and the game drops that item near the character in that feed. To keep it simple - here's the connection with the subscribers and MONEY: Subscribers vote for deaths, deaths generate hype, hype generates channel donations, and donations give the player choices for buying items for potential survivors. So death FEEDS the living, but DEATH was a choice, and DEATH was money. Anyways, not going to go too weird about it, but I think there's potential here. Alright, so we have a core game loop.
+HOW DOES the player curry favour or make sure a particular character has a better chance to survive? By providing gifts from the sky. ITEMS. You click on a raw camera feed and the game drops that item near the character in that feed. To keep it simple - here's the connection with the subscribers and MONEY: Subscribers vote for deaths, deaths generate hype, hype generates channel donations, and donations give the player choices for buying items for potential survivors. So death FEEDS the living, but DEATH was a choice, and DEATH was money. Anyways, not going to go too weird about it, but I think there's potential here. Alright, so we have a core game loop.
 
 - Deaths generate hype, generate money, generate subscribers, generate source and target elements/information (music, open mics, etc.).
 The dead generates information about something -- generates items materialistically to help the living, and generates art (death sculptures, music, open mics)
@@ -605,7 +607,7 @@ So you create a star, and that star is picked up by the Foundation.
 
 ### Moment to moment
 
-without some element of time, reacting to events and making choices to pick up a certain event happening in any of the quadrants' sub quadrants (the player is cueing / nudging the participants to their next move), it could be weird. Each event has a time window to occur, and after that time window disappears, the event disappears. So the player must decide against pressure of time, and do so simultaneously with three characters across all camera feeds showing all the quadrants. At the same time, they receive subscribers' notifications about what hypeful things could be desirable? The main experience is doing all those things on the camera lanes with the subscribers screaming/reacting at the back. The stream is the host's game. The game is about generating death-generating information to teach AI about what death means, and this is done through "survivor" seasons and moment-to-moment calls to help, deny or mislead season characters in each quadrant, by using items that are gained through previous deaths.
+Without some element of time, reacting to events and making choices to pick up a certain event happening in any of the quadrants' sub quadrants (the player is cueing / nudging the participants to their next move), it could be weird. Each event has a time window to occur, and after that time window disappears, the event disappears. So the player must decide against pressure of time, and do so simultaneously with three characters across all camera feeds showing all the quadrants. At the same time, they receive subscribers' notifications about what hypeful things could be desirable? The main experience is doing all those things on the camera lanes with the subscribers screaming/reacting at the back. The stream is the host's game. The game is about generating death-generating information to teach AI about what death means, and this is done through "survivor" seasons and moment-to-moment calls to help, deny or mislead season characters in each quadrant, by using items that are gained through previous deaths.
 
 
 
