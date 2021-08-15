@@ -19,8 +19,6 @@ _This document evolves over time. Items marked [Core] are high priority in terms
 - Three camera feeds in the "On Air" page, labelled 1,2,3
 - Feeds cut when a character that was tracked in that lane dies, and placed is greyed out until a new is created
 - Could switch camera perspectives in different rooms (e.g., screen surveillance/monitoring)
-- [Stretch]: Arcball on camera screens: Can rotate view by uing the mouse
-- Camera centred at the origin, of view, mouse cursor is locked at the centre of the screen 
 - [Stretch]: Shortcut bindings (e.g., 1,2,3) to switch camera lanes' perspectives/views?
 - Camera lanes 1,2,3 follow their target
 
