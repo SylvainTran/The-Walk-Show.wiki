@@ -75,12 +75,12 @@ _Hidden, randomized factors (for AI):_
 - Stretch: Heat map visualization of where deaths occur (definitely won't have time this summer, but could be part of the software)
 
 ## Overview map of the games' show arena (see who's there) [Stretch]. If not time, provide 2D graphics in the MENU
+_Cartesian:_
 
-- The cafeteria
-- The hangar
-- The coliseum
-- The tunnels
-- The sanctuary
+- Quadrant 1: Forest
+- Quadrant 2: Meadow Plains
+- Quadrant 3: Tundra
+- Quadrant 4: Desert/Beaches
 
 ###  On Air [Core]
 
@@ -90,7 +90,12 @@ _Hidden, randomized factors (for AI):_
 
 _Gameplay for the bots:_
 
-Basically some survival scheme. The bots that the player creates enter an arena and need to survive for a set time? No, that's industrial version. Basically they just spawn and walk around watching art objects (previously dead participants) and interact with each other periodically in the arena space.
+The game is divided into seasons, like a reality show (e.g., survivor, hunger games).
+Each season has a target system (Pippin Barr) set of gameplay rules: 
+- To end a season successfully (channel health is impacted, suscribers/patrons, donators), you MUST have 1 survivor and 3 deaths.
+- Each season is broken down in four phases: quadrant selection, scavenging phase, events/show hype phase, recoup/campfire down phase, intermission (suscribers vote for a survivor)
+ 
+
 
 ### On Air - Mortuary [Core]
 
@@ -118,16 +123,6 @@ Basically some survival scheme. The bots that the player creates enter an arena 
 - Death tree: Style of gameplay around sacrificing participants 
 - Life tree: Style of gameplay around healing participants
 - Tech to "re-summon/resurrect" dead colonists as new players? Lineage? Dead bodies put together like abominations in Warcraft? Boosters to existing participants? Salvageable stuff/items from the dead?
-
-## Reports - On Hold
-
-- View of old events - archived here 
-- Psychological reports – periodic randomly generated psych reports 
-- Report generation is influenced/weighted by psych traits in character creation 
-- Death / suicidal ideation / behaviour reports 
-- Stability rating assigned by psychologist colonist or AI [Stretch]  
-- Recommendation to address stressors, moral; advice of success is influenced by personality, moral and stress levels
-- PTSD stuff after encountering other participants in the show/arena
 
 ## Livestream Chat Room
 
