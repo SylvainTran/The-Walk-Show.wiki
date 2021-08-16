@@ -53,7 +53,7 @@ Address any pending implementation or issues of iteration 1. Finish its high lev
 ### Rapid iteration 5
 
 See paper sources, and process journal.
-- Make quadrant based game map.
+- ~~Make quadrant based game map.~~
 - Functionality for the quadrant: 4x4
 - Make season-based gameplay: 4 characters
 - Make stage/phase for each new sason: all characters must finish a stage's before moving on to next stage
