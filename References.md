@@ -1,3 +1,14 @@
+### Venture Artic
+_Found out afterwards that this had similar ideas than my own. Interactive nature documentary, "nature sim":_
+
+- https://store.steampowered.com/app/795230/Venture_Arctic/
+
+### The Office Meme
+
+https://www.youtube.com/watch?v=cxKdhRzvH2g
+
+### Nelly Furtado's Why do all good things come to an end song
+
 ### Procedural Text Generation
 
 - https://tedium.co/2019/11/14/procedural-text-history/ [Consulted on Wed, Aug 4, 2021]
