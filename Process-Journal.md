@@ -609,6 +609,6 @@ So you create a star, and that star is picked up by the Foundation.
 
 Without some element of time, reacting to events and making choices to pick up a certain event happening in any of the quadrants' sub quadrants (the player is cueing / nudging the participants to their next move), it could be weird. Each event has a time window to occur, and after that time window disappears, the event disappears. So the player must decide against pressure of time, and do so simultaneously with three characters across all camera feeds showing all the quadrants. At the same time, they receive subscribers' notifications about what hypeful things could be desirable? The main experience is doing all those things on the camera lanes with the subscribers screaming/reacting at the back. The stream is the host's game. The game is about generating death-generating information to teach AI about what death means, and this is done through "survivor" seasons and moment-to-moment calls to help, deny or mislead season characters in each quadrant, by using items that are gained through previous deaths.
 
+### Tabletop
 
-
-
+Through the camera feeds - the game looks like a table top board game now. It even functions kinda like one too with its set waypoints. Wonder if I'm in trouble.
