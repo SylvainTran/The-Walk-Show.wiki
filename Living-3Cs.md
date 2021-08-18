@@ -92,10 +92,16 @@ _Gameplay for the bots:_
 
 The game is divided into seasons, like a reality show (e.g., survivor, hunger games).
 Each season has a target system (Pippin Barr) set of gameplay rules: 
-- To end a season successfully (channel health is impacted, suscribers/patrons, donators), you MUST have 1 survivor and 3 deaths.
-- Each season is broken down in four phases: quadrant selection, scavenging phase, events/show hype phase, recoup/campfire down phase, intermission (suscribers vote for a survivor)
- 
+- To end a season successfully (channel health is impacted, subscribers/patrons, donators), you MUST have 1 survivor and 3 deaths.
+- Each season is broken down in four phases: ~quadrant selection~, scavenging phase, events/show hype phase, recoup/campfire down phase, intermission (subscribers vote for a survivor)
 
+### States
+
+- ~Quadrant selection: When the required number of participants in a season is reached through the creation phase, buttons appear on camera lanes to allow the player to pick a starting quadrant for each participant. For now, participants are not allowed to pick the same quadrants as other participants, and once the cardinal quadrant is picked, the actual sub-quadrant starting location is randomized.~~
+
+- Scavenging phase: When the quadrant selection phase is done, the quadrant selection buttons disappear and the AI will start to roam around their starting location. They can't go beyond their quadrants for now. They Stretch: They "make a base" at a particular location, and refer to it afterwards for some behaviours.
+
+- Survival stage: The focus is on the player's options and their choices, not on the participant's perspective on the terrain. The player is in control - they're not clueless. Player inventory interface/belt opens up, and items start dropping at random quadrants' locations (player should choose frequency? not sure). Semi-automatized process? Events start picking up in random quadrants, for a limited time window, and player can cue participants.
 
 ### On Air - Mortuary [Core]
 
