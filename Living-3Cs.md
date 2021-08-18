@@ -54,7 +54,7 @@ _The simplified version only has you choose sex, color, head and body meshes/spr
 
 _Hidden, randomized factors (for AI):_
 - Temperament and OCEAN psychological traits, stress tolerance levels, baseline moral levels [Core]
-- Skills (Physical, mental, social) 
+- Skills (Physical, mental, social)
 
 ## Camera interactions and events [Core]
 
@@ -99,7 +99,7 @@ Each season has a target system (Pippin Barr) set of gameplay rules:
 
 - ~Quadrant selection: When the required number of participants in a season is reached through the creation phase, buttons appear on camera lanes to allow the player to pick a starting quadrant for each participant. For now, participants are not allowed to pick the same quadrants as other participants, and once the cardinal quadrant is picked, the actual sub-quadrant starting location is randomized.~
 
-- Scavenging phase: When the quadrant selection phase is done, the quadrant selection buttons disappear and the AI will start to roam around their starting location. They can't go beyond their quadrants for now. They Stretch: They "make a base" at a particular location, and refer to it afterwards for some behaviours.
+- Scavenging phase: When the quadrant selection phase is done, the quadrant selection buttons disappear and the AI will start to roam around their starting location. They can't go beyond their quadrants for now. Stretch: They "make a base" at a particular location, and refer to it afterwards for some behaviours.
 
 - Survival stage: The focus is on the player's options and their choices, not on the participant's perspective on the terrain. The player is in control - they're not clueless. Player inventory interface/belt opens up, and items start dropping at random quadrants' locations (player should choose frequency? not sure). Semi-automatized process? Events start picking up in random quadrants, for a limited time window, and player can cue participants.
 
