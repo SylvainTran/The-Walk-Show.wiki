@@ -97,7 +97,7 @@ Each season has a target system (Pippin Barr) set of gameplay rules:
 
 ### States
 
-- ~Quadrant selection: When the required number of participants in a season is reached through the creation phase, buttons appear on camera lanes to allow the player to pick a starting quadrant for each participant. For now, participants are not allowed to pick the same quadrants as other participants, and once the cardinal quadrant is picked, the actual sub-quadrant starting location is randomized.~~
+- ~Quadrant selection: When the required number of participants in a season is reached through the creation phase, buttons appear on camera lanes to allow the player to pick a starting quadrant for each participant. For now, participants are not allowed to pick the same quadrants as other participants, and once the cardinal quadrant is picked, the actual sub-quadrant starting location is randomized.~
 
 - Scavenging phase: When the quadrant selection phase is done, the quadrant selection buttons disappear and the AI will start to roam around their starting location. They can't go beyond their quadrants for now. They Stretch: They "make a base" at a particular location, and refer to it afterwards for some behaviours.
 
