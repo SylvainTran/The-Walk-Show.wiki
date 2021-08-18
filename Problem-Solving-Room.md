@@ -29,3 +29,10 @@ mechanisms to support their implementation. Since what we think to specify is po
 - Scriptable objects, inversion of control/decoupling
 - Passing messages to objects vs. events
 - Extending event args, attaching delegates to UI elements using event ids
+
+### Iteration 5
+- Using Action method pointers in C#
+- Callback pattern with method pointers
+- Data Structures and Game Design: Graphs, queues, trees and their influence on design
+- Method groups vs. actions?
+- Using dictionaries / maps to retrieve key data
