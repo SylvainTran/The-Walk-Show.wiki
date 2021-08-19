@@ -1,3 +1,7 @@
+### Capture show
+_Found this afterwards_
+- https://www.youtube.com/watch?v=R0ipnqDPRB4
+
 ### Venture Artic
 _Found out afterwards that this had similar ideas than my own. Interactive nature documentary, "nature sim":_
 
