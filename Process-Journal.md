@@ -612,3 +612,10 @@ Without some element of time, reacting to events and making choices to pick up a
 ### Tabletop
 
 Through the camera feeds - the game looks like a table top board game now. It even functions kinda like one too with its set waypoints. Wonder if I'm in trouble.
+
+### Wed, Aug 18th, 2021 10:40 PM
+
+Yeah. I added support for assigning characters to a specific region of the game map as intended, and events that were once only logs now also come up as buttons on each camera render texture. They also disappear after a while. The bits are coming up together slowly. It's very clear that the jukebox's page music is too important to ignore. I also feel like moving the contents of the 'Creator's Bridge' page to the 'On Air' page, to make it look more like a livestream. But it would _frame_ the experience further, as Sabine would say. However, it's true that having to switch tabs to read the event logs would kill the timing factor that is wanted in the first place - especially the live stream's chat comments from the subscribers. So I'm thinking of adding an optional button to make it appear on and off around the edges of the screen.
+The subject of icons is also there - I added placeholder black circles (that would fade in and out later) for the UI action events for now, but just thinking about the effect of icon design is making me wonder how much a complex experience can be resumed to pretty buttons.
+
+I'm probably going to write about the weirdness of feeling tense about not wanting to making a game that sells and making it for the sheer work that's being put in. Anyways, I'm getting there I think, but there's still quite a lot of work to do. These little systems are way worse than they seem - even adding method pointers to UI click events can be insidiously tricky. Seems like all the stuff has to be at the right place. Luckily, I haven't gotten too much trouble yet. Next iteration will be adding some signs and feedback to what's already there, finishing tying up the UI action events, and finally adding the fake livestream's subscribers/patrons/viewers in the chat next to the camera feeds.
