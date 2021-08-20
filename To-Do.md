@@ -23,7 +23,7 @@ High level idea: The character edit menu is replicated and subverted to talk abo
 
 ### Rapid iteration 2
 
-Address playtest feedback 1 problems. High level idea of version #2: Extra cinematic/narrative layer wrapped around futuristic software. Deepen or flesh out theme through different character roles/immersive or Presence factor. Involve player with choices/interaction with software. Meta/break 4th wall.
+~~Address playtest feedback 1 problems. High level idea of version #2: Extra cinematic/narrative layer wrapped around futuristic software. Deepen or flesh out theme through different character roles/immersive or Presence factor. Involve player with choices/interaction with software. Meta/break 4th wall.~~
 
 - ~~Add placeholder 3D~~
 - ~~Add first person view movement~~
@@ -33,11 +33,11 @@ Address playtest feedback 1 problems. High level idea of version #2: Extra cinem
 
 ### Rapid iteration 3
 
-Address any pending implementation or issues of iteration 1. Finish its high level idea mandate.
+~~Address any pending implementation or issues of iteration 1. Finish its high level idea mandate.~~
 
-- Experiment/think through the order and sequence of sliders, toggles, content of each UI element and how this impacts the overall meaning
-- Experiment with different sounds and voices
-- Finish the save system's implications: Puts baby in a pod, can walk to it and interact with it ~~(print info for now - can list the active colonists in a page of the dashboard OS)~~
+- ~~Experiment/think through the order and sequence of sliders, toggles, content of each UI element and how this impacts the overall meaning~~
+- ~~Experiment with different sounds and voices~~
+- ~~Finish the save system's implications:~~ Puts baby in a pod, can walk to it and interact with it ~~(print info for now - can list the active colonists in a page of the dashboard OS)~~
 - ~~Carry through with what it means to "finalize" a colonist/baby in the gameplay~~
 - Conversation/consult with other experienced gamers
 
@@ -54,10 +54,10 @@ Address any pending implementation or issues of iteration 1. Finish its high lev
 
 See paper sources, and process journal.
 - ~~Make quadrant based game map.~~
-- Functionality for the quadrant: 4x4
-- Make season-based gameplay: 4 characters
-- Make stage/phase for each new sason: all characters must finish a stage's before moving on to next stage
-- Phase 1 is moving to a quadrant, Phase 2 is letting the AI scavenge for a base, Phase 3 is wandering/going through events; Phase 4 is the intermission/vote phase.
+- ~~Functionality for the quadrant: 4x4~~
+- ~~Make season-based gameplay: 4 characters~~ : TODO add character view + cached camera render textures for each
+- ~~Make stage/phase for each new sason: all characters must finish a stage's before moving on to next stage~~ TODO: Fix start of event requirements in case bots have problems
+- ~~Phase 1 is moving to a quadrant, Phase 2 is letting the AI scavenge for a base, Phase 3 is wandering/going through events;~~ TODO: Add more events, Phase 4 is the intermission/vote phase. Stretch: Add build base in phase 2 + hunger stats as another death condition?
 - Viewers and subscribers can vote for any character to survive, the others to die
 - Game loops the same stages through next season until there is 1 survivor
 - Deaths unlock music, open mics, and sculpture in gallery in the other pages
@@ -67,20 +67,20 @@ See paper sources, and process journal.
 
 ## Artistic Development 
 Visual gimmicks and animations that make all the difference:
-1. [CORE AND SPRINT] 2D band roller showing the colonists (events, death, repair jobs, etc.) upon creation
-2. Or spaceship map
+1. ~~[CORE AND SPRINT] 2D band roller showing the colonists (events, death, repair jobs, etc.) upon creation. NOW CAMERA LANES~~
+2. ~~Or spaceship map:~~ STRETCH: GAME MAP VIEW
 3. [CORE AND SPRINT] Notification pop-ups on death, sounds, camera shake on asteroids/death, coloured event log texts 
 4. ~~Cool typeface~~
-5. Re-design the creation menu OR/AND add a different creation button on the dashboard to create minions that die more frequently (Major vs Minor chars version)
+5. ~~Re-design the creation menu~~ AUDITIONS FINAL VERSION. (RED CURTAINS?)
 
 At least one main expression artistic thing must be implemented fully: 
 
-1. [CORE AND SPRINT - MAKE THIS MORE DESIGNED] The dead colonists form up a gallery in the Death Room 
-2. Can be viewed up close and stats inspected, with the event/knowledge transmitted to other colonists CHARACTERS REACT (PAY HOMAGE TO DEATHS)
-3. ~~[Procedural] An obituary and maybe a poem is generated for each dead colonist~~ Not the poem yet, but shouldn't be too hard if not completely honest about the tiny huge details about it
+1. ~~[CORE AND SPRINT - MAKE THIS MORE DESIGNED] The dead colonists form up a gallery in the Death Room~~
+2. ~~Can be viewed up close and stats inspected~~, with the event/knowledge transmitted to other colonists ~~CHARACTERS REACT (PAY HOMAGE TO DEATHS)~~
+3. ~~[Procedural] An obituary and maybe a poem is generated for each dead colonist~~
 ~~4. [Procedural] Colonists can be chatted to - they will bring up past dead colonists and their "heroic repair/problem" resolution deeds, and 
 "knowledge imparted or materials given to the spaceship". [Procedural] Colonists mainly speak about death and life, their own and others.~~
-5. [Procedural] Periodic psych reports and some kind of stress therapy for alive ones in the mind chat feature. (INTERMISSION PHASE?)
+5. [Procedural] Periodic psych reports and some kind of stress therapy for alive ones in the mind chat feature. (STRETCH: INTERMISSION PHASE?)
 
 AI DESIGN CONTENT
 
