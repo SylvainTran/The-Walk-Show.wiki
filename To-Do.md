@@ -81,6 +81,7 @@ At least one main expression artistic thing must be implemented fully:
 ~~4. [Procedural] Colonists can be chatted to - they will bring up past dead colonists and their "heroic repair/problem" resolution deeds, and 
 "knowledge imparted or materials given to the spaceship". [Procedural] Colonists mainly speak about death and life, their own and others.~~
 5. [Procedural] Periodic psych reports and some kind of stress therapy for alive ones in the mind chat feature. (STRETCH: INTERMISSION PHASE?)
+6. [CORE] Add GAME WORLD, ICONS, CHARACTER MODEL MESHES (HEAD AND TORSO / CLOTHES), REAL UI, FINAL TYPEFACE
 
 AI DESIGN CONTENT
 
