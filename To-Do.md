@@ -58,10 +58,12 @@ See paper sources, and process journal.
 - ~~Make season-based gameplay: 4 characters~~ : TODO add character view + cached camera render textures for each
 - ~~Make stage/phase for each new sason: all characters must finish a stage's before moving on to next stage~~ TODO: Fix start of event requirements in case bots have problems
 - ~~Phase 1 is moving to a quadrant, Phase 2 is letting the AI scavenge for a base, Phase 3 is wandering/going through events;~~ TODO: Add more events, Phase 4 is the intermission/vote phase. Stretch: Add build base in phase 2 + hunger stats as another death condition?
+- Actors have roles (subroutines) that are connected to how they can die
+- Zombies
 - Viewers and subscribers can vote for any character to survive, the others to die
 - Game loops the same stages through next season until there is 1 survivor
 - Deaths unlock music, open mics, and sculpture in gallery in the other pages
-- Attach channel potential/ and subscribers events to the characters' events
+- ~~Attach channel potential/ and subscribers events to the characters' events~~
 - Player can drop items on camera lanes
 - Donation money enables better starting items and dropping them during phases 2-3.
 
@@ -81,7 +83,7 @@ At least one main expression artistic thing must be implemented fully:
 ~~4. [Procedural] Colonists can be chatted to - they will bring up past dead colonists and their "heroic repair/problem" resolution deeds, and 
 "knowledge imparted or materials given to the spaceship". [Procedural] Colonists mainly speak about death and life, their own and others.~~
 5. [Procedural] Periodic psych reports and some kind of stress therapy for alive ones in the mind chat feature. (STRETCH: INTERMISSION PHASE?)
-6. [CORE] Add GAME WORLD, ICONS, CHARACTER MODEL MESHES (HEAD AND TORSO / CLOTHES), REAL UI, FINAL TYPEFACE
+6. ~~[CORE] Add GAME WORLD, ICONS, CHARACTER MODEL MESHES (HEAD AND TORSO / CLOTHES), REAL UI, FINAL TYPEFACE~~
 
 AI DESIGN CONTENT
 
