@@ -87,7 +87,7 @@ At least one main expression artistic thing must be implemented fully:
 
 AI DESIGN CONTENT
 
-1. I'm going to use various free open source text ai generators to _generate source text information about death (through a machine's lens). This changes the meaning of death a lot. It reframes the idea into that of death as understood by machines - how machines will ultimately design a software to interact with death; perhaps by experimenting with life and levers. This gives the idea of just playing around with a lot of levers during creation.
+1. ~~I'm going to use various free open source text ai generators to _generate source text information about death (through a machine's lens). This changes the meaning of death a lot. It reframes the idea into that of death as understood by machines - how machines will ultimately design a software to interact with death; perhaps by experimenting with life and levers. This gives the idea of just playing around with a lot of levers during creation.~~
 
 2. _AI portraits_ from pics for colonists? Gallery? Weird random parts?
 
