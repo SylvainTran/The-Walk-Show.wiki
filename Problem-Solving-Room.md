@@ -42,7 +42,11 @@ mechanisms to support their implementation. Since what we think to specify is po
 - Delegates
 - Shorter code
 - Game AI programming: Vectors galore
-- Unity's Navmesh problems nightmare
+- Unity's Navmesh problems nightmare: Navmesh agent setup, new targets outside of navmesh, etc.
+- Problems with Wandering behaviours
+- Yield Return Wait Until (Predicate)
+- Behaviour Cooldowns
+- Local vs. World Transform Matrices used in navigation
 - Gracefully handling failed game AI behaviours/actions?
 - Constraining agent navigation to quadrants/ hybrid waypoint and wandering
 - Actor collision physics
