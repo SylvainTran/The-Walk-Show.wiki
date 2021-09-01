@@ -36,3 +36,19 @@ mechanisms to support their implementation. Since what we think to specify is po
 - Data Structures and Game Design: Graphs, queues, trees and their influence on design
 - Method groups vs. actions?
 - Using dictionaries / maps to retrieve key data
+
+### Iteration 6
+- Bits of functional programming
+- Delegates
+- Shorter code
+- Game AI programming: Vectors galore
+- Unity's Navmesh problems nightmare
+- Gracefully handling failed game AI behaviours/actions?
+- Constraining agent navigation to quadrants/ hybrid waypoint and wandering
+- Actor collision physics
+- States/routines
+- Priority actions 
+- Yielding IEnumerator coroutines
+- Physics Overlap vs. Colliders for AI
+- Unity Webserver for WEBGL
+- Foxing animations
