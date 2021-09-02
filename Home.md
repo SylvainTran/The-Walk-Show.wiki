@@ -2,7 +2,7 @@ Lifestream studio 2521: The Official Manual: [![Documentation Status](https://re
 
 ### A message from EVA
 
-Congratulations on your purchase of Lifestream Studio 2521: Professional Edition.
+Congratulations on your purchase of Lifestream Studio 2521: Home Edition.
 
 Please start by getting acquainted with the docs: [Lifestream studio 2521: The Official Manual](https://lifestream-studio-2521.readthedocs.io/en/latest/)
 
