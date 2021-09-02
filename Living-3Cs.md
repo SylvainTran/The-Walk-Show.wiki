@@ -6,21 +6,15 @@ _This document evolves over time. Items marked [Core] are high priority in terms
 
 - _Inside Menus_: Left/Right/Forward/Backward (Moves between tabs)
 - Each page has a camera texture raw image showing a location
-- [Stretch] Menus react differently in rooms 
 - [Core] Pages change with buttons, [Stretch] Shortcut bindings later
-
-### Dashboard OS [Core]
-
-- Input Binding: "Tab"
-- Exit Binding: "Esc"
 
 ### Camera (as main art subject)
  
-- Three camera feeds in the "On Air" page, labelled 1,2,3
-- Feeds cut when a character that was tracked in that lane dies, and placed is greyed out until a new is created
+- Three camera feeds in the "On Air" page, labelled 1,2,3,4 : NEED TO MAKE CLEARER WHICH ACTOR IS TRACKED
 - Could switch camera perspectives in different rooms (e.g., screen surveillance/monitoring)
 - [Stretch]: Shortcut bindings (e.g., 1,2,3) to switch camera lanes' perspectives/views?
-- Camera lanes 1,2,3 follow their target
+- Camera lanes 1,2,3,4 follow their target
+- Action Highlight camera? Clearer view of things in 4x4? Additional fpv? Cycling through views instad of 4x4?
 
 ### Character Actions
   
@@ -34,7 +28,6 @@ _This document evolves over time. Items marked [Core] are high priority in terms
 - Donation proceeds allow the player to give/buy better items to live participants. Somewhat not the focus though
 - Donators can make specific requests regarding live participants (public executions, saving graces, items to drop, etc.)
 - Should give the experience that one is a live streamer:
-- Optional webcam feed lower left or right corner
 - Receive notifications of random fan subscribers (as events)
 - Random donation notifications too (screen overlay effects?)
 - Rules? [Stretch]: Some rules can effect the stream's gameplay? Supernatural interventions?
@@ -46,12 +39,7 @@ _This document evolves over time. Items marked [Core] are high priority in terms
 
 - To create new colonists:
 
-_The simplified version only has you choose sex, color, head and body meshes/sprites (can be 2D pixelated too), name/nickname, and perhaps main talents/skills. The menu is integrated with the rest of the dashboard OS as a dedicated page. The rest is randomized and hidden in the back:_
-
-- Sex, age, height, color, face, torso, [Stretch]: voice? [Core]
-- Starting item/equipment (just the one)
-- Random starting area?
-
+_The simplified version only has you choose to cast actors, and reject them. Can choose name and costume/hat for play role? The menu is integrated with the rest of the dashboard OS as a dedicated page. The rest is randomized and hidden in the back:_
 _Hidden, randomized factors (for AI):_
 - Temperament and OCEAN psychological traits, stress tolerance levels, baseline moral levels [Core]
 - Skills (Physical, mental, social)
@@ -63,11 +51,12 @@ _Hidden, randomized factors (for AI):_
 - Some time later, garbage collector comes to mop the body away
 - Player can drag an item from the dashboard over to a camera feed, and it will drop near the participant in the feed
 - Player can cue live participants about where to go? About between-participants pacts? Cue them about a dead body's loot lying around?
+- [Stretch]: Roots servers DNS idea? Quadrants are root servers. They communicate between each other somehow?
 
 ## Death Alliance [Core]
 
 [Stretch]:
-- When colonists die, a garbage collector comes to mop it up visually
+- When actors die, a garbage collector comes to mop it up visually
 - Viewers react strongly (Goooo effect): lots of reactions, or almost none extremes
 - Nearby participants can have a chance to scavenge an item held by the dead (that's the connection between dead and alive: they just loot each other. Death as materialistic utility?)
 - A graveyard marker appears where a death occurred
@@ -77,6 +66,7 @@ _Hidden, randomized factors (for AI):_
 ## Overview map of the games' show arena (see who's there) [Stretch]. If not time, provide 2D graphics in the MENU
 _Cartesian:_
 
+- NEED TO KNOW WHERE ACTORS ARE, WHERE THEY'RE HEADED, AND OTHER ACTORS LIKE PREDATORS/ZOMBIES/ITEMS
 - Quadrant 1: Forest
 - Quadrant 2: Meadow Plains
 - Quadrant 3: Tundra
@@ -84,40 +74,44 @@ _Cartesian:_
 
 ###  On Air [Core]
 
-- View of colonist Name, HP, conditions: immune system strength, stress levels, moral level 
-- View of colonist portrait icon [Stretch: Face reveals pain/hurt/psych state] 
-- View of colonist dead or alive status 
+- Quadrants showing camera feed lanes (4 raw images, and 4 more 4x4 raw images)
+- Action toolbelt to drag and drop actions
+- "!" points that appear periodically to allow navigation/cueing
+
+### Virtual Bar
+
+- All content is from generative neural networks (predictive content from GPT-3)
+- View of notifications: colonists who want to speak to the player 
+- Can talk about life and death 
+- Can gift alcohol to actors
+- Random interval, depends on personality, health/death progress, relationship? 
+- View of actor dead or alive status / progression/ stats
+- View of procedurally generated obituary depending on above elements, and one line poetry on death on the creation tab, favourite things
 
 _Gameplay for the bots:_
 
 The game is divided into seasons, like a reality show (e.g., survivor, hunger games).
 Each season has a target system (Pippin Barr) set of gameplay rules: 
-- To end a season successfully (channel health is impacted, subscribers/patrons, donators), you MUST have 1 survivor and 3 deaths.
-- Each season is broken down in four phases: ~quadrant selection~, scavenging phase, events/show hype phase, recoup/campfire down phase, intermission (subscribers vote for a survivor)
+- There is a main script to follow written by GPT-J. This is an actual screenwriting script with dialogue, action and location
+- Each season is broken down in four phases: scavenging phase, events/show hype phase, recoup/campfire down phase
+- [NOT SURE] To end a season successfully (channel health is impacted, subscribers/patrons, donators), you MUST have 1 survivor and 3 deaths.
 
 ### States
 
-- ~Quadrant selection: When the required number of participants in a season is reached through the creation phase, buttons appear on camera lanes to allow the player to pick a starting quadrant for each participant. For now, participants are not allowed to pick the same quadrants as other participants, and once the cardinal quadrant is picked, the actual sub-quadrant starting location is randomized.~
+- Once the cardinal quadrant is picked, the actual sub-quadrant starting location is randomized.
 
 - Scavenging phase: When the quadrant selection phase is done, the quadrant selection buttons disappear and the AI will start to roam around their starting location. They can't go beyond their quadrants for now. Stretch: They "make a base" at a particular location, and refer to it afterwards for some behaviours.
 
 - Survival stage: The focus is on the player's options and their choices, not on the participant's perspective on the terrain. The player is in control - they're not clueless. Player inventory interface/belt opens up, and items start dropping at random quadrants' locations (player should choose frequency? not sure). Semi-automatized process? Events start picking up in random quadrants, for a limited time window, and player can cue participants.
 
-### On Air - Mortuary [Core]
-
-- View of dead colonists Name, age, death cause, occupation, overall contributions 
-- View of dead colonists' marked events
-- View of procedurally generated obituary depending on above elements, and one line poetry on death on the creation tab, favourite things
-
-### Event log [Core]
+### Event log
 
 - View of active colonists' states / event ticks 
 - Scale tick rate with the event object's parameters 
 
-### Injuries, illnesses, possessions, corruptions, pvp battles (it's meant to be about PVP deaths too), suicide ideation/attempts can occur while working [Core]
+### Game waypoint events
 
-- Health and life events are examples of random events 
-- All events cannot remove more than 10% of health, unless big injury then scale with object's difficulty 
+- The player (Host) can drop things on the actors (depending on the scenario): predators, zombies, items, hats (role change)
 - Some events occur between players
 
 # Extras:
@@ -129,14 +123,6 @@ Each season has a target system (Pippin Barr) set of gameplay rules:
 - Death tree: Style of gameplay around sacrificing participants 
 - Life tree: Style of gameplay around healing participants
 - Tech to "re-summon/resurrect" dead colonists as new players? Lineage? Dead bodies put together like abominations in Warcraft? Boosters to existing participants? Salvageable stuff/items from the dead?
-
-## Livestream Chat Room
-
-- All content is from generative neural networks (predictive content from GPT-3)
-- View of notifications: colonists who want to speak to the player 
-- Random interval, depends on personality, health/death progress, relationship? 
-- Can get calls from alive colonists 
-- Can talk about life and death 
 
 ## Distant future
 
