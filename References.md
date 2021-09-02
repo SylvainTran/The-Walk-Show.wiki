@@ -1,3 +1,7 @@
+### Bacon_ Youtube Channel
+
+- Oblivion and Skyrim glitchy AI memes (mainly centred about really strange conversations between NPCs following or preceding manslaughter or other random events)
+
 ### Capture show
 _Found this afterwards_
 - https://www.youtube.com/watch?v=R0ipnqDPRB4
