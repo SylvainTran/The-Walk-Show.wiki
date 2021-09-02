@@ -23,17 +23,10 @@ _This document evolves over time. Items marked [Core] are high priority in terms
 
 ### Creator's Bridge
 
-- Youtube and Twitch UI mimicry: can fill out fields: personal bio, donation message
-- Can receive donators with displayed amounts, scale with "user-initiated death events"
-- Donation proceeds allow the player to give/buy better items to live participants. Somewhat not the focus though
-- Donators can make specific requests regarding live participants (public executions, saving graces, items to drop, etc.)
-- Should give the experience that one is a live streamer:
-- Receive notifications of random fan subscribers (as events)
-- Random donation notifications too (screen overlay effects?)
-- Rules? [Stretch]: Some rules can effect the stream's gameplay? Supernatural interventions?
-- Livestream comments (related to what happened in event log, and creation menu -- plausible fakes) directly below the events log for contrast
-- Stream chat comments appear fast like in Twitch, also depends on events (e.g., deaths generate more hype)
-- "Gooooo" encouragements periodically on events
+- "Audition boxes" appear and player can cast or reject actors 
+- Can see top donators in ranked order
+- Can see total donation money
+- Can see special events feed
 
 ### Creation Menu [Core]
 
@@ -125,14 +118,36 @@ Each season has a target system (Pippin Barr) set of gameplay rules:
 
 # Extras:
 
-## Genomic Tech Tree - On Hold
+## Patrons' page in main menu
 
-- View of possible upgrades to the arena, items (starting equips for characters?), random item drop chances variety/likelihood?
-- Tree of choices: On livestream mechanics mainly
-- Death tree: Style of gameplay around sacrificing participants 
-- Life tree: Style of gameplay around healing participants
-- Tech to "re-summon/resurrect" dead colonists as new players? Lineage? Dead bodies put together like abominations in Warcraft? Boosters to existing participants? Salvageable stuff/items from the dead?
+- Gallery of the dead actors
+
+## Machine Tech Tree - On Hold
+
+- Can upgrade actors
+- Can upgrade roles (nicer hats)
+- Can upgrade script complexity/gameplay
+- Can upgrade camera effects?
 
 ## Distant future
 
 - Version where an AI completely plays the stream's death and life making decisions
+
+## Settings
+
+- User can change UI background color
+- User can load back a game completely
+
+### Fluff things (Doesn't feel as important now)
+
+- Youtube and Twitch UI mimicry: can fill out fields: personal bio, donation message
+- Can receive donators with displayed amounts, scale with "user-initiated death events"
+- Donation proceeds allow the player to give/buy better items to live participants. Somewhat not the focus though
+- Donators can make specific requests regarding live participants (public executions, saving graces, items to drop, etc.)
+- Should give the experience that one is a live streamer:
+- Receive notifications of random fan subscribers (as events)
+- Random donation notifications too (screen overlay effects?)
+- Rules? [Stretch]: Some rules can effect the stream's gameplay? Supernatural interventions?
+- Livestream comments (related to what happened in event log, and creation menu -- plausible fakes) directly below the events log for contrast
+- Stream chat comments appear fast like in Twitch, also depends on events (e.g., deaths generate more hype)
+- "Gooooo" encouragements periodically on events
