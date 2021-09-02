@@ -673,3 +673,5 @@ Perhaps just like in life. We're setting guard conditions, much more than "death
 ### Thu Sep 2, 2021
 
 Maybe it should be the opposite way around. The bots run towards snakes and dangers and the dangers run away from them. Until the bots become normal by adopting acceptable behaviours through the roles...
+
+The "slayer" actor role needs animation, but maybe the actor taking that hat could talk about his/her feelings after slaying a predator... Or after being slayed by the predator. That role is supposed to represent the lead violent action role in video games.
