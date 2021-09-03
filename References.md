@@ -1,5 +1,7 @@
 ### Bacon_ Youtube Channel, Surveillance Camera Man
 
+- https://www.youtube.com/watch?v=i3bv1nm-HZE
+
 - Oblivion and Skyrim glitchy AI memes (mainly centred about really strange conversations between NPCs following or preceding manslaughter or other random events)
 
 - https://www.youtube.com/watch?v=ZhHrl7JDmZM
