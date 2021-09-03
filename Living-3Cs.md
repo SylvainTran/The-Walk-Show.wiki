@@ -95,6 +95,7 @@ _Gameplay for the bots:_
 The game is divided into seasons, like a reality show (e.g., survivor, hunger games).
 Each season has a target system (Pippin Barr) set of gameplay rules: 
 - There is a main script to follow written by GPT-J. This is an actual screenwriting script with dialogue, action and location
+- The script is the background: the frontmatter is around the actors' jobs/chores (their role has tasks that repeat). Emergence and Oblivion memes
 - Each season is broken down in four phases: scavenging phase, events/show hype phase, recoup/campfire down phase
 - [NOT SURE] To end a season successfully (channel health is impacted, subscribers/patrons, donators), you MUST have 1 survivor and 3 deaths.
 
