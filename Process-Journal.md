@@ -679,3 +679,7 @@ The "slayer" actor role needs animation, but maybe the actor taking that hat cou
 ### Fri, Sep 3rd 2021
 
 The animations are hilarious. Dropping snakes on unwitting people changes everything. Ah heck, let's make it humorous then.
+
+### Wed, Sep 8th, 2021
+
+I have a build where actors can software_scope::die. The main questions are: Where do dead actors end up next? What does the software do or prioritize at that moment? How does the software link up anything these dead actors must have caused to happen? I need to define what happens next. Over the last few days, I worked on polishing the AI for behaviours and navigation and the animation reactions, so these questions are still in unresolved completely. The plan from before was to cause some kind of linkage to happen between "dead objects". The linkage has several layers: it can cause new data to manifest, or change existing ones. It can trigger some reactions in other actors, in the subscribers, etc. The challenge for me is to reduce the many possibilities down to a single solution now (there are just too many paths).
