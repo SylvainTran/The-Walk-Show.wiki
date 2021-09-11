@@ -699,4 +699,12 @@ A gallery of "deaths" or ways of dying. The art of dying... Ars Moriendi. In the
 
 A question I still have is, should the main actors be allowed to "try again" after they die? The game seems to _want_ to continue playing itself, but when an actor dies, we've got a blockage. What happens at that moment, and right after it? Do I hire another actor to replace the role? Does that actor come back around and live again? Does that mean anything with deaths in video games? 
 
+- Passivity in danger
+- stillness/energy/calm
+- physicality endurance persistence
+- loss of control
+- The body, pain exhaustion
+- Quest, spiritual transformation
+- "Immersive film installation" video game => the installation of the audience provoking death? The breaking of thin ice empathy towards radical exposure or action?
 
+These concepts seem to be important.
