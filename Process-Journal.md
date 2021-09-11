@@ -683,3 +683,20 @@ The animations are hilarious. Dropping snakes on unwitting people changes everyt
 ### Wed, Sep 8th, 2021
 
 I have a build where actors can software_scope::die. The main questions are: Where do dead actors end up next? What does the software do or prioritize at that moment? How does the software link up anything these dead actors must have caused to happen? I need to define what happens next. Over the last few days, I worked on polishing the AI for behaviours and navigation and the animation reactions, so these questions are still in unresolved completely. The plan from before was to cause some kind of linkage to happen between "dead objects". The linkage has several layers: it can cause new data to manifest, or change existing ones. It can trigger some reactions in other actors, in the subscribers, etc. The challenge for me is to reduce the many possibilities down to a single solution now (there are just too many paths).
+
+### Sat, Sep 11th, 2021
+
+So I'm still working on this "art game" apparently. I ran into a few bugs that were interesting in their semiotic locality:
+
+- Bugs related to the game confusing the "hat" as the point of origin for distance calculations in prey/predator situations
+- Bugs related to snakes killing themselves accidently as they include themselves in physics collision checks - the self's body as as a collision / contradiction
+
+I feel I could probably write a few thousand pages of words related to these two bugs alone...
+
+I also visited the lission gallery website and was surprised to see 'Marina Abramović: Seven Deaths' there. Interesting that the symbolism behind the Snake is a big part of her work... Not a fan in particular (I don't know anything, really), but there was some common ideas with my projects that jumped at the screen, like the duel with the snake, the poison (atmospheric dangers)... It's pretty interesting. In the Fall, she's showing a person leaping to her death in slow motion. Visualizing death before it happens dramatically and cinematically. 
+
+A gallery of "deaths" or ways of dying. The art of dying... Ars Moriendi. In the current build, I can also switch hats to change roles at runtime - this is a big like a performance switching between roles/genders/etc. Maybe there's something there. The plan anyways is to finish about next week, so I'll continue working on the roles/actor deaths. I see flowers being more important than before. Flowers... where deaths occur... A graph network connecting the actors death... etc.
+
+A question I still have is, should the main actors be allowed to "try again" after they die? The game seems to _want_ to continue playing itself, but when an actor dies, we've got a blockage. What happens at that moment, and right after it? Do I hire another actor to replace the role? Does that actor come back around and live again? Does that mean anything with deaths in video games? 
+
+
