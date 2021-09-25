@@ -708,3 +708,12 @@ A question I still have is, should the main actors be allowed to "try again" aft
 - "Immersive film installation" video game => the installation of the audience provoking death? The breaking of thin ice empathy towards radical exposure or action?
 
 These concepts seem to be important.
+
+### Saturday Sept 25, 2021
+
+Damn, no update in a while. I'm taking this course, ENG 255 (Video Games and/as Literature), and it's been pretty illuminating in some aspects. I had no idea that I was struggling with the hardcore semiotics in the concept of this game. Two things related to agency come up:
+
+- Lack of agency as death.
+- "Agency in death" - from Shakespeare, nonetheless. Women having more agency as dead bodies as they are in life. 
+
+The ideas about discourse and agency in video games, and a lot of my "complex/tangled up" ideas or sapling of ideas are actually caught right in the debate between narrative and ludic elements. That's why I'm so confused/undecided right now - ALL of them are caught right in the thick of it. It's clear to me now that I'm working with a lot of meaning related to actors/bot agency, the player acting as an agent inside and outside the storyworld simultaneously... I need to clean up the mess across all those channels and make a straight picture of the meaning I'm actually making. The software really is about manipulating agency, and death IS the consequence of a surfeit of agency.
