@@ -67,6 +67,10 @@ See paper sources, and process journal.
 - ~~Attach channel potential/ and subscribers events to the characters' events~~
 - Donation money enables better starting items and dropping them during phases 2-3.
 
+### Rapid Iteration 7
+- Add narrative
+- Add candles and weather actions
+
 ## Artistic Development 
 Visual gimmicks and animations that make all the difference:
 1. ~~[CORE AND SPRINT] 2D band roller showing the colonists (events, death, repair jobs, etc.) upon creation. NOW CAMERA LANES~~
