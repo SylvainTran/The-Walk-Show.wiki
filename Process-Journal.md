@@ -721,3 +721,5 @@ The ideas about discourse and agency in video games, and a lot of my "complex/ta
 ### Sun Sept 26, 2021
 
 I added rain and snow toolbelt actions. I must have done something right because it was extremely easy to add new actions correctly! Now I intend to work with the bots to create human character design and narrative. Thinking about the dynamic between story and sandbox. I've added a LoadStory scene.
+
+### December 23rd, 2021 
