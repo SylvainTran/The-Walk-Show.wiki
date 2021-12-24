@@ -723,3 +723,17 @@ The ideas about discourse and agency in video games, and a lot of my "complex/ta
 I added rain and snow toolbelt actions. I must have done something right because it was extremely easy to add new actions correctly! Now I intend to work with the bots to create human character design and narrative. Thinking about the dynamic between story and sandbox. I've added a LoadStory scene.
 
 ### December 23rd, 2021 
+
+The last commits have been about updating my current vision for the project. Version 10 is about learning from past versions and updating my general taste of the project's premises, and starting to build on what I consider to be good choices for the game's future. I began this effort by using known design patterns in my code to streamline the game's flow and I added the 3D assets for the Streamer's Room, and the spaceship's layout. The game will feature a spaceship interior as a layout after all.
+
+After three months of hiatus due to the Fall semester, I reached these conclusions:
+
+- An authentic story will probably have more lasting impact on the player's emotions than a procedurally generated set of stuff in my game's case
+- I currently prefer developing deep, complex characters to convey my theme rather than attempt to replace this aspect with gameplay elements. It just won't do the same job
+- The game would incorporate gamified work processes that are favourable to UI design and have some metaphorical potential. This is mainly the new scheduling system, which would address some of Pippin's feedback about knowing what actions to do.
+
+Here's the link for my flow chart which has the final, updated design:
+
+https://drive.google.com/file/d/1QPnDZMcWL8uWjYkk_yiw7zJ4Lp5V3ztf/view?usp=sharing
+
+
