@@ -736,4 +736,88 @@ Here's the link for my flow chart which has the final, updated design:
 
 https://drive.google.com/file/d/1QPnDZMcWL8uWjYkk_yiw7zJ4Lp5V3ztf/view?usp=sharing
 
+I've also started to mockup a few things using only the lowest resolution possible visual authoring strategy, and because I still greatly suck at Photoshop. (I do have actual mockups shot in Blender, will link them up later here). It's odd how satisfying the Ascii graphics feel, and I'm tempted to do whole games in character codes like that one day.
+
+
+* 	*		* 	*
+*   *  *	*	*	*	*	*
+~`````\\\	*	* 	* 
+~-----/// *  *		*	*	*	*
+*	*	*	*	*	*
+
+* 	*		*	*	*	*
+T H E S P A C E O P E R A	* 	*
+*   *  *	*	*	*	*	*
+		*	*			*	*
+~~~====~`````\\\	*	* 	* 
+|~~~====~-------///
+|~-----/// *  	*	*	*	*
+	*	*
+*	*	*	*	*	*
+
+*   *  *	*	*	STARRING:	*	*
+		*	*			*	*
+~~~====~`````\\\	
+|~~~====~-------///
+|~-----/// *  	*
+	*	*
+*	*	*	*	*	*
+
+
+
+====				====	== == == == == == == == == == == == == == == == 
+==	View: Yuri A.	    	== Day: 3rd of December, 2067	TIME: 12:45
+====				====	== == == == == == == == == == == == == == == ==
+
+
+
+// ```````
+/ *	*
+//`~~~`			 `~~
+//`//```//			|````|
+////	//		+++
+//``//		…………….…..
+//`/`/			-
+			
+
+//	ARTIST SCHEDULE		//
++++++++++++++++++++++++++++++
+//	13:00-14:15: OPERA ROOM	//
+//	15:00-16:15: STANDUP	//
+
+====				====	== == == == == == == == == == == == == == == == 
+==	View: Erina C.	    	== 	Day: 3rd of December, 2067	TIME: 12:45
+====				====	== == == == == == == == == == == == == == == ==
+
+–CAFETERIA BACKGROUND–
+
+~~/ *	*\~~
+//`//```//			
+// 	////\\\	//
+//``//.
+//`/`/__		
+			
+
+//	ARTIST SCHEDULE			//
+++++++++++++++++++++++++++++++++++
+//	9:00-14:15: FAN SERVICE  ROOM	//
+//	15:00-17:15: FAN SERVICE ROOM	//
+
+
+
+STREAMER’S ROOM UI:
+
+++++++++++++++++++++++++++++++++++
+//	REMOTE VIEW CONTROL		
+++++++++++++++++++++++++++++++++++		
+++++++++++++++++++++++++++++++++++	
+//	SCHEDULING			
+++++++++++++++++++++++++++++++++++	
+++++++++++++++++++++++++++++++++++	
+//	COMMUNITY			
+++++++++++++++++++++++++++++++++++	
+++++++++++++++++++++++++++++++++++	
+//	LOUNGE				
+++++++++++++++++++++++++++++++++++
+
 
