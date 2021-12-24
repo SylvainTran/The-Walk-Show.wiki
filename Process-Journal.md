@@ -738,28 +738,25 @@ https://drive.google.com/file/d/1QPnDZMcWL8uWjYkk_yiw7zJ4Lp5V3ztf/view?usp=shari
 
 The theme has also changed a lot after all these months, and curiously, my prior ideas of the spaceship came back again, only in a different order of specification.
 
-What is it now: Speculative Reformative Artist Therapy Space Jail Ship
+What is it now: Speculative Reformative Space Jail Ship
 A Streaming/Surveillance/Psychological/Character Management Game
 
-Theme Question: How might we speculate turning life-sentenced criminals into artists performing art duties in space while being live streamed? 
+Design theme Question: How might we speculate turning life-sentenced criminals into artists performing art duties in space while being live streamed? (Note the utility value in providing psychological data, entertainment, art, and market value at the same time.)
 
-(Note the utility value in providing psychological data, entertainment, art, and market value at the same time)
+The software context: Advanced networking allows remote view and control (criminals yield these rights by default) of “actors’ programmatic routines” over extremely long distances...
 
-The software: Advanced networking allows remote view and control (criminals yield these rights by default) of “actors’ programmatic routines” over extremely long distances.
-
-Connection with death: Loss of freedom in a criminal → worse than death → rebirth in art service?
-
+The connection with death: Loss of freedom in a criminal → worse than death → rebirth in art service? 
 Tacit background: I worked at Correctional Services Canada before.
+
+A few more sub theme design questions:
 
 Question 1: What does an artist feel when an audience interacts with their work?
 Question 2: What would an artist born in space behave like if they had never interacted with an audience on earth?
 Question 3: How might we imagine a future artist’s social vs. professional life, and how might we characterize it on the dystopian/utopian spectrum?
 
-Speculation: The artist in the future who is bound to a special, "streaming" spaceship relates to nobody, but digitized shadows. They imagine their audience to be themselves. That alienation can turn the artist into a monster.
+For the purpose of the project, we speculate that the artist in the future who is bound to a "streaming" spaceship relates to nobody, but digitized shadows. They imagine their audience to be themselves. That alienation can turn the artist into a monster. So design-wise, the theme is also the idea that "Death" for the artist is an unforgiving audience, or a guilty self as an audience. How might the player, with their agency over the game and story ease the guilt and pain? 
 
-So the theme is also the idea that "Death" for the artist is an unforgiving audience, or a guilty self as an audience. How might the player, with their agency over the game and story ease the guilt and pain? 
-
-Game in a nutshell:
+### Game in a nutshell:
 
 The game does not have a linear ending: Finish all the characters’ growth/development arcs/storylines/main cutscenes to finish each of their “game”
 
@@ -768,9 +765,9 @@ Lose if the ship is destroyed (maintenance conditions are critical and unmet), o
 Max 100 days? If an unsatisfactory score by that time, that actor is ejected into space.
 Can decide to let/allow a character to die for unlocking story paths?
 
---- 
+### Art 
 
-I've also started to mockup a few things using only the lowest resolution possible visual authoring strategy, and because I still greatly suck at Photoshop. (I do have actual mockups shot in Blender, will link them up later here). It's odd how satisfying the Ascii graphics feel, and I'm tempted to do whole games in character codes like that one day.
+I executed a lot of 3D models, in full-on prototyping mode to visualize the game better. In parallel I've also started to mockup a few things using only the lowest resolution possible visual authoring strategy, and because I still greatly suck at Photoshop. (I do have actual mockups shot in Blender, will link them up later here). It's odd how satisfying the Ascii graphics feel. I'm also forced to use the simplest interactive UI available to make it work, kind of.
 
 
 * 	*		* 	*
@@ -839,7 +836,7 @@ T H E S P A C E O P E R A	* 	*
 
 
 
-STREAMER’S ROOM UI:
+STREAMER’S ROOM UI (Kind of useless to do this, but it looks satisfying):
 
 ++++++++++++++++++++++++++++++++++
 //	REMOTE VIEW CONTROL		
