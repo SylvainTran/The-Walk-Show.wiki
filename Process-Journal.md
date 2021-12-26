@@ -777,7 +777,7 @@ I woke up with a dream about the game. It was hard to recompose the ideas togeth
 
 – The player is in an indoor gym pool. At the bottom of the pool, he sees several famous artists under 30 years old who died floating (in the dream, they weren't artists or famous people)
 
-– Pool manager (Goey) asks you to go back through 30 years of data or (30 years ago) to figure out if there is a link or connection thread between them, anything that might help future artists like them (e., 28 year club). Can't figure out what the pool manager asked precisely in the dream, but it should be something about changing the past to save the future or figuring out something mysterious and secretive. So it's like a puzzle.
+– Pool manager (Goey) asks you to go back through 30 years of data or (30 years ago) to figure out if there is a link or connection thread between them, anything that might help future artists like them (e., 27 year club). Can't figure out what the pool manager asked precisely in the dream, but it should be something about changing the past to save the future or figuring out something mysterious and secretive. So it's like a puzzle.
 
 – Speculative future world based on China where people’s lifetime are collected in data: can we speculate that such data then could predict people’s likely death or murder etc. in the future? Underlying theme 1.
 
