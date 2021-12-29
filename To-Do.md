@@ -60,6 +60,7 @@ See paper sources, and process journal.
 - ~~Phase 1 is moving to a quadrant, Phase 2 is letting the AI scavenge for a base, Phase 3 is wandering/going through events;~~ TODO: Add more events, Phase 4 is the intermission/vote phase. Stretch: Add build base in phase 2 + hunger stats as another death condition?
 
 ### Rapid Iteration 6
+
 - ~~Player can drop items on camera lanes~~
 - ~~Zombies~~ (FIXME: Animations)
 - Actors have roles (subroutines) that are connected to how they can die/DANCE WITH DEATH
@@ -68,10 +69,34 @@ See paper sources, and process journal.
 - Donation money enables better starting items and dropping them during phases 2-3.
 
 ### Rapid Iteration 7
+
 - Add narrative
 - Add candles and weather actions
 
+### Rapid iteration 8
+
+- ~~Game planning diagram~~
+- ~~Start thinking about the story~~
+- ~~Finish 3D Placeholder assets for streamer's room and spaceship~~
+
+### Rapid Iteration 9
+
+- Finish concept art for 4 characters
+- Finish storyline/background for 4 characters
+- Finish modelling for these characters
+- Finish texturing for these characters
+- Finish auto-rig and mixamo for these characters
+- Integrate these characters in Unity
+
+### Iteration 10
+
+- Make a clearer view of these characters or more clearer full-screen cameras for the new setting (revise UI/UX yet again)
+- Add scheduling system bound to characters
+- Add simple dialogue system
+- Add simple day/time work system + break time choreography generator system
+
 ## Artistic Development 
+
 Visual gimmicks and animations that make all the difference:
 1. ~~[CORE AND SPRINT] 2D band roller showing the colonists (events, death, repair jobs, etc.) upon creation. NOW CAMERA LANES~~
 2. ~~Or spaceship map:~~ STRETCH: GAME MAP VIEW
