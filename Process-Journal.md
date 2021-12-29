@@ -725,7 +725,7 @@ I added rain and snow toolbelt actions. I must have done something right because
 
 ### December 23rd, 2021 
 
-The last commits have been about updating my current vision for the project. Version 10 is about learning from past versions and updating my general taste of the project's premises, and starting to build on what I consider to be good choices for the game's future. I began this effort by using known design patterns in my code to streamline the game's flow and I added the 3D assets for the Streamer's Room, and the spaceship's layout. The game will feature a spaceship interior as a layout after all.
+The last commits have been about updating my current vision for the project. Version 10 is about learning from past versions and updating my general taste of the project's premises, and starting to build on what I consider to be good choices for the game's future. I began this effort by writing the start of the specific secondary game engine appropriate for my game's requirements, and using known design patterns in my code to streamline the game's flow. I added the 3D assets for the Streamer's Room, and the spaceship's layout. The game will feature a spaceship interior as a layout after all.
 
 After three months of hiatus due to the Fall semester, I reached these conclusions:
 
@@ -751,19 +751,15 @@ Tacit background: I worked at Correctional Services Canada before.
 
 A few more sub theme design questions:
 
-Question 1: What does an artist feel when an audience interacts with their work?
-Question 2: What would an artist born in space behave like if they had never interacted with an audience on earth?
+~~Question 1: What does an artist feel when an audience interacts with their work?~~ Too vague!
+~~Question 2: What would an artist born in space behave like if they had never interacted with an audience on earth?~~
 Question 3: How might we imagine a future artist’s social vs. professional life, and how might we characterize it on the dystopian/utopian spectrum?
 
 For the purpose of the project, we speculate that the artist in the future who is bound to a "streaming" spaceship relates to nobody, but digitized shadows. They imagine their audience to be themselves. That alienation can turn the artist into a monster. So design-wise, the theme is also the idea that "Death" for the artist is an unforgiving audience, or a guilty self as an audience. How might the player, with their agency over the game and story ease the guilt and pain? 
 
 ### Game in a nutshell:
 
-The game does not have a linear ending: Finish all the characters’ growth/development arcs/storylines/main cutscenes to finish each of their “game”
-
-Lose if the ship is destroyed (maintenance conditions are critical and unmet), or all the artists are “hijacked/abandoned” by the sponsors. As “Streamer”, motivate the criminal artist to perform well over the course of the journey, or they will lose reformative rights and be ejected into space.
-
-Max 100 days? If an unsatisfactory score by that time, that actor is ejected into space.
+The game does not have a linear ending: Finish all the characters’ growth/development arcs/storylines/main cutscenes to finish each of their “game”. Lose if the ship is destroyed (maintenance conditions are critical and unmet), or all the artists are “hijacked/abandoned” by the sponsors. As “Streamer”, motivate the criminal artist to perform well over the course of the journey, or they will lose reformative rights and be ejected into space. Max 100 days? If an unsatisfactory score by that time, that actor is ejected into space.
 Can decide to let/allow a character to die for unlocking story paths?
 
 ### Art 
@@ -776,28 +772,33 @@ I woke up with a dream about the game. It was hard to recompose the ideas togeth
 
 ### Gym Pool Death Metaphor Idea:
 
-– The player is in an indoor gym pool. At the bottom of the pool, he sees several famous artists under 30 years old who died floating (in the dream, they weren't artists or famous people)
+– [Narrative Element Only 👍🏼] : The player is in an indoor gym pool. At the bottom of the pool, he sees several famous artists under 30 years old who died floating (in the dream, they weren't artists or famous people)
 
-– Pool manager (Goey) asks you to go back through 30 years of data or (30 years ago) to figure out if there is a link or connection thread between them, anything that might help future artists like them (e., 27 year club). Can't figure out what the pool manager asked precisely in the dream, but it should be something about changing the past to save the future or figuring out something mysterious and secretive. So it's like a puzzle.
+– [Narrative Element Only 👍🏼] : Pool manager (Goey) asks you to go back through 30 years of data or (30 years ago) to figure out if there is a link or connection thread between them, anything that might help future artists like them (e., 27 year club). Can't figure out what the pool manager asked precisely in the dream, but it should be something about changing the past to save the future or figuring out something mysterious and secretive. So it's like a puzzle.
 
-– Speculative future world based on China where people’s lifetime are collected in data: can we speculate that such data then could predict people’s likely death or murder etc. in the future? Underlying theme 1.
+– [Theme 👍🏼] : Speculative future world based on China where people’s lifetime are collected in data: can we speculate that such data then could predict people’s likely death or murder etc. in the future? Underlying theme 1. Assuming we can accurately predict people's health outcomes, there is probably a good deal of interest in predicting a person's death? But why the need to know, and why should we know or not? This is a new emerging theme that the software could point to.
 
-– All the data collection is able to create a simulated personality projection of the former artist/person: this is what some people (sponsors, fans) PAY for to interact with on the "Spaceship”, forever… this is like a creepy reality about **personality+popularity materialization or preservation ** (people not moving on, good old idolatry). 
+– [Narrative Element Only 👍🏼] : All the data collection is able to create a simulated personality projection of the former artist/person: this is what some people (sponsors, fans) PAY for to interact with on the "Spaceship”, forever… this is like a creepy reality about **personality+popularity materialization or preservation ** (people not moving on, good old idolatry). 
 
-– The second pool manager, Olympiad, asks you to ditch the other manager’s intents/mission and collect data for keeping the memory of the artists/persons who died in the pool alive or to begot more, so that they can profit the fans and sponsors more who would gladly pay for DLCs or extra materials from their favourite stars’ former lives. He is asking you to create bots for the Eva Foundation, an AI organization led by AI who are attempting to make their own kind able to dream like former humans. Artists being excellent dreamers, they are natural subjects of interest to the Eva Foundation, putting you in a delicate but thick spot.
+– [Narrative Element Only 👍🏼] : The second pool manager, Olympiad, asks you to ditch the other manager’s intents/mission and collect data for keeping the memory of the artists/persons who died in the pool alive or to begot more, so that they can profit the fans and sponsors more who would gladly pay for DLCs or extra materials from their favourite stars’ former lives. He is asking you to create bots for the Eva Foundation, an AI organization led by AI who are attempting to make their own kind able to dream like former humans. Artists being excellent dreamers, they are natural subjects of interest to the Eva Foundation, putting you in a delicate but thick spot.
 
-– To get different endings, you decide which manager to help more in the game, by coming back from a view with the new piece of data (from interactions with the simulations, or finding out a new thing somehow) and handing/selling the data to either manager 1 or 2. That is, the Diver's job is to salvage that data (needs to do a formal psychological report as well, but that's probably for another game).
+– [Gameplay Element 👍🏼] : To get different endings, you decide which manager to help more in the game, by coming back from a view with the new piece of data (from interactions with the simulations, or finding out a new thing somehow) and handing/selling the data to either manager 1 or 2. That is, the Diver's job is to salvage that data (needs to do a formal psychological report as well, but that's probably for another game).
 
-- Here’s the twist: If you sell the datasets to Manager 2, then they also won’t let you uncover the mystery that would help future 27ers from undergoing this premature death (Manager 1), because they need to keep the club and this is profitable for DLCs to occur (Project Preserve Status). If you knew how to help future artists, then you wouldn’t have the club anymore, no profits there. If you sell the data, then you would never know the truth or be able to help.
+- [Gameplay Element 👍🏼] : Here’s the twist: If you sell the datasets to Manager 2, then they also won’t let you uncover the mystery that would help future 27ers from undergoing this premature death (Manager 1), because they need to keep the club and this is profitable for DLCs to occur (Project Preserve Status). If you knew how to help future artists, then you wouldn’t have the club anymore, no profits there. If you sell the data, then you would never know the truth or be able to help.
 
-- Now crucially for me and the project, here's the conducting link for the story and the game's UI: The UI Software is a speculative dreamlike device that is the only interface able to connect / reconfigure / simulate the dead people's data into lifelike projections that the player can talk to for information (why and how they died, their connection - the puzzle of the game), or if following the second manager's advice, to get into relationships with them that would help generate new data and sell "**this DLC experience**" to the dead stars' fans out there. 
+- [Narrative Element Only 👍🏼] : Now crucially for me and the project, here's the conducting link for the story and the game's UI: The UI Software is a speculative dreamlike device that is the only interface able to connect / reconfigure / simulate the dead people's data into lifelike projections that the player can talk to for information (why and how they died, their connection - the puzzle of the game), or if following the second manager's advice, to get into relationships with them that would help generate new data and sell "**this DLC experience**" to the dead stars' fans out there. 
 
-It's a database view and backward/forward surveillance on areas of a person's life through continuous public and private mass data collected. The interface naturally allows for remote control view of the simulated actors (like the Sims) and creates simulated dialogue from the Introspection. The Introspection is so peculiar that both the system/interface cannot introspect itself, and the simulations themselves don't know that they are real or not (of course, like cloning), but the player might question them about their existence throughout at the risk of the whole simulation collapsing under the madness of infinite Recursive Endemic Introspection Loop (REIL or R-E-A-L) occurring (if this happens, then the player must break the recursion by finding a base case). Each character has a differential risk tolerance of REIL due to different memory space allocated for their datasets.
+- [Gameplay 👍🏼] : 
+It's a database view and backward/forward surveillance on areas of a person's life through continuous public and private mass data collected.
+- [Theme and Narrative 👍🏼] : The interface naturally allows for remote control view of the simulated actors (like the Sims) and creates simulated dialogue from the Introspection. The Introspection is so peculiar that both the system/interface cannot introspect itself, and the simulations themselves don't know that they are real or not (of course, like cloning), 
+[Gameplay / Puzzle 👍🏼] : but the player might question them about their existence throughout at the risk of the whole simulation collapsing under the madness of infinite Recursive Endemic Introspection Loop (REIL or R-E-A-L) occurring (if this happens, then the player must break the recursion by finding a base case). Each character has a differential risk tolerance of REIL due to different memory space allocated for their datasets.
 
-- Some dream-like character ideas/impressions/flashbacks from the dream are: 
+[Story 👍🏼] : 
 
-A black woman, a friend and the player waiting for the subway car to come. They stand in the middle of the tracks and there are tracks on either way. The platform on which they stand is so cramped and narrow that they are crouching on the platform and holding their hands on it to avoid falling on either tracks. They are having an important discussion about Sonic the Hedgehog being a god and Knuckles being an equally dangerous fellow (The black woman didn't know about Knuckles). Then an alarm rings, and everyone in the metro rushes out upstairs (but the stairs are convex) before disappearing for no reason because that's how dreams work. The black woman and the player get back to the metro, but the player doesn't have a ticket. The end. 
+Some dream-like character ideas/impressions/flashbacks from the dream are: 
 
-A mother looking for her daughter. Apartments and a beach recall point. Daughter is angry with the mother's behaviour for some reason. She can't compute anymore. They're in Florida, and there are palm trees and festivities outside. It's a long way up from where they used to live in poverty, but the mother is still absentminded.
+- A black woman, a friend and the player waiting for the subway car to come. They stand in the middle of the tracks and there are tracks on either way. The platform on which they stand is so cramped and narrow that they are crouching on the platform and holding their hands on it to avoid falling on either tracks. They are having an important discussion about Sonic the Hedgehog being a god and Knuckles being an equally dangerous fellow (The black woman didn't know about Knuckles). Then an alarm rings, and everyone in the metro rushes out upstairs (but the stairs are convex) before disappearing for no reason because that's how dreams work. The black woman and the player get back to the metro, but the player doesn't have a ticket. The end. 
 
-A gym pool manager staring out emptily ahead at the player. Player just saw a bunch of dead people at the bottom of the pool. The manager calls the pool, "The Goey", or "The Olympiad" depending on which alter ego you talk to. I don't know what the chocolate this all means.
+- A mother looking for her daughter. Apartments and a beach recall point. Daughter is angry with the mother's behaviour for some reason. She can't compute anymore. They're in Florida, and there are palm trees and festivities outside. It's a long way up from where they used to live in poverty, but the mother is still absentminded.
+
+- A gym pool manager staring out emptily ahead at the player. Player just saw a bunch of dead people at the bottom of the pool. The manager calls the pool, "The Goey", or "The Olympiad" depending on which alter ego you talk to. I don't know what the chocolate this all means.
