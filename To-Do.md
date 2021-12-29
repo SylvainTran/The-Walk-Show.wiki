@@ -40,7 +40,6 @@ High level idea: The character edit menu is replicated and subverted to talk abo
 - ~~Finish the save system's implications:~~ Puts baby in a pod, can walk to it and interact with it ~~(print info for now - can list the active colonists in a page of the dashboard OS)~~
 - ~~Carry through with what it means to "finalize" a colonist/baby in the gameplay~~
 - Conversation/consult with other experienced gamers
-
 - Playtest feedback 3
 
 ### Rapid iteration 4
@@ -71,7 +70,7 @@ See paper sources, and process journal.
 ### Rapid Iteration 7
 
 - Add narrative
-- Add candles and weather actions
+- Add candles and ~~weather actions~~
 
 ### Rapid iteration 8
 
