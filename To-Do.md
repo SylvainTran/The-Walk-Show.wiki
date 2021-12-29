@@ -82,7 +82,8 @@ See paper sources, and process journal.
 ### Rapid Iteration 9
 
 - Finish concept art for 4 characters
-- Finish storyline/background for 4 characters
+- Finish narrative puzzle connected to death: Death Pool Data idea
+- Finish storyline/background for 4 characters 
 - Finish modelling for these characters
 - Finish texturing for these characters
 - Finish auto-rig and mixamo for these characters
