@@ -58,4 +58,6 @@ mechanisms to support their implementation. Since what we think to specify is po
 - Foxing animations
 
 ### Iteration 7
-- Unity's UI Toolkit (formely UI Elements) and UI builder: CSS/HTML and Jquery in Unity
+- Secondary Game Engine vs. Primary Game Engine
+- Unity's UI Toolkit (formely UI Elements) and UI builder: CSS/HTML and Jquery in Unity vs. Unity UI (using gameobjects)
+- Observer, Command, Singleton patterns
