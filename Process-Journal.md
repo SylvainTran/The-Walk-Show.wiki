@@ -817,3 +817,6 @@ So I've been working on the design of the game and characters this morning. I wa
 * In the game's narrative, the goal is for the player to help gather materials for a certain artist/idol fanbase's long/shortly after they are dead (a rough backstory idea is that they were killed by a corporation at the peek of their projected popularity to preserve legend status and create more profits from creating DLC materials and icons to remember them). As a puzzle, the player has the choice to submit the form to either gradually reveal what the connections between the artists of the 27 club were with the secret people, or submit the form and get a cut on the materials
 
 This "toolset + reload game" game is strange but it makes sense since the software is supposed to do that! It's also an annoying step but this might make it work to our advantage if the goal is to make the player "think" about what's going on. To test if it's actually interesting vs. a standard realtime.
+
+Now, the player picks things in the form (picks the questions to ask the artist in the render window, after closing the toolset) and the interview IS the DLC material for the artist's fans. It is monitored. Now, I also have a vague idea about an "Introspection mode"...
+ 
