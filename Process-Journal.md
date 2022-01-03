@@ -802,3 +802,8 @@ Some dream-like character ideas/impressions/flashbacks from the dream are:
 - A mother looking for her daughter. Apartments and a beach recall point. Daughter is angry with the mother's behaviour for some reason. She can't compute anymore. They're in Florida, and there are palm trees and festivities outside. It's a long way up from where they used to live in poverty, but the mother is still absentminded.
 
 - A gym pool manager staring out emptily ahead at the player. Player just saw a bunch of dead people at the bottom of the pool. The manager calls the pool, "The Goey", or "The Olympiad" depending on which alter ego you talk to. I don't know what the chocolate this all means.
+
+
+### Mon, Jan 3. 2021
+
+So I've been working on the design of the game and characters this morning. I want to do a low-res remake of all the ideas that "worked", without all the fluff. It's pretty much the same ideas but extracted and reduced down to the core elements of the game, using pure GUI elements and pixels. When reduced to pure UI elements, it essentially becomes UI toolset game (e.g., using forms in WPF for game mechanics and focusing on telling the story). The raylib and raygui libraries are interesting to me for that -- these are a high level of abstraction library like p5.js for enjoyable programming but with modern c/c++, allowing for certain cool things specific to games.
