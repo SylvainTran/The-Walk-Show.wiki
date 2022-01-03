@@ -812,4 +812,6 @@ So I've been working on the design of the game and characters this morning. I wa
 
 2) You are presented with a render view of the place(s) concerning the artist's story
 
-3) You can fill the form and submit it to the game, which is going to save it to a text file and the game reads the text file back; the form is submitted to manager 1 or manager 2, with consequences for the plot and character(s).
+3) You can fill the form and submit it to the game, which is going to save it to a text file and the game reads the text file back (potentially you have to reload the game after submitting a form in the toolset, so the game is using a meta-interaction requirement that you HAVE to reopen the game since the player's character is someone who interacts with a software that simulates interviewing dead artists); the form is submitted to manager 1 or manager 2, with consequences for the plot and character(s)
+
+This "toolset + reload game" game is strange but it makes sense since the software is supposed to do that! It's also an annoying step but this might make it work to our advantage if the goal is to make the player "think" about what's going on. To test if it's actually interesting vs. a standard realtime.
