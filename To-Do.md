@@ -39,7 +39,7 @@ High level idea: The character edit menu is replicated and subverted to talk abo
 - ~~Experiment with different sounds and voices~~
 - ~~Finish the save system's implications:~~ Puts baby in a pod, can walk to it and interact with it ~~(print info for now - can list the active colonists in a page of the dashboard OS)~~
 - ~~Carry through with what it means to "finalize" a colonist/baby in the gameplay~~
-- Conversation/consult with other experienced gamers
+- ~~Conversation/consult with other experienced gamers~~
 - Playtest feedback 3
 
 ### Rapid iteration 4
@@ -54,7 +54,7 @@ High level idea: The character edit menu is replicated and subverted to talk abo
 See paper sources, and process journal.
 - ~~Make quadrant based game map.~~
 - ~~Functionality for the quadrant: 4x4~~
-- ~~Make season-based gameplay: 4 characters~~ : TODO add character view + cached camera render textures for each
+- ~~Make season-based gameplay: 4 characters~~ : ~~TODO add character view + cached camera render textures for each~~
 - ~~Make stage/phase for each new sason: all characters must finish a stage's before moving on to next stage~~ TODO: Fix start of event requirements in case bots have problems
 - ~~Phase 1 is moving to a quadrant, Phase 2 is letting the AI scavenge for a base, Phase 3 is wandering/going through events;~~ TODO: Add more events, Phase 4 is the intermission/vote phase. Stretch: Add build base in phase 2 + hunger stats as another death condition?
 
