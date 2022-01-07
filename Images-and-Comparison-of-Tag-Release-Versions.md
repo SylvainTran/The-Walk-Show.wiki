@@ -56,4 +56,10 @@
 <br/><br/>
 <img id="v1.0-mm" align=center src="https://github.com/SylvainTran/V00717/blob/main/docs/v1.0/2.PNG" width=600 height=400 alt="The game's level design/environment was changed to fit concrete locations related to the story and characters instead of the previous abstract exterior terrain relating to the metaphoric walk"/>
 <br/><figcaption>The game's level design/environment was changed to fit concrete locations related to the story and characters instead of the previous abstract exterior terrain relating to the metaphoric walk</figcaption>
+<img id="v1.0-mm" align=center src="https://github.com/SylvainTran/V00717/blob/main/docs/v1.0/3.PNG" width=600 height=400 alt="The actors walking in the new environment"/>
+<br/><figcaption>The actors walking in the new environment</figcaption>
+<br/><br/>
+<img id="v1.0-mm" align=center src="https://github.com/SylvainTran/V00717/blob/main/docs/v1.0/4.PNG" width=600 height=400 alt="What it looks like with some views on the 4x4 view and one not on it, plus the UI of the twitch streaming events occurring. The focus was on finding/seeing that overall 'visual experience' come into play"/>
+<br/><figcaption>What it looks like with some views on the 4x4 view and one not on it, plus the UI of the twitch streaming events occurring. The focus was on finding/seeing that overall 'visual experience' come into play</figcaption>
+<br/><br/>
 </div>
