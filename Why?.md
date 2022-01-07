@@ -33,6 +33,6 @@ Final act. The idea of streaming/watching creators creating and dying things on 
 
 Mechanically: Camera as art (main subject vehicle / lens of the game).
 
-Iteration 6:
+Iteration 6-7:
 
-WIP
+There were some REALLY big ideas there, but I currently have a blank. More on this later.
