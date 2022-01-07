@@ -19,6 +19,15 @@
 ### v0.9-pre-alpha
 
 ### v1.0-pre-alpha
-[Main Menu Is Simpler]
-<img src="https://ibb.co/n1HjyC6" alt="alt text" title="image Title" />
+<img id="v1.0-mm" align=center src="https://github.com/SylvainTran/V00717/blob/main/docs/v1.0/11.PNG" width=600 height=400 alt="Main Menu Is Simpler"/>
+<br/><figcaption>v1.0's Main Menu is Simpler</figcaption>
+<br/><br/>
+<img id="v1.0-mm" align=center src="https://github.com/SylvainTran/V00717/blob/main/docs/v1.0/10.PNG" width=600 height=400 alt="The Streamer's Room was added as a launching platform to the previous UI interface"/>
+<br/><figcaption>The Streamer's Room was added as a launching platform to the previous UI interface</figcaption>
+<br/><br/>
+<img id="v1.0-mm" align=center src="https://github.com/SylvainTran/V00717/blob/main/docs/v1.0/12.PNG" width=600 height=400 alt="The Scheduling Window UI feature/interaction was added to interface with the characters and story"/>
+<br/><figcaption>The Scheduling Window UI feature/interaction was added to interface with the characters and story</figcaption>
+<br/><br/>
+<img id="v1.0-mm" align=center src="https://github.com/SylvainTran/V00717/blob/main/docs/v1.0/2.PNG" width=600 height=400 alt="The game's level design/environment was changed to fit concrete locations related to the story and characters instead of the previous abstract exterior terrain relating to the metaphoric walk"/>
+<br/><figcaption>The game's level design/environment was changed to fit concrete locations related to the story and characters instead of the previous abstract exterior terrain relating to the metaphoric walk</figcaption>
 </div>
