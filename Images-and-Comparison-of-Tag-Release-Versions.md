@@ -27,7 +27,9 @@
 <img id="v1.0-mm" align=center src="https://github.com/SylvainTran/V00717/blob/main/docs/v0.3/5.PNG" width=600 height=400 alt="The original name of the first model"/>
 <br/><figcaption>The original name of the first model</figcaption>
 <br/><br/>
-
+<img id="v1.0-mm" align=center src="https://github.com/SylvainTran/V00717/blob/main/docs/v0.3/6.PNG" width=600 height=400 alt="The exclamation point shape aesthetic of the baby model which would later on influence the use of the "!" event alert/navigation icon"/>
+<br/><figcaption>The exclamation point shape aesthetic of the baby model which would later on influence the use of the "!" event alert/navigation icon</figcaption>
+<br/><br/>
 ### v0.5-pre-alpha
 
 ### v0.6-pre-alpha
