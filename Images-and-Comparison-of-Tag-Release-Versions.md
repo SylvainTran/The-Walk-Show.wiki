@@ -13,7 +13,7 @@
 
 ### v0.4-pre-alpha
 <img id="v1.0-mm" align=center src="https://github.com/SylvainTran/V00717/blob/main/docs/v0.3/1.PNG" width=600 height=400 alt="A more defined UI for the gene editing UI and the 3D model viewer"/>
-<br/><figcaption>A more defined UI for the gene editing UI and the 3D model viewer</figcaption>
+<br/><figcaption>A more defined UI for the gene editing UI and the 3D model viewer. The description was also narrated electronically.</figcaption>
 <br/><br/>
 <img id="v1.0-mm" align=center src="https://github.com/SylvainTran/V00717/blob/main/docs/v0.3/2.PNG" width=600 height=400 alt="The player could change the baby's head and torso, which was a defining point of the idea"/>
 <br/><figcaption>The player could change the baby's head and torso, which was a defining point of the idea</figcaption>
