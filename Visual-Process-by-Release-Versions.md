@@ -43,6 +43,18 @@
 ### v0.8-pre-alpha
 
 ### v0.9-pre-alpha
+<img id="v1.0-mm" align=center src="https://github.com/SylvainTran/V00717/blob/main/docs/v1.0/6.PNG" width=600 height=400 alt="The EVA Bar UI was reshaped around to make it look like a TV or Satellite software"/>
+<br/><figcaption>The EVA Bar UI was reshaped around to make it look like a TV or Satellite software</figcaption>
+<br/><br/>
+<img id="v1.0-mm" align=center src="https://github.com/SylvainTran/V00717/blob/main/docs/v1.0/7.PNG" width=600 height=400 alt="The Jukebox page basically didn't change much (maybe the captions did)"/>
+<br/><figcaption>The Jukebox page basically didn't change much (maybe the captions did)</figcaption>
+<br/><br/>
+<img id="v1.0-mm" align=center src="https://github.com/SylvainTran/V00717/blob/main/docs/v1.0/8.PNG" width=600 height=400 alt="The News page"/>
+<br/><figcaption>The News page</figcaption>
+<br/><br/>
+<img id="v1.0-mm" align=center src="https://github.com/SylvainTran/V00717/blob/main/docs/v1.0/9.PNG" width=600 height=400 alt="The Auditions page saw the appearance of a TODO UI"/>
+<br/><figcaption>The Auditions page saw the appearance of a TODO UI</figcaption>
+<br/><br/>
 
 ### v1.0-pre-alpha
 <img id="v1.0-mm" align=center src="https://github.com/SylvainTran/V00717/blob/main/docs/v1.0/11.PNG" width=600 height=400 alt="Main Menu Is Simpler"/>
