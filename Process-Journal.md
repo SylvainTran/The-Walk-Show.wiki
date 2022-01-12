@@ -819,3 +819,7 @@ So I've been working on the design of the game and characters this morning. Whil
 This "toolset + reload game" game is strange but it makes sense since the software is supposed to do that! It's also an annoying step but this might make it work to our advantage if the goal is to make the player "think" about what's going on. To test if it's actually interesting vs. a standard realtime.
 
 Now, the player picks things in the form (picks the questions to ask the artist in the render window, after closing the toolset) and the interview IS the DLC material for the artist's fans. It is monitored. Now, I also have a vague idea about an "Introspection mode"...
+
+### Wed, Jan. 12th, 2022
+
+Note to self: Take note of relationship between time (clocks) and death. This is a natural regression. In the game, adding some form of control (as a core user action) over the characters' time helps or interferes with our understanding of death. The primary mechanism for this is the scheduling system on the spaceship, in which the hope was to alter the chronology of these small ambient conversations about death. In this way, the impact of chronology on psychology is also data, something that is hard to capture in a video game?
