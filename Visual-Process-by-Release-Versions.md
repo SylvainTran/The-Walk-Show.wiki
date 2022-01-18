@@ -41,12 +41,14 @@
 <br/><figcaption>The colonists were simply geometrical shapes</figcaption>
 <br/><br/>
 
-### v0.7-pre-alpha
+### v0.7-8-pre-alpha
 <img id="v1.0-mm" align=center src="https://github.com/SylvainTran/V00717/blob/main/docs/v0.5/Screen Shot 2022-01-17 at 7.19.35 PM.png" width=600 height=400 alt="v0.6"/>
 <br/><figcaption>The character creation was linked to death, and events on the spaceship were text logs</figcaption>
 <br/><br/>
 
-### v0.8-pre-alpha
+<img id="v1.0-mm" align=center src="https://github.com/SylvainTran/V00717/blob/main/docs/v0.5/Screen Shot 2022-01-17 at 7.15.52 PM.png" width=600 height=400 alt="v0.6 cont'"/>
+<br/><figcaption>Continued</figcaption>
+<br/><br/>
 
 ### v0.9-pre-alpha
 <img id="v1.0-mm" align=center src="https://github.com/SylvainTran/V00717/blob/main/docs/v1.0/6.PNG" width=600 height=400 alt="The EVA Bar UI was reshaped around to make it look like a TV or Satellite software"/>
