@@ -46,8 +46,8 @@
 <br/><figcaption>The character creation was linked to death, and events on the spaceship were text logs</figcaption>
 <br/><br/>
 
-<img id="v1.0-mm" align=center src="https://github.com/SylvainTran/V00717/blob/main/docs/v0.5/Screen Shot 2022-01-17 at 7.15.52 PM.png" width=600 height=400 alt="v0.6 cont'"/>
-<br/><figcaption>Continued</figcaption>
+<img id="v1.0-mm" align=center src="https://github.com/SylvainTran/V00717/blob/main/docs/v0.5/Screen Shot 2022-01-17 at 7.15.52 PM.png" width=600 height=400 alt="The "On Air" media idea angle on death started to take root (this was before Squid Game and Archive 81 were released!)"/>
+<br/><figcaption>The "On Air" media idea angle on death started to take root (this was before Squid Game and Archive 81 were released!)</figcaption>
 <br/><br/>
 
 ### v0.9-pre-alpha
