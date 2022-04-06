@@ -36,3 +36,7 @@ Mechanically: Camera as art (main subject vehicle / lens of the game).
 Iteration 6-7:
 
 There were some REALLY big ideas there, but I currently have a blank. More on this later.
+
+Edit: Wed Apr 6, 2022
+
+The idea was to start from the gimmick of interacting on a camera screen, inside a camera screen of the game, attempting to make the player think about the fourth wall (themselves in relation to their behaviours in game). The theme of death is related to it by looking at what the player can do. In other words, the scaffolding that they have by the design of the game. For example, why can/should they throw snakes at characters/people? If dragging a snake over a hapless character's head didn't immediately elicit a reaction, then I don't know what would. (The snake is related to death being an ancient predator of mankind, both figuratively and predatorly). Second thing is differential passivity of media...
