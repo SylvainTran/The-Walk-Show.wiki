@@ -4,7 +4,7 @@ Note: I temporarily scattered a few (!)'s in the places where I was trying to re
 
 What is video game but the receding reality unto dreams, and the receding dreams unto death as the final un-communicated sensation?
 
-And when death isn't a "bad surprise" anymore, by virtue of attenuating factors like repeated exposure, habituation in the news, what happens next? How do we shape the apparition of death in a video game?
+And when death isn't a "bad surprise" anymore, by virtue of attenuating factors like repeated exposure, habituation in the news, what happens next? How do we shape the apparition of death in a video game, or reversely, how do we use the video game to control the apparition of death in our lives?
 
 ## Artist Statement
 
