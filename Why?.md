@@ -40,3 +40,7 @@ There were some REALLY big ideas there, but I currently have a blank. More on th
 Edit: Wed Apr 6, 2022
 
 The idea was to start from the gimmick of interacting on a camera screen, inside a camera screen of the game, attempting to make the player think about the fourth wall (themselves in relation to their behaviours in game). The theme of death is related to it by looking at what the player can do. In other words, the scaffolding that they have by the design of the game. For example, why can/should they throw snakes at characters/people? If dragging a snake over a hapless character's head didn't immediately elicit a reaction, then I don't know what would. (The snake is related to death being an ancient predator of mankind, both figuratively and predatorly). Second thing is differential passivity of media...
+
+Thur Apr 11, 2022
+
+What if the whole purpose of our lives was to train (potty train) ourselves to leave or quit dreams and begin new ones, perpetually sandwiched or riding between the old and the new Night Mares, until life becomes the last dream and death the new life? Riders of the apocalypse mythos, etc. What if the point of materialism and capitalism is to materialize those dreams, advancing on the territory of daily activity to profit on that unavoidable collective dreaming happening? What if now, video games are the byproduct of that obsession? What does this pursuit indicate about our need to appropriate and experience video games and their value to humanity?
