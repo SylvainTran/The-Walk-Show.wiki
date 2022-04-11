@@ -1,4 +1,4 @@
-Note: I temporarily scattered a few (!)'s in the places where I was trying to recall a major point of interest related to the game. Perhaps I am overthinking this. Double (!!) means it's probably really important to the game somehow.
+Note: I temporarily scattered a few (!)'s in the places where I was trying to recall a major point of interest related to the game. Perhaps I am overthinking this. Double (!!) means it's probably really important to the game somehow. Misc comments at the end are somewhat important but extra for concern over length.
 
 ### Leading Speculation / Question
 
