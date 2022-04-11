@@ -1,6 +1,6 @@
 Note: I temporarily scattered a few (!)'s in the places where I was trying to recall a major point of interest related to the game. Perhaps I am overthinking this. Double (!!) means it's probably really important to the game somehow.
 
-Leading Question:
+### Leading Question
 
 What is video game but the receding reality unto dreams, and the receding dreams unto death as the final un-communicated sensation?
 
